@@ -1,0 +1,68 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Tujuan utama mata kuliah Pendidikan Pancasila di perguruan tinggi adalah untuk membentuk dan mengembangkan pemahaman mahasiswa tentang nilai-nilai dasar Pancasila sebagai...",
+    "pilihan": {
+      "A": "landasan berbangsa dan bernegara",
+      "B": "dasar hukum perdata Indonesia",
+      "C": "pedoman kehidupan ekonomi global",
+      "D": "aturan teknis birokrasi pemerintahan"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Pancasila sebagai kepribadian bangsa Indonesia berarti bahwa Pancasila...",
+    "pilihan": {
+      "A": "merupakan salinan dari ideologi bangsa lain",
+      "B": "memberikan corak khas yang membedakan bangsa Indonesia dengan bangsa lain",
+      "C": "hanya berlaku untuk generasi muda Indonesia",
+      "D": "dibuat oleh kolonial untuk mengatur rakyat"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Secara historis, rumusan Pancasila pertama kali disampaikan secara resmi dalam sidang BPUPKI oleh...",
+    "pilihan": {
+      "A": "Drs. Mohammad Hatta",
+      "B": "Ir. Soekarno",
+      "C": "Mr. Muhammad Yamin",
+      "D": "Prof. Dr. Mr. Soepomo"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Nilai-nilai Pancasila yang tidak dapat diubah dan bersifat tetap sepanjang masa disebut sebagai nilai...",
+    "pilihan": {
+      "A": "Praksis",
+      "B": "Instrumental",
+      "C": "Dasar",
+      "D": "Vital"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Sila 'Keadilan Sosial bagi Seluruh Rakyat Indonesia' mengandung makna bahwa setiap warga negara berhak mendapatkan...",
+    "pilihan": {
+      "A": "perlakuan yang sama dalam bidang hukum dan ekonomi tanpa diskriminasi",
+      "B": "fasilitas mewah dari pemerintah tanpa harus bekerja",
+      "C": "kebebasan mutlak untuk melakukan apa saja",
+      "D": "jaminan posisi jabatan tinggi di pemerintahan"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Jika gelombang neo-liberalisme dan neo-konservatisme terus memengaruhi cara pandang masyarakat Indonesia tanpa diimbangi pengamalan nilai Pancasila, dampak yang paling berpotensi terjadi adalah….",
+    "pilihan": {
+      "A": "meningkatnya kualitas sumber daya manusia Indonesia secara signifikan",
+      "B": "semakin kuatnya identitas nasional bangsa Indonesia di tingkat global",
+      "C": "berkembangnya demokrasi Pancasila yang lebih adaptif terhadap perubahan",
+      "D": "termarginalisasinya Pancasila dan munculnya sistem nilai baru yang bertentangan dengan kepribadian bangsa"
+    },
+    "kunci_jawaban": "D"
+  }
+]

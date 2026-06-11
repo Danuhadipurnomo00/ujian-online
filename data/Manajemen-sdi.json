@@ -1,0 +1,566 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Secara etimologi, istilah 'Islam' berasal dari bahasa Arab. Apa akar kata (root word) yang membentuk kata Islam dan apa artinya?",
+    "pilihan": {
+      "A": "Aslama, yang berarti pasrah atau tunduk",
+      "B": "Salam, yang berarti damai",
+      "C": "Salima, yang berarti selamat",
+      "D": "Salasa, yang berarti mudah"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Islam secara etimologi berasal dari kata aslama yang berarti tunduk atau pasrah sepenuhnya kepada Allah[cite: 20]."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Teori bangunan Islam dalam konteks sumber daya insani menekankan pentingnya fondasi tertentu. Apa fondasi utama yang menjadi landasan bagi seluruh aktivitas sumber daya insani dalam Islam?",
+    "pilihan": {
+      "A": "Tauhid (keesaan Allah)",
+      "B": "Kekayaan materi",
+      "C": "Akal budi yang cemerlang",
+      "D": "Struktur organisasi yang modern"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Tauhid adalah fondasi utama yang mendasari seluruh aktivitas manusia termasuk dalam pengelolaan sumber daya insani[cite: 29]."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Dalam implementasi syariah di tempat kerja, salah satu prinsip penting adalah keadilan. Bentuk nyata penerapan prinsip keadilan dalam manajemen sumber daya insani adalah...",
+    "pilihan": {
+      "A": "Memberi gaji sama kepada semua karyawan",
+      "B": "Mengangkat semua anggota keluarga sebagai pegawai",
+      "C": "Memberikan imbalan sesuai dengan hasil kerja yang setara",
+      "D": "Membagikan bonus hanya pada akhir tahun"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Keadilan dalam Islam berarti menempatkan sesuatu pada tempatnya, termasuk memberikan imbalan yang sesuai dengan kontribusi dan hasil kerja[cite: 38]."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Urgensi tauhid bagi sumber daya insani sangatlah fundamental. Tanpa tauhid yang kuat, sumber daya insani akan kehilangan arah dan mudah terjerumus pada...",
+    "pilihan": {
+      "A": "Sekularisme dan materialisme",
+      "B": "Inovasi dan kreativitas yang tinggi",
+      "C": "Semangat gotong royong",
+      "D": "Disiplin waktu yang ketat"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Tauhid menjadi benteng moral; tanpanya, seseorang cenderung terpengaruh paham yang memisahkan agama dari kehidupan dan hanya mengejar materi[cite: 46]."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Komitmen terhadap tauhid memberikan manfaat besar bagi sumber daya insani. Salah satu manfaatnya adalah menumbuhkan...",
+    "pilihan": {
+      "A": "Individualisme yang kuat",
+      "B": "Ketergantungan pada pemimpin",
+      "C": "Rasa tanggung jawab kepada Allah dalam setiap tugas",
+      "D": "Ketaatan pada aturan hanya saat diawasi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Dengan tauhid, seorang Muslim bekerja bukan karena pengawasan manusia semata, tetapi karena merasa diawasi Allah sehingga timbul rasa tanggung jawab[cite: 54]."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Implementasi tauhid dalam sumber daya insani di era kontemporer sering menghadapi tantangan. Salah satu tantangan utama yang muncul akibat globalisasi adalah...",
+    "pilihan": {
+      "A": "Meningkatnya kebutuhan akan tenaga kerja asing",
+      "B": "Berkembangnya teknologi informasi",
+      "C": "Kemudahan akses terhadap bahan baku",
+      "D": "Hilangnya batas etika dan moral dalam bisnis"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Globalisasi membawa nilai-nilai baru yang kerap bertentangan dengan etika dan moral Islam, menjadi tantangan dalam implementasi tauhid[cite: 63]."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Sebagai pemimpin teladan, Nabi Muhammad SAW menerapkan prinsip kepemimpinan yang sangat efektif. Prinsip apa yang paling menonjol dalam kepemimpinan beliau dalam mengelola sumber daya insani?",
+    "pilihan": {
+      "A": "Otoriter dan tegas",
+      "B": "Musyawarah dan keteladanan",
+      "C": "Delegasi penuh tanpa kontrol",
+      "D": "Populis dan mengikuti keinginan rakyat"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Nabi SAW selalu mengedepankan musyawarah dalam mengambil keputusan dan memberi teladan langsung dalam setiap tindakan[cite: 72]."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Salah satu implementasi pengembangan SDI oleh Nabi Muhammad SAW adalah melalui pendidikan dan pelatihan. Contoh nyata dari upaya ini adalah...",
+    "pilihan": {
+      "A": "Membebaskan tawanan perang yang bisa membaca tanpa syarat",
+      "B": "Menyuruh para sahabat berdagang ke Syam",
+      "C": "Mengirim utusan ke raja-raja",
+      "D": "Mendirikan masjid sebagai pusat pembelajaran"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Masjid Nabawi difungsikan bukan hanya untuk ibadah tetapi juga sebagai pusat pendidikan dan pelatihan bagi para sahabat[cite: 80]."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Dalam konteks demand sumber daya insani, faktor yang mempengaruhi permintaan tenaga kerja dalam perspektif syariah tidak hanya pada aspek ekonomi, tetapi juga pada...",
+    "pilihan": {
+      "A": "Ketersediaan lahan parkir",
+      "B": "Modal yang dimiliki perusahaan",
+      "C": "Jumlah pesaing di pasar",
+      "D": "Ketaatan terhadap nilai-nilai halal dan haram"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Dalam Islam, demand SDI juga harus mempertimbangkan aspek syariah seperti kehalalan produk dan proses kerja[cite: 89]."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Fenomena supply sumber daya insani di pasar tenaga kerja syariah seringkali tidak seimbang dengan demand. Salah satu penyebab ketidakseimbangan ini adalah...",
+    "pilihan": {
+      "A": "Upah yang terlalu tinggi",
+      "B": "Terlalu banyaknya lowongan kerja",
+      "C": "Kurangnya lembaga pelatihan berbasis syariah",
+      "D": "Pemerintah yang terlalu intervensi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kurangnya lembaga pelatihan yang berorientasi syariah menyebabkan ketersediaan tenaga kerja yang kompeten secara syariah masih terbatas[cite: 98]."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Dalam pengertian keuangan syariah, prinsip dasar yang membedakannya dengan keuangan konvensional adalah larangan terhadap...",
+    "pilihan": {
+      "A": "Investasi jangka panjang",
+      "B": "Riba (bunga), gharar (ketidakpastian), dan maysir (perjudian)",
+      "C": "Sistem bagi hasil",
+      "D": "Transaksi tunai"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Keuangan syariah melarang riba, gharar, dan maysir sebagai prinsip fundamental yang membedakannya dengan sistem konvensional[cite: 106]."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Budaya perusahaan dalam perspektif Islam merupakan nilai dasar yang harus diinternalisasi. Budaya yang paling utama untuk diterapkan adalah budaya...",
+    "pilihan": {
+      "A": "Kompetisi tanpa batas",
+      "B": "Kerja sama (ta'awun) dan amanah",
+      "C": "Mementingkan senioritas",
+      "D": "Hirarki yang ketat"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Dalam Islam budaya kerja yang ideal adalah saling tolong-menolong dalam kebaikan dan sikap amanah terhadap tugas[cite: 115, 116]."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Proses rekrutmen dan seleksi dalam manajemen sumber daya insani syariah harus dilakukan dengan prinsip keadilan. Hal ini berarti bahwa...",
+    "pilihan": {
+      "A": "Setiap kandidat diperlakukan sama tanpa diskriminasi",
+      "B": "Prioritas diberikan kepada keluarga dan kerabat",
+      "C": "Pelamar yang berpenampilan rapi pasti diterima",
+      "D": "Hanya lulusan pesantren yang boleh melamar"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Keadilan dalam rekrutmen berarti memberikan kesempatan yang sama kepada semua pelamar tanpa membedakan suku, status, atau hubungan pribadi[cite: 121]."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Manajemen kinerja syariah memiliki karakteristik yang unik. Selain menilai hasil kerja, penilaian kinerja juga harus mempertimbangkan...",
+    "pilihan": {
+      "A": "Hubungan baik dengan atasan",
+      "B": "Kehadiran di kantor",
+      "C": "Lama waktu bekerja",
+      "D": "Proses yang sesuai dengan syariah"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Dalam syariah, proses kerja yang halal dan sesuai aturan agama dinilai sama pentingnya dengan hasil akhir[cite: 129]."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Manajemen imbal jasa syariah menekankan pada prinsip adil dan layak. Salah satu bentuk imbal jasa yang dianjurkan dalam Islam selain gaji pokok adalah...",
+    "pilihan": {
+      "A": "THR (Tunjangan Hari Raya)",
+      "B": "Imbalan non-materi seperti pujian",
+      "C": "Gaji di bawah standar",
+      "D": "Bonus tanpa aturan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Islam menganjurkan pemberian imbalan non-materi seperti penghargaan dan pujian sebagai bentuk motivasi, di samping gaji yang adil[cite: 138, 139]."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Kepemimpinan syariah (khalifah) memiliki tanggung jawab yang besar. Ciri utama seorang pemimpin syariah adalah...",
+    "pilihan": {
+      "A": "Memiliki kekuasaan absolut",
+      "B": "Kaya raya dan berpengaruh",
+      "C": "Bertanggung jawab kepada Allah dan rakyat (musyawarah)",
+      "D": "Berani mengambil risiko tanpa pertimbangan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Pemimpin syariah adalah khalifah yang bertanggung jawab kepada Allah dan harus mengedepankan musyawarah dengan rakyatnya[cite: 147]."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Hubungan industrial syariah menekankan pada kemitraan yang harmonis antara pengusaha dan pekerja. Konsep ini didasarkan pada prinsip...",
+    "pilihan": {
+      "A": "Saling ridha dan keadilan (taradhin)",
+      "B": "Persaingan bebas",
+      "C": "Pekerja hanya sebagai alat produksi",
+      "D": "Dominasi pengusaha atas pekerja"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Hubungan industrial Islam didasari prinsip saling ridha dan keadilan antara kedua belah pihak tanpa ada eksploitasi[cite: 155]."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Secara etimologi, kata 'Islam' berasal dari bahasa Arab yang memiliki makna dasar...",
+    "pilihan": {
+      "A": "Cerdas dan bijaksana",
+      "B": "Kuat dan perkasa",
+      "C": "Patuh dan tunduk",
+      "D": "Kaya dan mulia"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Secara etimologi, Islam berarti patuh, tunduk, dan berserah diri kepada kehendak Allah SWT[cite: 163]."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Dalam teori bangunan Islam, sumber daya insani (SDI) diibaratkan sebagai...",
+    "pilihan": {
+      "A": "Tiang bangunan",
+      "B": "Atap bangunan",
+      "C": "Pondasi bangunan",
+      "D": "Dinding bangunan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Dalam teori bangunan Islam, SDI merupakan pondasi utama karena manusia adalah pelaksana syariah dan khalifah di muka bumi[cite: 171]."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Implementasi syariah dalam manajemen SDI bertujuan untuk...",
+    "pilihan": {
+      "A": "Mengintegrasikan nilai-nilai Islam dalam setiap proses pengelolaan manusia",
+      "B": "Meningkatkan laba perusahaan semaksimal mungkin",
+      "C": "Mengadopsi sistem manajemen barat secara utuh",
+      "D": "Menghilangkan peran agama dalam bisnis"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Implementasi syariah bertujuan mengintegrasikan nilai-nilai Islam seperti keadilan dan amanah dalam pengelolaan SDI[cite: 179, 180]."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Dalam konteks sumber daya insani, urgensi tauhid adalah sebagai...",
+    "pilihan": {
+      "A": "Dasar untuk memisahkan urusan dunia dan akhirat",
+      "B": "Landasan untuk mengelola SDI tanpa nilai spiritual",
+      "C": "Alat untuk mengejar kekayaan duniawi",
+      "D": "Pondasi yang mengarahkan niat dan perilaku SDI hanya karena Allah"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Tauhid menjadi pondasi yang mengarahkan niat, sikap, dan perilaku SDI semata-mata karena Allah SWT[cite: 188]."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Manfaat komitmen terhadap tauhid bagi sumber daya insani adalah...",
+    "pilihan": {
+      "A": "Menciptakan persaingan tidak sehat antar karyawan",
+      "B": "Melahirkan integritas dan profesionalisme yang dilandasi keikhlasan",
+      "C": "Menjamin kebebasan bertindak tanpa batas",
+      "D": "Mengabaikan aturan perusahaan demi kepentingan pribadi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Komitmen tauhid melahirkan integritas dan profesionalisme yang dilandasi keikhlasan beribadah kepada Allah[cite: 196]."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Implementasi tauhid bagi sumber daya insani dalam bekerja tercermin dari niat untuk...",
+    "pilihan": {
+      "A": "Mendapatkan pujian dari atasan",
+      "B": "Mencapai target perusahaan dengan cara apa pun",
+      "C": "Beribadah dan mencari ridha Allah SWT",
+      "D": "Mengumpulkan kekayaan pribadi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Implementasi tauhid memandang bekerja sebagai ibadah sehingga niat utamanya adalah mencari ridha Allah SWT[cite: 204, 205]."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Salah satu realitas kontemporer sumber daya insani yang bertentangan dengan nilai tauhid adalah...",
+    "pilihan": {
+      "A": "Bekerja dengan penuh tanggung jawab",
+      "B": "Praktik suap dan korupsi dalam organisasi",
+      "C": "Mengembangkan kompetensi diri secara berkelanjutan",
+      "D": "Menjalin kerja sama tim yang solid"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Praktik suap dan korupsi merupakan realitas kontemporer yang menyimpang dari nilai tauhid karena melanggar prinsip amanah dan kejujuran[cite: 213]."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Salah satu aspek kepemimpinan Nabi Muhammad SAW yang dapat diteladani dalam manajemen SDI adalah...",
+    "pilihan": {
+      "A": "Mengambil keputusan melalui musyawarah",
+      "B": "Membeda-bedakan perlakuan berdasarkan suku",
+      "C": "Memusatkan kekuasaan pada diri sendiri",
+      "D": "Menghukum tanpa ada bukti yang jelas"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Nabi Muhammad SAW selalu mengedepankan musyawarah dalam mengambil keputusan sebagai bentuk penghargaan terhadap pendapat para sahabat[cite: 221, 222]."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Dalam mengembangkan SDI, Nabi Muhammad SAW menerapkan pendekatan yang menekankan pada...",
+    "pilihan": {
+      "A": "Pembinaan akhlak dan kompetensi secara simultan",
+      "B": "Pelatihan militer semata",
+      "C": "Penghafalan teori tanpa praktik",
+      "D": "Persaingan individu yang ketat"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Nabi Muhammad SAW mengembangkan SDI dengan menyeimbangkan pembinaan akhlak (tazkiyah) dan peningkatan kompetensi (ta'lim)[cite: 230]."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Faktor yang mempengaruhi demand sumber daya insani dalam perspektif Islam adalah...",
+    "pilihan": {
+      "A": "Jumlah penduduk yang tidak bekerja",
+      "B": "Kebutuhan organisasi untuk mencapai tujuan syariah",
+      "C": "Tingkat pendidikan formal semata",
+      "D": "Keinginan individu untuk berkarir"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Demand SDI dalam Islam dipengaruhi oleh kebutuhan organisasi untuk mencapai tujuan yang selaras dengan prinsip syariah[cite: 238]."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Dalam dinamika SDI, kesenjangan antara demand dan supply dapat diatasi dengan...",
+    "pilihan": {
+      "A": "Program pelatihan dan pengembangan yang terencana",
+      "B": "Mengurangi jumlah pekerja",
+      "C": "Menurunkan standar kualifikasi",
+      "D": "Membiarkan pasar bekerja sendiri"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Kesenjangan antara demand dan supply SDI dapat diatasi melalui program pelatihan dan pengembangan yang terencana untuk meningkatkan kompetensi[cite: 246]."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Sumber daya insani di lembaga keuangan syariah kontemporer dituntut memiliki kompetensi utama berupa...",
+    "pilihan": {
+      "A": "Hanya kemampuan menjual produk",
+      "B": "Pemahaman mendalam tentang fikih muamalah dan keuangan modern",
+      "C": "Kemampuan berbahasa asing saja",
+      "D": "Koneksi dengan pejabat tinggi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "SDI di lembaga keuangan syariah harus memahami fikih muamalah dan keuangan modern agar dapat menjalankan operasional sesuai syariah[cite: 254]."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Budaya perusahaan dalam perspektif Islam harus didasarkan pada nilai-nilai...",
+    "pilihan": {
+      "A": "Materialisme dan individualisme",
+      "B": "Kapitalisme dan pragmatisme",
+      "C": "Sekularisme dan liberalisme",
+      "D": "Keadilan, amanah, dan ukhuwah"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Budaya perusahaan syariah harus didasarkan pada nilai-nilai Islam seperti keadilan, amanah, dan ukhuwah[cite: 262]."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Dalam proses rekrutmen dan seleksi karyawan secara syariah, aspek yang paling utama dinilai adalah...",
+    "pilihan": {
+      "A": "Kekayaan materi pelamar",
+      "B": "Hubungan kekerabatan dengan manajemen",
+      "C": "Ketaqwaan, kompetensi, dan kejujuran",
+      "D": "Penampilan fisik semata"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Rekrutmen syariah menekankan pada ketaqwaan, kompetensi, dan kejujuran sebagai kriteria utama sesuai dengan ajaran Islam[cite: 270]."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Manajemen kinerja syariah menilai hasil kerja seorang karyawan berdasarkan...",
+    "pilihan": {
+      "A": "Kuantitas kerja tanpa mempertimbangkan proses",
+      "B": "Kepatuhan terhadap atasan saja",
+      "C": "Popularitas di lingkungan kerja",
+      "D": "Keseimbangan antara pencapaian target dan proses yang sesuai syariah"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Manajemen kinerja syariah menyeimbangkan antara pencapaian target (hasil) dengan proses yang halal dan sesuai syariah[cite: 278]."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Manajemen imbal jasa syariah menekankan prinsip bahwa upah harus diberikan dengan...",
+    "pilihan": {
+      "A": "Sekecil mungkin untuk menekan biaya",
+      "B": "Tertunda tanpa alasan yang jelas",
+      "C": "Berdasarkan senioritas semata",
+      "D": "Tepat waktu dan adil sesuai dengan nilai kontribusi"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Dalam syariah, upah harus diberikan tepat waktu dan adil sesuai dengan kontribusi pekerja sebagai bentuk penghargaan yang benar[cite: 286]."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Hubungan industrial syariah antara pengusaha dan pekerja harus dilandasi oleh semangat...",
+    "pilihan": {
+      "A": "Kemitraan dan saling tolong-menolong dalam kebaikan",
+      "B": "Masing-masing mencari keuntungan sendiri",
+      "C": "Permusuhan dan persaingan ketat",
+      "D": "Eksploitasi tenaga kerja"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Hubungan industrial syariah didasarkan pada semangat kemitraan dan saling tolong-menolong (ta'awun) dalam kebaikan, bukan eksploitasi[cite: 294]."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Apa yang dimaksud dengan Islam secara etimologi (bahasa)?",
+    "pilihan": {
+      "A": "Penyerahan diri",
+      "B": "Keselamatan",
+      "C": "Ketaatan",
+      "D": "Kebahagiaan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Secara etimologi, Islam berasal dari kata aslama yang berarti menyerahkan diri, berserah diri kepada Allah[cite: 299]."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Menurut Teori Bangunan Islam, fondasi utama dalam membangun sumber daya insani adalah?",
+    "pilihan": {
+      "A": "Syariah",
+      "B": "Aqidah",
+      "C": "Ihsan",
+      "D": "Akhlak"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Dalam teori bangunan Islam, aqidah atau tauhid menjadi fondasi utama karena menjadi dasar keimanan seorang Muslim[cite: 301]."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Implementasi syariah dalam kehidupan sehari-hari mencakup tiga aspek utama, yaitu?",
+    "pilihan": {
+      "A": "Syariah, tariqah, dan hakikat",
+      "B": "Iman, Islam, dan ihsan",
+      "C": "Aqidah, ibadah, dan dakwah",
+      "D": "Ibadah, muamalah, dan akhlak"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Syariah mencakup aspek ibadah (hubungan dengan Allah), muamalah (hubungan antarmanusia), dan akhlak (etika)[cite: 303]."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Asas utama tauhid bagi sumber daya insani adalah bahwa manusia harus?",
+    "pilihan": {
+      "A": "Berorientasi pada keuntungan materi",
+      "B": "Fokus pada pengembangan karier",
+      "C": "Mengesakan Allah dalam niat dan tujuan kerja",
+      "D": "Menjunjung tinggi profesionalisme"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Asas utama tauhid mengharuskan setiap pekerjaan diniatkan hanya untuk mengesakan Allah[cite: 305]."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Implementasi tauhid dalam bekerja tercermin dari?",
+    "pilihan": {
+      "A": "Persaingan yang ketat antar individu",
+      "B": "Keinginan untuk memperoleh jabatan tinggi",
+      "C": "Kepatuhan mutlak pada atasan",
+      "D": "Produktivitas kerja semata-mata karena Allah"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Tauhid melahirkan motivasi kerja yang ikhlas sehingga setiap hasil kerja dipersembahkan untuk mencari ridha Allah[cite: 306]."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Implementasi tauhid dalam rekrutmen sumber daya insani berarti bahwa proses rekrutmen harus dilandasi?",
+    "pilihan": {
+      "A": "Prinsip keadilan dan kejujuran",
+      "B": "Kedekatan dengan manajer",
+      "C": "Tingkat pendidikan tinggi",
+      "D": "Pengalaman internasional"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Tauhid menuntut keadilan dan kejujuran dalam setiap proses termasuk rekrutmen, agar tidak ada diskriminasi dan manipulasi[cite: 308]."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Realitas sumber daya insani kontemporer yang bertentangan dengan nilai tauhid adalah?",
+    "pilihan": {
+      "A": "Semangat kerja keras",
+      "B": "Praktik riba dalam transaksi keuangan",
+      "C": "Peningkatan kompetensi karyawan",
+      "D": "Kolaborasi tim yang efektif"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Praktik riba termasuk aktivitas yang dilarang dalam Islam karena bertentangan dengan prinsip tauhid[cite: 310]."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Pengembangan sumber daya insani yang dilakukan Nabi Muhammad SAW di Madinah meliputi?",
+    "pilihan": {
+      "A": "Pendidikan dan ukhuwah antarkabilah",
+      "B": "Pembangunan infrastruktur militer",
+      "C": "Monopoli perdagangan",
+      "D": "Ekspansi wilayah secara paksa"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Nabi fokus pada pendidikan dan memperkuat persaudaraan (ukhuwah) antarkabilah untuk membangun masyarakat madani[cite: 312]."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Demand terhadap sumber daya insani dalam perspektif Islam dipengaruhi oleh?",
+    "pilihan": {
+      "A": "Kebutuhan pasar yang semata-mata materi",
+      "B": "Keinginan pemilik modal",
+      "C": "Keseimbangan antara kebutuhan dunia dan akhirat",
+      "D": "Persaingan bisnis global"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Permintaan SDI dalam Islam harus selaras dengan kebutuhan yang halal dan bernilai ibadah untuk mencapai keseimbangan dunia-akhirat[cite: 314]."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Akad yang sesuai syariah sebagai prinsip dalam keuangan syariah di era kontemporer adalah?",
+    "pilihan": {
+      "A": "Mudharabah",
+      "B": "Riba",
+      "C": "Gharar",
+      "D": "Maysir"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Akad mudharabah adalah bagi hasil yang sesuai syariah dan menjadi prinsip dalam keuangan syariah di era kontemporer[cite: 317]."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Budaya perusahaan yang islami (corporate culture) seharusnya menekankan?",
+    "pilihan": {
+      "A": "Orientasi keuntungan semata",
+      "B": "Ketaatan buta pada pemimpin",
+      "C": "Nilai-nilai kejujuran, amanah, dan keadilan",
+      "D": "Persaingan internal yang keras"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Budaya perusahaan Islami harus berdasarkan pada kejujuran, amanah, dan keadilan sesuai tuntunan syariah[cite: 319]."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Dalam rekrutmen dan seleksi karyawan syariah, tes yang dilakukan harus?",
+    "pilihan": {
+      "A": "Memihak pada golongan tertentu",
+      "B": "Mengutamakan hubungan keluarga",
+      "C": "Hanya berdasarkan fisik",
+      "D": "Bersifat objektif dan bebas dari diskriminasi"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Rekrutmen syariah menuntut objektivitas tanpa diskriminasi berdasarkan suku, ras, atau golongan, hanya berdasarkan kompetensi dan akhlak[cite: 321]."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Kepemimpinan syariah dicirikan dengan tindakan yang?",
+    "pilihan": {
+      "A": "Otoriter",
+      "B": "Mementingkan diri sendiri",
+      "C": "Mengabaikan pendapat orang lain",
+      "D": "Bertindak adil dan memusyawarahkan kebijakan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Kepemimpinan syariah bersifat adil dan musyawarah, menghargai hak dan pendapat semua pihak termasuk pekerja[cite: 323]."
+  }
+]

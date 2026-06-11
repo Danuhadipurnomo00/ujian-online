@@ -1,0 +1,602 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Perubahan karakteristik pekerjaan di era digital ditandai dengan meningkatnya kebutuhan terhadap kemampuan tertentu. Kemampuan utama yang paling dibutuhkan dalam dunia kerja era digital adalah...",
+    "pilihan": {
+      "A": "Kemampuan fisik dan ketahanan tubuh yang prima",
+      "B": "Kemampuan literasi digital dan adaptasi teknologi",
+      "C": "Kemampuan berbahasa asing secara pasif",
+      "D": "Kemampuan menghafal prosedur kerja secara rinci"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Era digital menuntut tenaga kerja untuk mampu menggunakan teknologi secara efektif dan beradaptasi dengan perubahan digital yang cepat, sehingga literasi digital menjadi kemampuan utama yang dibutuhkan[cite: 21]."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Pendidikan tinggi di era digital mengalami transformasi besar. Salah satu ciri khas pendidikan tinggi di era digital adalah...",
+    "pilihan": {
+      "A": "Pembelajaran tidak lagi terbatas pada ruang kelas fisik dan dapat dilakukan secara daring",
+      "B": "Evaluasi hasil belajar hanya dilakukan melalui ujian tertulis tatap muka",
+      "C": "Interaksi antara dosen dan mahasiswa sepenuhnya dihilangkan",
+      "D": "Kurikulum pendidikan tinggi tidak mengalami perubahan dari era sebelumnya"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Pendidikan tinggi di era digital ditandai dengan fleksibilitas tempat dan waktu belajar, di mana pembelajaran dapat dilakukan secara daring menggunakan berbagai platform digital[cite: 29]."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Literasi digital mencakup kemampuan seseorang dalam menggunakan teknologi digital. Definisi literasi digital yang paling tepat adalah...",
+    "pilihan": {
+      "A": "Kemampuan membaca dan menulis menggunakan perangkat komputer saja",
+      "B": "Penguasaan bahasa pemrograman untuk membuat perangkat lunak",
+      "C": "Kemampuan menggunakan teknologi informasi dan komunikasi secara efektif, kritis, dan bertanggung jawab",
+      "D": "Pengetahuan dasar tentang cara kerja perangkat keras komputer"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Literasi digital tidak hanya mencakup kemampuan teknis, tetapi juga kemampuan berpikir kritis dalam memanfaatkan teknologi digital secara bijak dan bertanggung jawab[cite: 38]."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Keterampilan digital yang dibutuhkan di era digital mencakup berbagai aspek. Aspek keterampilan digital yang berkaitan dengan kemampuan menjaga keamanan data pribadi secara daring disebut...",
+    "pilihan": {
+      "A": "Keterampilan komunikasi digital",
+      "B": "Keterampilan kreasi konten digital",
+      "C": "Keterampilan kolaborasi digital",
+      "D": "Keterampilan keamanan digital"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Keterampilan keamanan digital mencakup kemampuan melindungi data pribadi, perangkat, dan informasi sensitif dari ancaman siber di lingkungan digital[cite: 47]."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Pembelajaran digital alternatif hadir sebagai respons terhadap keterbatasan pendidikan konvensional. Yang dimaksud dengan pembelajaran digital alternatif adalah...",
+    "pilihan": {
+      "A": "Pembelajaran yang hanya menggunakan buku teks digital tanpa instruktur",
+      "B": "Pembelajaran yang memanfaatkan teknologi digital sebagai pilihan di luar jalur pendidikan formal",
+      "C": "Pembelajaran yang dilakukan di laboratorium komputer sekolah formal",
+      "D": "Pembelajaran yang menggantikan sepenuhnya sistem pendidikan tatap muka"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Pembelajaran digital alternatif menawarkan jalur belajar yang fleksibel menggunakan teknologi digital, melengkapi atau menggantikan sebagian jalur pendidikan formal bagi pelajar yang membutuhkan pilihan lain[cite: 55]."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Dalam mencari materi pembelajaran terbuka secara daring, langkah pertama yang paling penting dilakukan adalah...",
+    "pilihan": {
+      "A": "Menentukan kata kunci yang tepat dan relevan dengan topik yang dicari",
+      "B": "Mengunduh semua hasil pencarian tanpa melihat relevansinya",
+      "C": "Membuka situs web pendidikan secara acak untuk menemukan materi",
+      "D": "Meminta teman untuk mencari dan mengirimkan materi yang dibutuhkan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Penggunaan kata kunci yang tepat merupakan langkah awal yang krusial dalam pencarian materi daring agar hasil pencarian relevan dan efisien[cite: 63]."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Seorang mahasiswa menemukan artikel ilmiah daring dan ingin mengevaluasi kualitasnya. Kriteria evaluasi yang paling relevan untuk menentukan kredibilitas sumber materi pembelajaran terbuka adalah...",
+    "pilihan": {
+      "A": "Jumlah gambar dan video yang terdapat dalam artikel tersebut",
+      "B": "Popularitas situs web tempat artikel tersebut diterbitkan",
+      "C": "Kredibilitas penulis, kebaruan informasi, dan adanya referensi yang valid",
+      "D": "Panjang artikel dan kemudahan bahasa yang digunakan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Evaluasi materi pembelajaran terbuka harus mempertimbangkan otoritas penulis, relevansi waktu informasi, serta kekuatan referensi yang mendukung isi materi tersebut[cite: 72]."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Teknik membaca efektif yang tepat untuk menyaring informasi penting dari teks yang panjang sebelum membaca secara mendalam disebut...",
+    "pilihan": {
+      "A": "Membaca intensif",
+      "B": "Membaca kritis",
+      "C": "Membaca ekstensif",
+      "D": "Membaca sekilas (skimming)"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Skimming adalah teknik membaca cepat untuk mendapatkan gambaran umum isi teks sebelum melakukan pembacaan mendalam, sehingga efisien untuk menyaring informasi penting dari teks panjang[cite: 80]."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Metode pencatatan Cornell digunakan untuk mencatat materi pembelajaran secara efektif. Karakteristik utama metode Cornell adalah...",
+    "pilihan": {
+      "A": "Mencatat semua informasi secara kronologis tanpa pemilahan",
+      "B": "Membagi halaman menjadi kolom catatan, kolom pertanyaan, dan area ringkasan",
+      "C": "Menggunakan peta pikiran bercabang dengan warna berbeda untuk setiap topik",
+      "D": "Mencatat hanya kalimat pertama dari setiap paragraf materi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Metode Cornell membagi halaman catatan menjadi tiga bagian, yaitu kolom catatan utama, kolom pertanyaan kunci di sebelah kiri, dan area ringkasan di bagian bawah halaman[cite: 88]."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Menulis refleksi merupakan kegiatan belajar yang penting. Tujuan utama menulis refleksi dalam konteks pembelajaran adalah...",
+    "pilihan": {
+      "A": "Meningkatkan pemahaman diri terhadap proses dan pengalaman belajar yang telah dilalui",
+      "B": "Membuat laporan formal kepada instruktur tentang kegiatan yang dilakukan",
+      "C": "Menyalin kembali materi yang telah dipelajari agar mudah diingat",
+      "D": "Menghasilkan karya tulis ilmiah yang siap dipublikasikan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Menulis refleksi bertujuan agar pelajar dapat mengevaluasi pengalaman belajarnya, memahami kekuatan dan kelemahannya, serta merencanakan perbaikan untuk pembelajaran berikutnya[cite: 96]."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Media massa memiliki peran yang signifikan dalam kehidupan masyarakat. Fungsi utama media massa dalam masyarakat adalah...",
+    "pilihan": {
+      "A": "Menghibur masyarakat tanpa memperhatikan nilai edukatif",
+      "B": "Menyebarkan iklan komersial kepada khalayak luas",
+      "C": "Menginformasikan, mendidik, menghibur, dan mempengaruhi opini publik",
+      "D": "Melayani kepentingan pemerintah dalam menyampaikan kebijakan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Media massa menjalankan empat fungsi utama, yaitu sebagai sumber informasi, sarana pendidikan, hiburan bagi masyarakat, serta agen yang membentuk dan mempengaruhi opini publik[cite: 103]."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Literasi media adalah kemampuan seseorang dalam memahami dan menggunakan media secara kritis. Komponen inti literasi media yang paling fundamental adalah...",
+    "pilihan": {
+      "A": "Kemampuan memproduksi konten media untuk kepentingan komersial",
+      "B": "Kemampuan mengoperasikan perangkat lunak pengeditan video secara profesional",
+      "C": "Kemampuan mengakses internet dengan kecepatan tinggi",
+      "D": "Kemampuan mengakses, menganalisis, mengevaluasi, dan menciptakan pesan dalam berbagai bentuk media"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Literasi media mencakup empat kemampuan inti, yaitu mengakses berbagai jenis media, menganalisis isinya secara kritis, mengevaluasi kualitas dan kebenarannya, serta mampu menciptakan pesan media sendiri[cite: 111]."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Pers memiliki peran penting dalam demokrasi. Peran pers yang paling mendasar dalam sistem demokrasi adalah sebagai...",
+    "pilihan": {
+      "A": "Alat propaganda pemerintah kepada rakyat",
+      "B": "Pilar keempat demokrasi yang mengawasi kekuasaan",
+      "C": "Penyedia hiburan utama bagi masyarakat luas",
+      "D": "Lembaga komersial yang berorientasi pada keuntungan semata"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Pers disebut sebagai pilar keempat demokrasi karena berperan mengawasi dan mengontrol kekuasaan tiga pilar lainnya, yaitu eksekutif, legislatif, dan yudikatif demi kepentingan publik[cite: 119]."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Media massa digital berbeda dari media massa tradisional dalam hal cara penyampaian pesan. Perbedaan paling mendasar antara media massa digital and media massa tradisional adalah...",
+    "pilihan": {
+      "A": "Media digital memungkinkan interaksi dua arah secara langsung, sedangkan media tradisional bersifat satu arah",
+      "B": "Media digital hanya dapat diakses oleh kalangan terpelajar",
+      "C": "Media tradisional lebih akurat dan terpercaya dibandingkan media digital",
+      "D": "Media digital tidak memerlukan jaringan distribusi untuk menyebarkan informasi"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Keunggulan utama media massa digital adalah sifatnya yang interaktif, memungkinkan audiens merespons, berkomentar, dan berbagi konten secara langsung, berbeda dengan media tradisional yang komunikasinya satu arah[cite: 128]."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Internet dan media sosial telah mengubah pola komunikasi masyarakat. Dampak paling signifikan media sosial terhadap pola komunikasi adalah...",
+    "pilihan": {
+      "A": "Mengurangi kebutuhan masyarakat terhadap informasi terkini",
+      "B": "Menghilangkan peran media massa konvensional secara permanen",
+      "C": "Memungkinkan setiap individu menjadi produsen dan konsumen informasi sekaligus",
+      "D": "Menyederhanakan proses verifikasi informasi bagi masyarakat umum"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Media sosial melahirkan fenomena prosumer, di mana individu dapat sekaligus mengonsumsi informasi yang dibuat orang lain dan memproduksi serta menyebarkan informasi miliknya sendiri[cite: 136]."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Digital citizenship atau kewargaan digital merujuk pada norma perilaku di dunia maya. Konsep digital citizenship dalam konteks jurnalisme digital mengandung prinsip utama...",
+    "pilihan": {
+      "A": "Kebebasan penuh untuk menyebarkan informasi tanpa batas dan tanggung jawab",
+      "B": "Prioritas mengutamakan kecepatan berita di atas akurasi informasi",
+      "C": "Penggunaan media sosial hanya untuk kepentingan pribadi semata",
+      "D": "Tanggung jawab etis dalam memproduksi dan menyebarkan konten digital"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Digital citizenship menekankan bahwa setiap pengguna media digital, termasuk jurnalis warga, harus menjalankan kebebasan berekspresi secara etis dan bertanggung jawab atas konten yang mereka buat dan sebarkan[cite: 145]."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Citizen journalism atau jurnalisme warga berkembang pesat di era media digital. Yang membedakan citizen journalism dari jurnalisme profesional adalah...",
+    "pilihan": {
+      "A": "Citizen journalism selalu menghasilkan berita yang lebih akurat dan mendalam",
+      "B": "Citizen journalism dilakukan oleh masyarakat biasa tanpa latar belakang pelatihan jurnalistik formal",
+      "C": "Citizen journalism dibiayai oleh institusi media besar secara resmi",
+      "D": "Citizen journalism terikat pada kode etik jurnalistik nasional yang ketat"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Citizen journalism adalah praktik jurnalisme yang dilakukan oleh masyarakat umum, bukan jurnalis profesional, sehingga tidak melalui pelatihan formal dan umumnya tidak terikat pada standar etika jurnalistik yang baku[cite: 153]."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Literasi informasi merupakan kemampuan penting di era digital. Definisi yang paling tepat untuk literasi informasi adalah...",
+    "pilihan": {
+      "A": "Kemampuan mengenali kebutuhan informasi, menemukan, mengevaluasi, dan menggunakannya secara efektif",
+      "B": "Kemampuan membaca dan memahami buku teks ilmiah secara cepat",
+      "C": "Penguasaan teknik mesin pencari internet untuk mendapatkan hasil optimal",
+      "D": "Kemampuan menyimpan dan mengorganisasi data dalam format digital"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Literasi informasi mencakup siklus lengkap pengelolaan informasi, mulai dari kesadaran akan kebutuhan informasi, proses pencarian, penilaian kualitas, hingga pemanfaatannya secara tepat dan etis[cite: 161]."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Model literasi informasi memberikan kerangka kerja sistematis dalam pengelolaan informasi. Salah satu model literasi informasi yang terkenal dan banyak digunakan adalah model Big6. Tahap pertama dalam model Big6 adalah...",
+    "pilihan": {
+      "A": "Pengспользование informasi",
+      "B": "Strategi pencarian informasi",
+      "C": "Pendefinisian tugas",
+      "D": "Evaluasi hasil"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Tahap pertama model Big6 adalah pendefinisian tugas, yaitu mengidentifikasi masalah informasi yang dihadapi dan menentukan jenis informasi apa yang dibutuhkan untuk menyelesaikannya[cite: 170]."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Fake news atau berita palsu merupakan tantangan besar di era digital. Ciri utama yang membedakan fake news dari berita faktual adalah...",
+    "pilihan": {
+      "A": "Berita palsu selalu ditulis dalam bahasa yang sulit dipahami",
+      "B": "Berita palsu hanya tersebar melalui media cetak",
+      "C": "Berita palsu selalu berasal dari negara lain",
+      "D": "Berita palsu dibuat dan disebarkan dengan sengaja untuk menyesatkan pembaca"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Ciri utama fake news adalah adanya unsur kesengajaan dalam pembuatan dan penyebaran informasi yang tidak benar atau menyesatkan, berbeda dari kesalahan jurnalistik yang tidak disengaja[cite: 179]."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Konsep 'upstream' dalam konteks literasi informasi berkaitan dengan strategi menghadapi penyebaran informasi yang tidak akurat. Pendekatan upstream berarti...",
+    "pilihan": {
+      "A": "Merespons dan membantah berita palsu setelah berita tersebut telah tersebar luas",
+      "B": "Mencegah penyebaran informasi palsu sejak awal sebelum viral di masyarakat",
+      "C": "Melaporkan penyebar berita palsu kepada pihak berwenang",
+      "D": "Membuat konten tandingan yang lebih menarik dari berita palsu"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Pendekatan upstream dalam literasi informasi berfokus pada pencegahan proaktif penyebaran misinformasi sebelum menjangkau khalayak luas, bukan sekadar merespons setelah kerusakan informasi terjadi[cite: 186]."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Strategi 'Read Laterally' digunakan untuk memverifikasi kebenaran informasi daring. Teknik Read Laterally dilakukan dengan cara...",
+    "pilihan": {
+      "A": "Membaca artikel dari awal hingga akhir secara berulang-ulang",
+      "B": "Hanya membaca judul dan paragraf pertama setiap artikel",
+      "C": "Membuka tab lain untuk mencari informasi tentang sumber berita dari situs lain secara bersamaan",
+      "D": "Membandingkan dua versi artikel dari situs yang sama"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Read Laterally adalah teknik verifikasi dengan cara meninggalkan sementara artikel yang sedang dibaca untuk mencari reputasi dan kredibilitas sumbernya melalui situs-situs lain yang independen[cite: 193]."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Wikipedia dikenal sebagai ensiklopedia bebas yang dapat disunting oleh siapa saja. Kelemahan utama Wikipedia sebagai sumber referensi akademik adalah...",
+    "pilihan": {
+      "A": "Kontennya dapat diubah oleh siapa saja sehingga akurasi informasinya tidak selalu terjamin",
+      "B": "Wikipedia hanya tersedia dalam bahasa Inggris saja",
+      "C": "Wikipedia tidak dapat diakses secara gratis oleh publik umum",
+      "D": "Wikipedia tidak memiliki daftar referensi pada setiap artikelnya"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Sifat Wikipedia yang dapat disunting secara bebas oleh pengguna mana pun menjadi kelemahan utamanya sebagai referensi akademik, karena informasi yang tersaji berpotensi tidak akurat atau bias[cite: 200]."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Pengembangan media digital memerlukan pemahaman tentang berbagai jenis platform. Yang termasuk dalam kategori media digital adalah...",
+    "pilihan": {
+      "A": "Koran cetak harian dan majalah mingguan",
+      "B": "Siaran radio AM dan FM konvensional",
+      "C": "Baliho dan spanduk iklan luar ruang",
+      "D": "Blog, podcast, dan platform berbagi video daring"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Media digital mencakup semua platform berbasis internet yang memungkinkan pembuatan, distribusi, dan konsumsi konten secara digital, termasuk blog, podcast, dan platform video seperti YouTube[cite: 208]."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Dalam memilih media digital untuk keperluan pembelajaran, pertimbangan yang paling penting adalah...",
+    "pilihan": {
+      "A": "Popularitas platform di kalangan selebriti dan influencer",
+      "B": "Kesesuaian fitur platform dengan tujuan pembelajaran dan karakteristik pengguna",
+      "C": "Biaya langganan platform yang paling murah di pasaran",
+      "D": "Jumlah iklan yang ditampilkan pada tampilan antarmuka platform"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Pemilihan media digital yang tepat harus didasarkan pada kesesuaian antara fitur dan kapabilitas platform dengan tujuan spesifik pembelajaran serta kebutuhan dan kemampuan penggunanya[cite: 214]."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Proses pembuatan media digital untuk pembelajaran memerlukan perencanaan yang matang. Tahap awal yang wajib dilakukan sebelum membuat konten media digital pembelajaran adalah...",
+    "pilihan": {
+      "A": "Menetapkan tujuan konten, mengidentifikasi audiens sasaran, dan merencanakan struktur materi",
+      "B": "Langsung merekam video tanpa naskah agar terlihat lebih natural",
+      "C": "Menentukan platform distribusi sebelum menentukan jenis konten",
+      "D": "Mengumpulkan perangkat keras canggih sebelum memulai produksi konten"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Perencanaan yang matang mencakup penetapan tujuan yang jelas, pemahaman tentang siapa audiens yang dituju, dan penyusunan struktur materi yang logis sebelum masuk ke tahap produksi[cite: 224]."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Pendidikan Terbuka merupakan filosofi dan praktik pendidikan yang menekankan keterbukaan akses. Prinsip utama Pendidikan Terbuka adalah...",
+    "pilihan": {
+      "A": "Pendidikan hanya diperuntukkan bagi mereka yang memenuhi persyaratan akademik tertentu",
+      "B": "Sumber belajar dikontrol ketat oleh institusi pendidikan formal",
+      "C": "Pengetahuan dan sumber belajar dapat diakses secara bebas oleh siapa saja tanpa hambatan",
+      "D": "Penilaian hasil belajar dilakukan secara terbuka di hadapan publik"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Pendidikan Terbuka berlandaskan prinsip bahwa akses terhadap pengetahuan adalah hak semua orang, sehingga hambatan berupa biaya, lokasi, maupun prasyarat akademik harus dihilangkan atau dikurangi[cite: 232]."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Keterbukaan akses dalam pendidikan dapat diwujudkan melalui berbagai bentuk. Yang paling tepat menggambarkan konsep Open Access dalam konteks sumber belajar adalah...",
+    "pilihan": {
+      "A": "Perpustakaan fisik yang membuka pintunya untuk umum tanpa biaya masuk",
+      "B": "Sistem pendidikan jarak jauh yang menerima semua calon mahasiswa",
+      "C": "Kebijakan pemerintah untuk menggratiskan biaya sekolah dasar",
+      "D": "Publikasi ilmiah dan sumber belajar yang tersedia secara daring tanpa biaya dan batasan hak cipta yang ketat"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Open Access dalam pendidikan merujuk pada ketersediaan karya ilmiah dan sumber belajar secara daring yang bebas diakses, diunduh, dan digunakan tanpa hambatan biaya maupun batasan lisensi yang ketat[cite: 240]."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Sumber Pembelajaran Terbuka atau Open Educational Resources (OER) memiliki karakteristik yang membedakannya dari sumber belajar biasa. Karakteristik utama OER adalah...",
+    "pilihan": {
+      "A": "Hanya dapat diakses oleh mahasiswa yang terdaftar di universitas tertentu",
+      "B": "Dapat digunakan, disesuaikan, dan disebarluaskan kembali secara bebas oleh siapa saja",
+      "C": "Tersedia secara gratis tetapi tidak boleh dimodifikasi dalam bentuk apapun",
+      "D": "Harus selalu dibuat oleh institusi pendidikan pemerintah resmi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "OER dicirikan oleh kebebasan penggunaannya yang mencakup hak untuk mengakses, memodifikasi, dan mendistribusikan ulang materi sesuai kebutuhan tanpa izin khusus dari pemiliknya[cite: 246]."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Hak cipta merupakan perlindungan hukum bagi pencipta karya. Pengertian hak cipta yang paling tepat adalah…",
+    "pilihan": {
+      "A": "Hak eksklusif yang diberikan kepada pencipta untuk mengontrol penggunaan dan distribusi karya mereka",
+      "B": "Izin yang diberikan oleh pemerintah kepada perusahaan untuk memproduksi barang tertentu",
+      "C": "Kewajiban pencipta untuk mendaftarkan karyanya kepada lembaga hak cipta nasional",
+      "D": "Perjanjian antara pencipta dan konsumen tentang cara menggunakan produk"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Hak cipta adalah hak hukum eksklusif yang secara otomatis dimiliki oleh pencipta atas karyanya, memberikan pencipta kendali penuh atas cara karya tersebut digunakan, digandakan, dan didistribusikan[cite: 248]."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Seorang pelajar ingin menggunakan gambar dari internet untuk tugas kuliahnya. Berdasarkan prinsip hak cipta, tindakan yang paling tepat adalah…",
+    "pilihan": {
+      "A": "Menggunakan gambar tersebut karena sudah tersedia di internet secara bebas",
+      "B": "Mengubah sedikit gambar tersebut agar tidak terdeteksi sebagai karya orang lain",
+      "C": "Mencari gambar berlisensif bebas atau meminta izin kepada pemilik hak cipta",
+      "D": "Menghapus tanda air pada gambar sebelum menggunakannya dalam tugas"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Penggunaan karya orang lain yang dilindungi hak cipta tanpa izin merupakan pelanggaran hukum[cite: 251]. Tindakan yang benar adalah menggunakan karya dengan lisensi terbuka atau mendapatkan izin resmi dari pemiliknya[cite: 252]."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Creative Commons (CC) adalah sistem lisensi yang memberikan fleksibilitas dalam berbagi karya. Arti dari lisensi Creative Commons CC BY adalah…",
+    "pilihan": {
+      "A": "Karya tidak boleh digunakan untuk tujuan komersial dalam kondisi apapun",
+      "B": "Karya hanya boleh digunakan dalam bentuk aslinya tanpa modifikasi",
+      "C": "Karya sepenuhnya bebas dari hak cipta dan masuk domain publik",
+      "D": "Karya boleh digunakan dan dimodifikasi asalkan pencipta aslinya dicantumkan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Lisensi CC BY (Attribution) memungkinkan pengguna untuk menggunakan, memodifikasi, dan mendistribusikan karya untuk keperluan apapun, termasuk komersial, dengan syarat mencantumkan nama pencipta aslinya[cite: 256]."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Terdapat berbagai jenis lisensi Creative Commons dengan tingkat keterbatasan yang berbeda. Lisensi Creative Commons yang paling ketat, karena melarang penggunaan komersial dan modifikasi, adalah…",
+    "pilihan": {
+      "A": "CC BY-SA (Attribution ShareAlike)",
+      "B": "CC BY-NC-ND (Attribution NonCommercial NoDerivatives)",
+      "C": "CC BY-ND (Attribution NoDerivatives)",
+      "D": "CC BY-NC (Attribution NonCommercial)"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "CC BY-NC-ND adalah lisensi Creative Commons paling restriktif karena mewajibkan atribusi, melarang penggunaan komersial (NC), dan melarang pembuatan karya turunan (ND) dalam bentuk apapun[cite: 259]."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Warga digital (digital citizen) adalah seseorang yang menggunakan teknologi informasi dan komunikasi secara aktif. Ciri utama seorang warga digital yang baik adalah…",
+    "pilihan": {
+      "A": "Menggunakan teknologi secara bertanggung jawab, aman, dan beretika",
+      "B": "Menghabiskan waktu sebanyak mungkin di media sosial setiap hari",
+      "C": "Memiliki dan menggunakan perangkat digital terbaru dan tercanggih",
+      "D": "Mampu memprogram perangkat lunak dan aplikasi digital secara mandiri"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Warga digital yang baik tidak hanya mampu menggunakan teknologi, tetapi juga melakukannya dengan penuh tanggung jawab, menjaga keamanan diri dan orang lain, serta mematuhi norma etika dalam lingkungan digital[cite: 262]."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Konsep digital citizenship mencakup sembilan elemen yang diidentifikasi oleh Mike Ribble. Elemen digital citizenship yang berkaitan dengan hak dan kewajiban seseorang dalam penggunaan teknologi adalah…",
+    "pilihan": {
+      "A": "Digital commerce",
+      "B": "Digital communication",
+      "C": "Digital rights and responsibilities",
+      "D": "Digital health and wellness"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Elemen digital rights and responsibilities dalam konsep digital citizenship membahas kebebasan yang dimiliki pengguna teknologi di dunia maya beserta kewajiban etis yang menyertainya[cite: 265]."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Lingkungan digital membawa dampak yang kompleks bagi kehidupan manusia. Dampak negatif lingkungan digital yang berkaitan dengan kesehatan fisik pengguna adalah…",
+    "pilihan": {
+      "A": "Meningkatnya kemampuan multitasking pengguna media digital",
+      "B": "Terbukanya akses informasi kesehatan secara lebih luas",
+      "C": "Meningkatnya koneksi sosial melalui platform daring",
+      "D": "Gangguan postur tubuh dan kelelahan mata akibat penggunaan layar berlebihan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Paparan layar digital dalam jangka panjang dan posisi duduk yang tidak ergonomis saat menggunakan perangkat digital menimbulkan dampak fisik seperti gangguan postur tulang belakang dan kelelahan mata[cite: 268]."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Pekerjaan di era digital mengalami pergeseran yang signifikan dibandingkan era sebelumnya. Fenomena yang menggambarkan pergeseran pekerjaan di era digital adalah…",
+    "pilihan": {
+      "A": "Meningkatnya kebutuhan tenaga kerja untuk pekerjaan manufaktur berbasis tangan",
+      "B": "Munculnya jenis pekerjaan baru seperti data scientist, content creator, dan UI/UX designer",
+      "C": "Kembalinya dominasi pekerjaan pertanian sebagai sektor utama ekonomi",
+      "D": "Berkurangnya kebutuhan akan kemampuan berpikir kritis di tempat kerja"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Era digital menciptakan ekosistem pekerjaan baru yang sebelumnya tidak ada, didorong oleh kebutuhan industri akan pengelolaan data, produksi konten digital, dan pengembangan pengalaman pengguna[cite: 271]."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Universitas Terbuka (UT) sebagai institusi pendidikan terbuka menerapkan sistem pembelajaran jarak jauh. Keunggulan utama sistem belajar UT dibandingkan perguruan tinggi konvensional adalah…",
+    "pilihan": {
+      "A": "Memberikan fleksibilitas waktu dan tempat belajar sehingga dapat diakses siapa saja tanpa batas geografis",
+      "B": "Menawarkan program studi eksklusif yang tidak tersedia di perguruan tinggi manapun",
+      "C": "Mewajibkan mahasiswa hadir setiap hari di kampus untuk kegiatan praktikum",
+      "D": "Memiliki rasio dosen mahasiswa yang paling rendah di antara perguruan tinggi negeri"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Sebagai perguruan tinggi terbuka dan jarak jauh, UT memungkinkan mahasiswanya belajar kapan saja dan di mana saja, menjangkau peserta didik di seluruh Indonesia dan bahkan luar negeri tanpa terikat jadwal tatap muka[cite: 275]."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Dalam konteks media sosial, fenomena “echo chamber” sering dikaitkan dengan literasi media. Yang dimaksud echo chamber dalam konteks media digital adalah…",
+    "pilihan": {
+      "A": "Fitur pengulangan otomatis konten yang sama pada platform video",
+      "B": "Ruang diskusi daring yang terbuka untuk semua perspektif yang beragam",
+      "C": "Kondisi di mana seseorang hanya terpapar informasi yang sesuai dengan keyakinannya sendiri",
+      "D": "Teknik rekaman suara yang digunakan dalam produksi podcast berkualitas tinggi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Echo chamber terbentuk ketika algoritma media sosial dan pilihan pengguna menciptakan lingkungan informasi yang hanya memperkuat pandangan yang sudah ada, sehingga mengurangi paparan terhadap perspektif berbeda[cite: 278]."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Seorang mahasiswa UT sedang mencari materi tentang sistem pemerintahan untuk tugas akademiknya. Ia menemukan dua sumber: Wikipedia dan jurnal ilmiah yang terindeks. Pertimbangan utama yang harus menentukan pilihannya adalah…",
+    "pilihan": {
+      "A": "Wikipedia lebih baik karena lebih mudah dipahami dan tidak memerlukan akses khusus",
+      "B": "Wikipedia lebih baik karena selalu diperbarui lebih sering dari jurnal ilmiah",
+      "C": "Jurnal ilmiah hanya dipilih jika tugas memerlukan lebih dari lima referensi",
+      "D": "Jurnal ilmiah lebih kredibel karena melalui proses tinjauan sejawat yang ketat"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Untuk keperluan akademik, jurnal ilmiah yang terindeks lebih dapat diandalkan karena setiap artikelnya telah melewati proses peer review oleh para pakar di bidangnya, menjamin kualitas dan akurasi informasi[cite: 282]."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Lisensi Creative Commons “ShareAlike” (SA) memiliki implikasi tertentu bagi pengguna karya. Ketentuan ShareAlike mengharuskan pengguna untuk…",
+    "pilihan": {
+      "A": "Membayar royalti kepada pencipta asli setiap kali karya disebarluaskan",
+      "B": "Mendistribusikan karya turunan dengan lisensi yang sama dengan karya aslinya",
+      "C": "Membagikan karya tersebut di media sosial minimal satu kali",
+      "D": "Mengirimkan salinan karya turunan kepada pencipta asli untuk persetujuan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Ketentuan ShareAlike bersifat viral atau copyleft, yang mengharuskan setiap karya turunan yang dibuat dari karya berlisensif SA harus disebarluaskan dengan lisensi yang identik dengan karya aslinya[cite: 286]."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Dalam upaya mengembangkan budaya belajar di era digital, peran individu sebagai pelajar mandiri sangat penting. Karakteristik utama pelajar mandiri (self-directed learner) di era digital adalah…",
+    "pilihan": {
+      "A": "Mampu menetapkan tujuan belajar sendiri, memilih sumber belajar, dan mengevaluasi kemajuannya secara mandiri",
+      "B": "Selalu mengandalkan instruktur untuk menentukan materi yang harus dipelajari",
+      "C": "Lebih menyukai belajar secara berkelompok daripada belajar sendiri",
+      "D": "Hanya belajar dari sumber-sumber yang direkomendasikan oleh lembaga pendidikan formal"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Pelajar mandiri memiliki otonomi penuh dalam proses belajarnya, mulai dari merencanakan tujuan, memilih strategi dan sumber belajar yang sesuai, hingga merefleksikan dan mengevaluasi pencapaiannya sendiri[cite: 289]."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Hoaks berbeda dari berita yang keliru secara tidak sengaja. Perbedaan mendasar antara hoaks dan misinformasi adalah…",
+    "pilihan": {
+      "A": "Hoaks hanya tersebar melalui aplikasi pesan instan, sedangkan misinformasi hanya di media berita",
+      "B": "Hoaks selalu berhubungan dengan isu politik, sedangkan misinformasi tentang kesehatan",
+      "C": "Hoaks dibuat dan disebarkan dengan niat untuk menipu, sedangkan misinformasi dapat terjadi tanpa kesengajaan",
+      "D": "Hoaks selalu dapat diidentifikasi dari bahasa yang digunakan, sedangkan misinformasi lebih sulit dikenali"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Perbedaan kunci antara hoaks (disinformasi) dan misinformasi terletak pada unsur kesengajaan[cite: 292]. Hoaks merupakan kebohongan yang sengaja dirancang untuk menipu, sementara misinformasi bisa tersebar karena kekeliruan tanpa niat jahat[cite: 293]."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Cyberbullying merupakan salah satu ancaman serius dalam lingkungan digital. Yang dimaksud dengan cyberbullying adalah…",
+    "pilihan": {
+      "A": "Serangan siber terhadap sistem keamanan komputer suatu institusi",
+      "B": "Perdebatan sengit antara pengguna di kolom komentar media sosial",
+      "C": "Penggunaan media digital secara berlebihan hingga mengganggu kehidupan sehari-hari",
+      "D": "Tindakan intimidasi, pelecehan, atau penghinaan yang dilakukan secara berulang melalui media digital"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Cyberbullying adalah bentuk perundungan yang menggunakan teknologi digital sebagai mediumnya, ditandai dengan tindakan menyakiti orang lain secara berulang melalui pesan, komentar, atau konten digital yang bersifat negatif[cite: 297]."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Seorang mahasiswa membuat video tutorial memasak dan mengunggahnya di platform berbagi video. Dalam konteks digital citizenship, hal yang harus diperhatikan mahasiswa tersebut terkait konten yang diunggah adalah…",
+    "pilihan": {
+      "A": "Memastikan video tersebut mendapatkan jumlah penonton yang sebanyak-banyaknya",
+      "B": "Memastikan semua musik, gambar, atau konten pihak ketiga yang digunakan telah mendapat izin atau berlisensif bebas",
+      "C": "Mengaga agar video tidak dapat diunduh oleh penonton manapun",
+      "D": "Memastikan video diunggah dalam resolusi tertinggi yang tersedia"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Sebagai warga digital yang bertanggung jawab, setiap pembuat konten harus menghormati hak cipta pihak ketiga dengan memastikan semua elemen yang digunakan dalam karyanya telah mendapat izin atau menggunakan lisensi terbuka[cite: 300]."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Analisis dua platform media digital: Blog pribadi dan kanal YouTube. Perbedaan utama antara kedua platform tersebut dari sisi format penyampaian konten adalah…",
+    "pilihan": {
+      "A": "Blog mengutamakan penyampaian konten berbasis teks tertulis, sedangkan YouTube berbasis video",
+      "B": "Blog hanya dapat diakses oleh pengguna terdaftar, sedangkan YouTube terbuka untuk semua",
+      "C": "Blog memerlukan perangkat khusus untuk diakses, sedangkan YouTube tidak",
+      "D": "Blog tidak memungkinkan adanya interaksi pembaca, sedangkan YouTube memungkinkan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Perbedaan mendasar antara blog dan YouTube terletak pada format kontennya[cite: 303]. Blog adalah platform penerbitan berbasis teks, sementara YouTube adalah platform berbagi dan penayangan konten video[cite: 304]."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Membandingkan dua pendekatan belajar: belajar mandiri menggunakan OER dan belajar melalui kursus daring berbayar bersertifikat. Keunggulan utama belajar melalui OER dibandingkan kursus berbayar bersertifikat adalah…",
+    "pilihan": {
+      "A": "OER selalu menghasilkan lulusan yang lebih kompeten secara profesional",
+      "B": "OER menyediakan sertifikat resmi yang diakui secara internasional",
+      "C": "OER dapat diakses tanpa biaya dan bebas disesuaikan dengan kebutuhan belajar",
+      "D": "OER menjamin interaksi langsung dengan instruktur berpengalaman"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Keunggulan utama OER adalah aksesibilitas tanpa biaya dan fleksibilitasnya untuk disesuaikan, dimodifikasi, dan didistribusikan ulang, sehingga lebih inklusif dibandingkan kursus berbayar yang bersifat tertutup[cite: 307]."
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Sebuah institusi pendidikan berencana mendigitalisasi semua bahan ajarnya dan menyebarluaskannya secara terbuka. Jenis lisensi Creative Commons yang paling tepat dipilih agar bahan ajar dapat digunakan dan dimodifikasi secara bebas untuk keperluan pendidikan, tetapi tidak untuk tujuan komersial, adalah…",
+    "pilihan": {
+      "A": "CC BY (Attribution)",
+      "B": "CC BY-ND (Attribution NoDerivatives)",
+      "C": "CC BY-SA (Attribution ShareAlike)",
+      "D": "CC BY-NC-SA (Attribution NonCommercial ShareAlike)"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "CC BY-NC-SA memungkinkan penggunaan dan modifikasi karya secara bebas dengan syarat mencantumkan atribusi, tidak digunakan untuk tujuan komersial, dan karya turunan disebarluaskan dengan lisensi yang sama[cite: 310]."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Seorang warga digital menemukan berita mengejutkan di media sosial yang mengklaim penemuan obat baru. Urutan tindakan yang paling tepat sebagai warga digital yang literat adalah…",
+    "pilihan": {
+      "A": "Langsung membagikan berita kepada semua kontak agar informasi menyebar cepat",
+      "B": "Memeriksa kredibilitas sumber, mencari konfirmasi dari sumber resmi, baru memutuskan untuk membagikan atau tidak",
+      "C": "Melaporkan berita tersebut langsung kepada pihak berwenang tanpa membacanya terlebih dahulu",
+      "D": "Mengabaikan berita tersebut karena semua berita di media sosial tidak dapat dipercaya"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Warga digital yang literat akan menerapkan prinsip verifikasi sebelum bertindak, yaitu menelusuri sumber berita, mengecek kebenaran informasi dari sumber tepercaya, dan membuat keputusan berbagi berdasarkan penilaian yang rasional[cite: 313]."
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Konsep keberlanjutan lingkungan digital berkaitan dengan tanggung jawab warga digital terhadap dampak ekologis penggunaan teknologi. Contoh tindakan warga digital yang berkontribusi pada keberlanjutan lingkungan digital adalah…",
+    "pilihan": {
+      "A": "Menghapus email dan file yang tidak diperlukan secara berkala untuk mengurangi beban penyimpanan server",
+      "B": "Mengunggah konten digital sebanyak mungkin untuk meningkatkan aktivitas internet",
+      "C": "Menggunakan perangkat elektronik terbaru setiap tahun untuk mengikuti perkembangan teknologi",
+      "D": "Meningkatkan penggunaan streaming video beresolusi tinggi untuk mendukung industri konten digital"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Pengelolaan data digital secara bijak, seperti menghapus file yang tidak diperlukan, berkontribusi pada pengurangan konsumsi energi pusat data dan karbon digital, yang merupakan bagian dari tanggung jawab warga digital terhadap lingkungan[cite: 316]."
+  }
+]

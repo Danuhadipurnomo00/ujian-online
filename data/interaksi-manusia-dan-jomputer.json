@@ -1,0 +1,938 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Apakah yang menjadi fokus utama dalam interaksi manusia dan komputer?",
+    "pilihan": {
+      "A": "Perangkat keras komputer",
+      "B": "Antarmuka pengguna",
+      "C": "Sistem operasi",
+      "D": "Jaringan komputer"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Fokus utama IMK adalah antarmuka yang menjadi jembatan interaksi antara manusia dan sistem komputer."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Komponen utama antarmuka manusia dan komputer meliputi?",
+    "pilihan": {
+      "A": "Processor, memori, dan storage",
+      "B": "Pengguna, komputer, dan lingkungan",
+      "C": "Keyboard, mouse, dan printer",
+      "D": "Software, hardware, dan firmware"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Tiga komponen utama yaitu pengguna (manusia), komputer (sistem), dan lingkungan tempat interaksi terjadi."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Salah satu tujuan mempelajari interaksi manusia dan komputer adalah untuk?",
+    "pilihan": {
+      "A": "Menciptakan perangkat keras yang lebih cepat",
+      "B": "Meningkatkan keamanan jaringan",
+      "C": "Merancang antarmuka yang mudah digunakan",
+      "D": "Mengembangkan algoritma pemrograman"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Tujuan utama IMK adalah menciptakan antarmuka yang efisien, efektif, dan memuaskan bagi pengguna."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Apa yang dimaksud dengan 'antarmuka' dalam konteks IMK?",
+    "pilihan": {
+      "A": "Bagian dalam komputer yang mengolah data",
+      "B": "Media yang menghubungkan pengguna dengan sistem",
+      "C": "Perangkat lunak pengolah kata",
+      "D": "Jaringan komunikasi antar komputer"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Antarmuka adalah media atau titik interaksi antara pengguna manusia dan sistem komputer."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Siapa yang menjadi aktor utama dalam interaksi manusia dan komputer?",
+    "pilihan": {
+      "A": "Programmer",
+      "B": "Administrator sistem",
+      "C": "Pengguna akhir",
+      "D": "Desainer grafis"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Pengguna akhir adalah aktor utama yang berinteraksi langsung dengan sistem komputer melalui antarmuka."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Langkah pertama dalam pengembangan antarmuka adalah?",
+    "pilihan": {
+      "A": "Pengujian pengguna",
+      "B": "Analisis kebutuhan pengguna",
+      "C": "Implementasi kode program",
+      "D": "Desain visual antarmuka"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Analisis kebutuhan pengguna merupakan langkah awal untuk memahami apa yang diinginkan dan dibutuhkan pengguna."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Metode yang digunakan untuk mengumpulkan data dari pengguna dalam pengembangan antarmuka disebut?",
+    "pilihan": {
+      "A": "Prototyping",
+      "B": "Wawancara",
+      "C": "Debugging",
+      "D": "Compiling"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Wawancara adalah teknik pengumpulan data langsung dengan pengguna untuk memahami kebutuhan mereka."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Tujuan dari prototyping dalam pengembangan antarmuka adalah?",
+    "pilihan": {
+      "A": "Menulis kode program final",
+      "B": "Menguji keamanan sistem",
+      "C": "Mendapatkan umpan balik awal dari pengguna",
+      "D": "Mengoptimalkan performa perangkat keras"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Prototyping bertujuan membuat model awal antarmuka untuk mendapatkan umpan balik pengguna sebelum pengembangan penuh."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Salah satu prinsip desain antarmuka yang baik adalah?",
+    "pilihan": {
+      "A": "Konsistensi dalam tata letak dan istilah",
+      "B": "Menggunakan banyak warna cerah",
+      "C": "Menyembunyikan semua navigasi",
+      "D": "Memprioritaskan estetika di atas fungsi"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Konsistensi membantu pengguna belajar dan menggunakan antarmuka dengan lebih mudah dan efisien."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Proses evaluasi antarmuka dengan melibatkan pengguna akhir dikenal sebagai?",
+    "pilihan": {
+      "A": "Usability testing",
+      "B": "Code review",
+      "C": "System audit",
+      "D": "Network scanning"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Usability testing adalah evaluasi antarmuka oleh pengguna akhir untuk mengidentifikasi masalah kegunaan."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Dalam pemodelan sistem pengolah, model yang menggambarkan bagaimana manusia memproses informasi disebut?",
+    "pilihan": {
+      "A": "Modeling matematika",
+      "B": "Model kognitif",
+      "C": "Model fisik",
+      "D": "Model jaringan"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Model kognitif menjelaskan proses mental manusia dalam menerima, mengolah, dan merespon informasi."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Komponen utama dalam model pengolah informasi manusia meliputi?",
+    "pilihan": {
+      "A": "Sensor, memori, dan prosesor",
+      "B": "CPU, RAM, dan hard disk",
+      "C": "Keyboard, monitor, dan mouse",
+      "D": "Input, output, dan storage"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Model pengolah informasi manusia terdiri dari sensor untuk input, memori untuk penyimpanan, dan prosesor untuk pengolahan."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Proses dalam memori yang menyimpan informasi untuk waktu singkat disebut?",
+    "pilihan": {
+      "A": "Memori jangka panjang",
+      "B": "Memori sensorik",
+      "C": "Memori jangka pendek",
+      "D": "Memori visual"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Memori jangka pendek menyimpan informasi untuk sementara, biasanya dalam hitungan detik hingga menit."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Teori yang menjelaskan batasan kapasitas memori jangka pendek manusia adalah?",
+    "pilihan": {
+      "A": "Teori Miller",
+      "B": "Teori Piaget",
+      "C": "Teori Vygotsky",
+      "D": "Teori Freud"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Teori Miller menyatakan kapasitas memori jangka pendek manusia adalah sekitar 7 plus minus 2 item."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Salah satu faktor yang mempengaruhi kinerja sistem pengolah manusia adalah?",
+    "pilihan": {
+      "A": "Warna monitor",
+      "B": "Kecepatan internet",
+      "C": "Tingkat stres pengguna",
+      "D": "Jenis sistem operasi"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Tingkat stres dapat mengganggu konsentrasi dan mengurangi efisiensi pemrosesan informasi oleh manusia."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Pancaindera yang paling dominan digunakan dalam interaksi dengan komputer adalah?",
+    "pilihan": {
+      "A": "Indra peraba",
+      "B": "Indra penciuman",
+      "C": "Indra penglihatan",
+      "D": "Indra perasa"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Indra penglihatan sangat dominan karena pengguna melihat antarmuka visual seperti teks, gambar, dan ikon."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Faktor lingkungan sekitar yang dapat mempengaruhi interaksi manusia dan komputer adalah?",
+    "pilihan": {
+      "A": "Pencahayaan ruangan",
+      "B": "Jenis prosesor",
+      "C": "Kapasitas hard disk",
+      "D": "Versi sistem operasi"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Pencahayaan ruangan mempengaruhi kenyamanan visual pengguna saat berinteraksi dengan antarmuka komputer."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Manakah dari berikut ini yang BUKAN merupakan bagian dari sistem penglihatan manusia yang mempengaruhi interaksi dengan komputer?",
+    "pilihan": {
+      "A": "Tulang pendengaran",
+      "B": "Sistem saraf optik",
+      "C": "Kornea dan lensa mata",
+      "D": "Reseptor pada retina"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Tulang pendengaran adalah bagian dari sistem pendengaran, bukan sistem penglihatan."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Fenomena 'afterimage' pada mata manusia terjadi karena...",
+    "pilihan": {
+      "A": "Pigmen pada reseptor retina membutuhkan waktu untuk regenerasi",
+      "B": "Kecepatan rambat cahaya rendah",
+      "C": "Kelemahan otot siliaris",
+      "D": "Gangguan pada kornea"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Afterimage terjadi karena pigmen pada sel kerucut dan batang retina memerlukan waktu untuk pulih setelah terpapar cahaya intens."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Dalam konteks lingkungan sekitar, tingkat pencahayaan yang terlalu rendah dapat menyebabkan...",
+    "pilihan": {
+      "A": "Peningkatan kenyamanan visual",
+      "B": "Penurunan ketajaman penglihatan dan kelelahan mata",
+      "C": "Peningkatan kontras warna",
+      "D": "Percepatan regenerasi pigmen retina"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Pencahayaan rendah mengurangi kemampuan mata untuk melihat detail, menyebabkan ketegangan dan kelelahan mata."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Model interaksi manusia-komputer yang menekankan siklus eksekusi dan evaluasi dari pengguna disebut model...",
+    "pilihan": {
+      "A": "Model kognitif pengguna",
+      "B": "Model antarmuka berorientasi objek",
+      "C": "Model dialog terstruktur",
+      "D": "Model siklus tindakan Norman"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Model Norman terdiri dari tujuh tahap yang mencakup eksekusi dan evaluasi tindakan pengguna."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Kerangka kerja interaksi yang membagi proses menjadi 'pengguna', 'sistem', dan 'saluran interaksi' disebut...",
+    "pilihan": {
+      "A": "Kerangka kerja interaksi langsung",
+      "B": "Kerangka kerja tiga komponen",
+      "C": "Kerangka kerja kognitif",
+      "D": "Kerangka kerja berbasis tugas"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Kerangka kerja tiga komponen membagi interaksi menjadi pengguna, sistem, dan saluran yang menghubungkan keduanya."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Dalam kerangka kerja untuk memahami interaksi, konsep 'kesenjangan eksekusi' mengacu pada...",
+    "pilihan": {
+      "A": "Jarak antara niat pengguna dan tindakan yang diperlukan",
+      "B": "Perbedaan antara tujuan pengguna dan hasil sistem",
+      "C": "Perbedaan antara persepsi pengguna dan antarmuka",
+      "D": "Waktu respons sistem yang lambat"
+    },
+    "kunci_jawanan": "A",
+    "pembahasan": "Ksenjangan eksekusi adalah kesulitan pengguna dalam menerjemahkan niat menjadi tindakan fisik yang sesuai."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "'Kesenjangan evaluasi' dalam kerangka kerja Norman terjadi ketika...",
+    "pilihan": {
+      "A": "Pengguna tidak dapat menafsirkan umpan balik sistem",
+      "B": "Sistem gagal merespons input",
+      "C": "Tindakan pengguna tidak sesuai dengan model sistem",
+      "D": "Antarmuka tidak estetis"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Kesenjangan evaluasi adalah kesulitan pengguna dalam memahami umpan balik dari sistem."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Manakah dari berikut ini yang merupakan contoh 'ijin' dalam kerangka kerja interaksi?",
+    "pilihan": {
+      "A": "Menu dropdown yang diklik",
+      "B": "Warna tombol yang pudar",
+      "C": "Bunyi klik saat tombol ditekan",
+      "D": "Pesan error pada layar"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Ijinan memandu pengguna tentang kemungkinan tindakan, seperti tombol yang pudar menunjukkan tidak dapat diklik."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Mengatasi kompleksitas dalam interaksi manusia-komputer sering dilakukan dengan menyembunyikan rincian yang tidak perlu, dikenal sebagai...",
+    "pilihan": {
+      "A": "Enkapsulasi",
+      "B": "Dekomposisi",
+      "C": "Abstraksi",
+      "D": "Hierarki"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Abstraksi menyembunyikan detail kompleks untuk memberikan pandangan yang lebih sederhana kepada pengguna."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Teknik untuk memecah tugas kompleks menjadi sub-tugas yang lebih kecil dan mudah dikelola disebut...",
+    "pilihan": {
+      "A": "Abstraksi",
+      "B": "Delegasi",
+      "C": "Generalisasi",
+      "D": "Dekomposisi"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Dekomposisi memecah masalah besar menjadi bagian-bagian yang lebih kecil dan lebih mudah ditangani."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Penggunaan 'wizard' atau asisten langkah demi langkah dalam perangkat lunak adalah contoh penerapan...",
+    "pilihan": {
+      "A": "Umpan balik",
+      "B": "Abstraksi",
+      "C": "Visibilitas",
+      "D": "Dekomposisi"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Wizard memandu pengguna melalui serangkaian langkah kecil yang menyederhanakan tugas kompleks."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Prinsip 'konsistensi' dalam desain antarmuka termasuk dalam kategori...",
+    "pilihan": {
+      "A": "Mengurangi beban memori jangka pendek",
+      "B": "Mengatasi kompleksitas melalui standarisasi",
+      "C": "Meningkatkan kecepatan prosesor",
+      "D": "Mengurangi jumlah klik"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Konsistensi membuat antarmuka dapat diprediksi dan memudahkan pengguna, mengurangi kompleksitas persepsi."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Dalam mengatasi kompleksitas, pemberian 'umpan balik' yang tepat membantu pengguna dengan cara...",
+    "pilihan": {
+      "A": "Menampilkan semua fitur sekaligus",
+      "B": "Mempercepat eksekusi tugas",
+      "C": "Memberikan informasi tentang hasil tindakan",
+      "D": "Menghentikan interaksi yang salah"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Umpan balik memberi tahu pengguna bahwa tindakan telah diterima dan menunjukkan hasilnya."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Paradigma interaksi yang pertama kali digunakan pada komputer mainframe tanpa antarmuka grafis adalah...",
+    "pilihan": {
+      "A": "Manipulasi langsung",
+      "B": "Antarmuka grafis (GUI)",
+      "C": "Antarmuka baris perintah (CLI)",
+      "D": "Interaksi berbasis menu"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "CLI menggunakan teks dan perintah tulisan, tanpa grafis, dan mendahului GUI."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Paradigma interaksi yang memungkinkan pengguna memanipulasi objek secara visual di layar disebut...",
+    "pilihan": {
+      "A": "Manipulasi langsung",
+      "B": "Antarmuka baris perintah",
+      "C": "Antarmuka berbasis menu",
+      "D": "Dialog berbasis teks"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Manipulasi langsung memungkinkan pengguna berinteraksi dengan objek layar secara langsung dan intuitif."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Paradigma interaksi 'antarmuka grafis' (GUI) dipopulerkan oleh...",
+    "pilihan": {
+      "A": "IBM PC",
+      "B": "Microsoft Windows",
+      "C": "Apple Macintosh",
+      "D": "UNIX shell"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "GUI komersial pertama yang sukses diperkenalkan oleh Apple Macintosh pada tahun 1984."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Paradigma interaksi berbasis 'menu' sangat cocok untuk…",
+    "pilihan": {
+      "A": "Pengguna dengan pengalaman tinggi",
+      "B": "Interaksi yang memerlukan kustomisasi ekstensif",
+      "C": "Tugas yang membutuhkan kecepatan input tinggi",
+      "D": "Pengguna pemula atau yang jarang menggunakan sistem"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Menu menyediakan pilihan yang terstruktur, membantu pengguna pemula menjelajahi fitur tanpa harus menghafal perintah."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Paradigma interaksi yang pertama kali muncul dan menggunakan antarmuka berbasis teks dengan perintah yang diketikkan oleh pengguna disebut sebagai paradigma?",
+    "pilihan": {
+      "A": "Paradigma sistem besar dan mainframe",
+      "B": "Paradigma antarmuka grafis",
+      "C": "Paradigma interaksi berbasis web",
+      "D": "Paradigma komputasi di mana-mana"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Paradigma sistem besar dan mainframe menggunakan antarmuka berbasis teks dan perintah yang diketikkan pengguna."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Salah satu kesalahan klasik dalam perancangan antarmuka adalah mengabaikan kebutuhan pengguna. Dampak utama dari kesalahan ini adalah?",
+    "pilihan": {
+      "A": "Rendahnya tingkat kepuasan pengguna",
+      "B": "Meningkatnya kecepatan eksekusi program",
+      "C": "Menurunnya biaya pengembangan",
+      "D": "Bertambahnya fitur yang tersedia"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Mengabaikan kebutuhan pengguna menyebabkan antarmuka tidak sesuai sehingga pengguna tidak puas."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Kesalahan klasik lain dalam perancangan antarmuka adalah tidak melibatkan pengguna dalam proses desain. Akibat langsung dari kesalahan ini adalah?",
+    "pilihan": {
+      "A": "Produk lebih cepat selesai",
+      "B": "Antarmuka lebih kompleks dari yang diperlukan",
+      "C": "Biaya perawatan menjadi lebih murah",
+      "D": "Dokumentasi menjadi lebih lengkap"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Tanpa masukan pengguna, antarmuka cenderung memiliki fitur yang tidak sesuai dan kompleks."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Kesalahan klasik dalam antarmuka yang sering terjadi adalah menggunakan istilah teknis yang tidak dipahami pengguna umum. Hal ini menyebabkan?",
+    "pilihan": {
+      "A": "Pengguna menjadi lebih mahir",
+      "B": "Antarmuka terlihat profesional",
+      "C": "Waktu pelatihan berkurang",
+      "D": "Kebingungan dan kesalahan pengguna"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Istilah teknis asing bagi pengguna awam sehingga menimbulkan kebingungan dan kesalahan."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Salah satu kesalahan klasik adalah memberikan umpan balik yang tidak memadai kepada pengguna. Contoh umpan balik yang baik adalah?",
+    "pilihan": {
+      "A": "Tidak ada respons setelah menekan tombol",
+      "B": "Pesan error yang samar dan tidak jelas",
+      "C": "Indikator visual saat tombol ditekan",
+      "D": "Menunggu lama tanpa pemberitahuan"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Umpan balik yang baik memberikan respons langsung seperti indikator visual pada tombol."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Kesalahan klasik dalam antarmuka adalah desain yang tidak konsisten. Dampak konsistensi rendah terhadap pengguna adalah?",
+    "pilihan": {
+      "A": "Membantu pengguna belajar lebih cepat",
+      "B": "Menyulitkan pengguna dalam memprediksi perilaku sistem",
+      "C": "Mengurangi kemungkinan kesalahan",
+      "D": "Meningkatkan efisiensi kerja"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Ketidakkonsistenan membuat pengguna bingung karena pola interaksi berubah-ubah."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Kebergunaan (usability) dalam interaksi manusia dan komputer mencakup aspek learnability. Definisi learnability adalah?",
+    "pilihan": {
+      "A": "Kecepatan sistem dalam merespon perintah",
+      "B": "Kemudahan pengguna dalam menyelesaikan tugas saat pertama kali menggunakan",
+      "C": "Jumlah fitur yang tersedia dalam sistem",
+      "D": "Keandalan sistem dalam kondisi beban tinggi"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Learnability mengukur seberapa mudah pengguna baru dapat menyelesaikan tugas."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Aspek kebergunaan efficiency mengacu pada?",
+    "pilihan": {
+      "A": "Waktu dan sumber daya yang dibutuhkan untuk mencapai tujuan",
+      "B": "Seberapa mudah pengguna mengingat cara menggunakan sistem",
+      "C": "Frekuensi kesalahan yang dilakukan pengguna",
+      "D": "Tingkat kepuasan subjektif pengguna"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Efficiency berkaitan dengan cepat dan hematnya pengguna dalam menyelesaikan tugas."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Aspek kebergunaan memorability penting untuk sistem yang digunakan secara tidak teratur. Contoh memorability yang baik adalah?",
+    "pilihan": {
+      "A": "Pengguna harus membaca ulang manual setiap kali",
+      "B": "Sistem memberikan pelatihan ulang",
+      "C": "Pengguna masih ingat cara menggunakan setelah beberapa minggu",
+      "D": "Pengguna sering melakukan kesalahan"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Memorability yang baik memungkinkan pengguna kembali menggunakan sistem tanpa belajar ulang."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Aspek kebergunaan errors mengukur tingkat kesalahan pengguna. Tujuan desain yang baik adalah?",
+    "pilihan": {
+      "A": "Menambah jumlah kesalahan yang mungkin",
+      "B": "Mengabaikan kesalahan kecil",
+      "C": "Menyembunyikan kesalahan dari pengguna",
+      "D": "Meminimalkan dampak kesalahan dan membantu pemulihan"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Desain yang baik mengurangi frekuensi dan tingkat keparahan kesalahan serta menyediakan pemulihan."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Aspek kebergunaan satisfaction berhubungan dengan persepsi subjektif pengguna. Contoh pengukuran satisfaction adalah?",
+    "pilihan": {
+      "A": "Survei kepuasan pengguna",
+      "B": "Jumlah klik yang dilakukan",
+      "C": "Waktu penyelesaian tugas",
+      "D": "Jumlah fitur yang digunakan"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Satisfaction diukur melalui umpan balik pengguna, misalnya survei kepuasan."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Manipulasi langsung dalam antarmuka memungkinkan pengguna untuk berinteraksi secara langsung dengan objek. Prinsip utama manipulasi langsung adalah?",
+    "pilihan": {
+      "A": "Pemisahan antar aksi dan hasil",
+      "B": "Penggunaan perintah teks yang panjang",
+      "C": "Menghilangkan umpan balik visual",
+      "D": "Representasi metaforis dari objek dan aksi"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Manipulasi langsung menggunakan representasi visual atau metaforis dari objek dan aksi."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Keuntungan utama manipulasi langsung adalah mengurangi beban kognitif pengguna karena?",
+    "pilihan": {
+      "A": "Pengguna harus menghafal perintah",
+      "B": "Antarmuka menjadi lebih abstrak",
+      "C": "Hasil aksi terlihat langsung sehingga mudah dipahami",
+      "D": "Interaksi hanya melalui keyboard"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Dengan manipulasi langsung, pengguna melihat dampak aksi secara langsung sehingga mudah dipahami."
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Contoh antarmuka yang menerapkan manipulasi langsung adalah?",
+    "pilihan": {
+      "A": "Antarmuka baris perintah (CLI)",
+      "B": "Formulir isian teks biasa",
+      "C": "Editor grafis dengan drag and drop",
+      "D": "Menu berbasis teks"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Editor grafis dengan drag and drop memungkinkan pengguna memanipulasi objek visual langsung."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Dalam manipulasi langsung, prinsip visibility berarti bahwa?",
+    "pilihan": {
+      "A": "Perintah harus disembunyikan",
+      "B": "Pengguna harus mencari fungsi melalui menu",
+      "C": "Hanya hasil akhir yang ditampilkan",
+      "D": "Objek dan aksi yang tersedia harus terlihat oleh pengguna"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Visibility menekankan bahwa objek dan aksi yang dapat dilakukan harus tampak jelas."
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Salah satu prinsip manipulasi langsung adalah umpan balik langsung. Maksud dari prinsip ini adalah?",
+    "pilihan": {
+      "A": "Setiap aksi menghasilkan umpan balik seketika",
+      "B": "Umpan balik muncul setelah beberapa menit",
+      "C": "Umpan balik hanya saat error",
+      "D": "Tidak perlu umpan balik"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Umpan balik langsung berarti respons segera setelah pengguna melakukan aksi."
+  },
+  {
+    "nomor": 51,
+    "pertanyaan": "Peranti penunjuk (pointing device) seperti mouse digunakan untuk memilih objek di layar. Prinsip Fitts dalam konteks peranti penunjuk menyatakan bahwa waktu untuk mencapai target tergantung pada?",
+    "pilihan": {
+      "A": "Warna target",
+      "B": "Ukuran target dan jarak ke target",
+      "C": "Bentuk target",
+      "D": "Jumlah target"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Hukum Fitts menyatakan bahwa waktu mencapai target dipengaruhi oleh jarak dan ukuran target."
+  },
+  {
+    "nomor": 52,
+    "pertanyaan": "Dalam konteks peranti penunjuk, jenis peranti apa yang memungkinkan pengguna menggerakkan kursor dengan menggeser jari pada permukaan datar?",
+    "pilihan": {
+      "A": "Mouse",
+      "B": "Trackball",
+      "C": "Touchscreen",
+      "D": "Trackpad"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Trackpad adalah peranti penunjuk yang menggunakan permukaan datar untuk mendeteksi gerakan jari dan menggerakkan kursor."
+  },
+  {
+    "nomor": 53,
+    "pertanyaan": "Apa kelebihan utama dari peranti penunjuk berupa mouse dibandingkan dengan trackball?",
+    "pilihan": {
+      "A": "Mouse lebih murah",
+      "B": "Mouse tidak memerlukan permukaan datar",
+      "C": "Mouse lebih tahan lama",
+      "D": "Mouse lebih akurat untuk menggambar"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Mouse memberikan kontrol yang lebih halus dan akurat karena pergerakan langsung di permukaan, cocok untuk tugas seperti menggambar."
+  },
+  {
+    "nomor": 54,
+    "pertanyaan": "Peranti penunjuk apa yang menggunakan bola yang diputar untuk menggerakkan kursor dan cocok digunakan di ruang terbatas?",
+    "pilihan": {
+      "A": "Stylus",
+      "B": "Touchscreen",
+      "C": "Trackball",
+      "D": "Mouse"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Trackball memiliki bola yang diputar dengan jari sehingga tidak memerlukan banyak ruang untuk bergerak."
+  },
+  {
+    "nomor": 55,
+    "pertanyaan": "Fitur apa yang umumnya dimiliki oleh peranti penunjuk modern untuk mempercepat navigasi antarmuka?",
+    "pilihan": {
+      "A": "Baterai isi ulang",
+      "B": "Tombol gulir (scroll wheel)",
+      "C": "Koneksi nirkabel",
+      "D": "Dua tombol"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Tombol gulir memungkinkan pengguna menggulir halaman secara cepat tanpa harus menggerakkan kursor."
+  },
+  {
+    "nomor": 56,
+    "pertanyaan": "Dalam antarmuka berbasis menu, apa tujuan utama dari penggunaan menu?",
+    "pilihan": {
+      "A": "Memberi pengguna pilihan perintah secara terstruktur",
+      "B": "Menyembunyikan semua fungsi sistem",
+      "C": "Mempercepat proses input teks",
+      "D": "Meningkatkan kecepatan pemrosesan komputer"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Menu menyajikan pilihan perintah dalam struktur hierarki sehingga pengguna dapat memilih dengan mudah tanpa harus mengingat sintaks."
+  },
+  {
+    "nomor": 57,
+    "pertanyaan": "Jenis menu apa yang muncul di layar setelah pengguna mengklik kanan pada suatu objek?",
+    "pilihan": {
+      "A": "Menu tarik-turun (pull-down menu)",
+      "B": "Menu kaskade (cascade menu)",
+      "C": "Menu konteks (context menu)",
+      "D": "Menu datar (flat menu)"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Menu konteks muncul sesuai dengan objek yang diklik dan menyediakan opsi yang relevan dengan konteks tersebut."
+  },
+  {
+    "nomor": 58,
+    "pertanyaan": "Apa kelemahan utama dari menu yang terlalu panjang dan berisi banyak item?",
+    "pilihan": {
+      "A": "Menyulitkan pengguna dalam mencari pilihan yang diinginkan",
+      "B": "Memerlukan lebih banyak memori",
+      "C": "Mengurangi kecepatan respon sistem",
+      "D": "Menyebabkan kebingungan karena terlalu sederhana"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Menu panjang dapat membingungkan pengguna karena banyaknya pilihan sehingga memakan waktu lebih lama untuk mencari."
+  },
+  {
+    "nomor": 59,
+    "pertanyaan": "Dalam perancangan menu, istilah apa yang mengacu pada pengelompokan item menu berdasarkan fungsi yang mirip?",
+    "pilihan": {
+      "A": "Pengurutan alfabetis",
+      "B": "Pengelompokan acak",
+      "C": "Pengurutan kronologis",
+      "D": "Pengelompokan fungsional"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Pengelompokan fungsional menyatukan item menu yang memiliki fungsi serupa untuk memudahkan navigasi."
+  },
+  {
+    "nomor": 60,
+    "pertanyaan": "Apa yang dimaksud dengan menu tarik-turun (pull-down menu)?",
+    "pilihan": {
+      "A": "Menu yang muncul di lokasi kursor saat tombol ditekan",
+      "B": "Menu yang muncul saat mengklik judul menu di bilah menu",
+      "C": "Menu yang ditampilkan saat pengguna menggulir ke bawah",
+      "D": "Menu yang selalu terlihat di layar"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Menu tarik-turun muncul setelah pengguna mengklik judul menu pada bilah menu, menampilkan daftar pilihan ke bawah."
+  },
+  {
+    "nomor": 61,
+    "pertanyaan": "Mengapa penting untuk mengelompokkan pilihan dalam menu berdasarkan urutan logis atau frekuensi penggunaan?",
+    "pilihan": {
+      "A": "Agar menu lebih menarik secara visual",
+      "B": "Untuk meningkatkan efisiensi dan kecepatan pengguna dalam memilih",
+      "C": "Untuk mengurangi jumlah item dalam menu",
+      "D": "Agar sistem lebih ringan"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Pengorganisasian pilihan secara logis atau berdasarkan frekuensi membantu pengguna menemukan perintah dengan cepat dan mengurangi waktu pencarian."
+  },
+  {
+    "nomor": 62,
+    "pertanyaan": "Dalam mengorganisir pilihan menu, pendekatan mana yang paling sesuai untuk aplikasi dengan banyak fungsi kompleks?",
+    "pilihan": {
+      "A": "Menggunakan hierarki menu dengan submenu",
+      "B": "Menggunakan menu datar dengan semua pilihan terlihat",
+      "C": "Menggunakan satu menu panjang tanpa submenu",
+      "D": "Menggunakan menu acak"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Hierarki menu dengan submenu mengorganisir fungsi kompleks ke dalam kategori yang lebih kecil sehingga lebih mudah dinavigasi."
+  },
+  {
+    "nomor": 63,
+    "pertanyaan": "Apa kelebihan dari penggunaan menu berbasis ikon dibandingkan menu teks?",
+    "pilihan": {
+      "A": "Tidak memerlukan teks terjemahan",
+      "B": "Menghemat ruang di layar",
+      "C": "Lebih mudah diingat karena menggunakan gambar",
+      "D": "All answers are correct"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Ikon menggunakan gambar yang mudah dikenali sehingga mempercepat pengenalan fungsi tanpa harus membaca teks."
+  },
+  {
+    "nomor": 64,
+    "pertanyaan": "Apa yang dimaksud dengan dialog berbasis teks dalam antarmuka manusia dan komputer?",
+    "pilihan": {
+      "A": "Antarmuka yang berkomunikasi dengan pengguna melalui serangkaian pertanyaan dan jawaban teks",
+      "B": "Antarmuka yang hanya menggunakan gambar dan ikon",
+      "C": "Antarmuka yang menggunakan suara sebagai input",
+      "D": "Antarmuka yang menggunakan menu drop-down"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Dialog berbasis teks melibatkan pertukaran pesan teks antara sistem dan pengguna untuk memandu interaksi."
+  },
+  {
+    "nomor": 65,
+    "pertanyaan": "Contoh dari dialog berbasis teks adalah?",
+    "pilihan": {
+      "A": "Formulir isian online",
+      "B": "Tombol pada toolbar",
+      "C": "Grafik batang interaktif",
+      "D": "Command prompt atau terminal"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Command prompt menggunakan perintah teks yang diketik pengguna dan memberikan respons dalam bentuk teks."
+  },
+  {
+    "nomor": 66,
+    "pertanyaan": "Apa kelebihan utama dari dialog berbasis teks dibandingkan antarmuka grafis?",
+    "pilihan": {
+      "A": "Lebih efisien untuk pengguna mahir karena cepat dalam eksekusi perintah",
+      "B": "Lebih mudah dipelajari oleh pemula",
+      "C": "Menampilkan informasi visual yang lebih kaya",
+      "D": "Memerlukan lebih sedikit daya komputasi"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Pengguna mahir dapat mengetik perintah dengan cepat tanpa perlu menavigasi menu, sehingga lebih efisien."
+  },
+  {
+    "nomor": 67,
+    "pertanyaan": "Dalam dialog berbasis teks, apa fungsi dari prompt?",
+    "pilihan": {
+      "A": "Menampilkan gambar untuk memandu pengguna",
+      "B": "Menandakan bahwa sistem siap menerima input dari pengguna",
+      "C": "Menampilkan daftar pilihan",
+      "D": "Menyimpan perintah yang telah diketik"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Prompt biasanya berupa simbol atau teks yang menunjukkan bahwa sistem menunggu input dari pengguna."
+  },
+  {
+    "nomor": 68,
+    "pertanyaan": "Apa tantangan utama dalam merancang dialog berbasis teks yang baik?",
+    "pilihan": {
+      "A": "Memerlukan perangkat keras yang mahal",
+      "B": "Sulit untuk memberikan umpan balik visual",
+      "C": "Harus dirancang agar mudah dipahami dan tidak membingungkan pengguna",
+      "D": "Hanya mendukung satu bahasa"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Dialog berbasis teks harus jelas dan konsisten agar pengguna tidak salah dalam memberikan perintah."
+  },
+  {
+    "nomor": 69,
+    "pertanyaan": "Dalam dialog berbasis teks, antarmuka yang menggunakan perintah-perintah seperti 'cp', 'ls', atau 'dir' termasuk dalam kategori…",
+    "pilihan": {
+      "A": "antarmuka berbasis menu",
+      "B": "antarmuka baris perintah",
+      "C": "antarmuka grafis",
+      "D": "antarmuka borang"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Antarmuka baris perintah adalah contoh dialog berbasis teks di mana pengguna mengetikkan perintah dalam bentuk teks untuk berinteraksi dengan sistem."
+  },
+  {
+    "nomor": 70,
+    "pertanyaan": "Salah satu kelemahan utama dialog berbasis teks dengan baris perintah adalah…",
+    "pilihan": {
+      "A": "memerlukan memori visual yang besar",
+      "B": "pengguna harus menghafal sintaks perintah",
+      "C": "tidak efisien untuk pengguna ahli",
+      "D": "memerlukan perangkat keras yang mahal"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Kelemahan utama dialog baris perintah adalah pengguna harus mengingat dan menghafal perintah serta sintaksnya, yang dapat menyulitkan pengguna pemula."
+  },
+  {
+    "nomor": 71,
+    "pertanyaan": "Pada dialog berbasis pengisian borang, elemen yang digunakan untuk memungkinkan pengguna memilih salah satu dari beberapa opsi yang sudah ditentukan adalah…",
+    "pilihan": {
+      "A": "kotak teks",
+      "B": "daftar drop-down",
+      "C": "kotak centang",
+      "D": "tombol radio"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Tombol radio digunakan dalam borang untuk memungkinkan pengguna memilih satu opsi dari sekelompok pilihan yang telah ditentukan."
+  },
+  {
+    "nomor": 72,
+    "pertanyaan": "Dalam perancangan borang, prinsip yang menyatakan bahwa pengguna harus dapat mengisi borang dengan cepat dan tanpa kesalahan disebut…",
+    "pilihan": {
+      "A": "konsistensi",
+      "B": "efisiensi",
+      "C": "fleksibilitas",
+      "D": "estetika"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Efisiensi dalam perancangan borang berarti borang dirancang agar pengguna dapat mengisinya dengan cepat dan minim kesalahan."
+  },
+  {
+    "nomor": 73,
+    "pertanyaan": "Jika sebuah borang memiliki beberapa bidang yang saling terkait, maka pengelompokan bidang tersebut sebaiknya dilakukan berdasarkan…",
+    "pilihan": {
+      "A": "urutan abjad",
+      "B": "frekuensi penggunaan",
+      "C": "urutan kronologis atau logis",
+      "D": "ukuran bidang"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Pengelompokan bidang berdasarkan urutan kronologis atau logis membantu pengguna mengikuti alur alami pengisian borang."
+  },
+  {
+    "nomor": 74,
+    "pertanyaan": "Untuk mengurangi kesalahan pengguna saat mengisi borang, sebaiknya digunakan…",
+    "pilihan": {
+      "A": "animasi saat mengisi",
+      "B": "warna latar yang mencolok",
+      "C": "ukuran font yang besar",
+      "D": "validasi otomatis"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Validasi otomatis dapat mendeteksi kesalahan input secara real-time dan mengurangi kesalahan pengguna dalam mengisi borang."
+  },
+  {
+    "nomor": 75,
+    "pertanyaan": "Pada dialog berbasis pengisian borang, jika suatu bidang tidak wajib diisi, sebaiknya diberikan tanda…",
+    "pilihan": {
+      "A": "bintang atau asterisk",
+      "B": "garis bawah",
+      "C": "tanda tanya",
+      "D": "tanda seru"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Biasanya, tanda bintang atau asterisk digunakan untuk menandai bidang yang wajib diisi, sehingga bidang opsional tidak diberi tanda atau ditandai secara berbeda."
+  },
+  {
+    "nomor": 76,
+    "pertanyaan": "Prinsip perancangan tampilan yang menekankan bahwa elemen yang memiliki fungsi serupa harus memiliki tampilan yang seragam disebut…",
+    "pilihan": {
+      "A": "keseimbangan",
+      "B": "konsistensi",
+      "C": "kesatuan",
+      "D": "kontras"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Konsistensi adalah prinsip yang memastikan elemen dengan fungsi serupa memiliki tampilan seragam untuk memudahkan pengguna."
+  },
+  {
+    "nomor": 77,
+    "pertanyaan": "Salah satu petunjuk perancangan tampilan yang baik adalah menyediakan…",
+    "pilihan": {
+      "A": "teks yang panjang",
+      "B": "warna yang gelap",
+      "C": "animasi yang kompleks",
+      "D": "umpan balik yang jelas"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Umpan balik yang jelas membantu pengguna memahami hasil dari tindakan mereka, sehingga meningkatkan kebergunaan tampilan."
+  },
+  {
+    "nomor": 78,
+    "pertanyaan": "Dalam perancangan tampilan, penggunaan warna merah biasanya dikaitkan dengan…",
+    "pilihan": {
+      "A": "informasi netral",
+      "B": "tampilan latar belakang",
+      "C": "peringatan atau kesalahan",
+      "D": "teks biasa"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Warna merah sering digunakan sebagai sinyal peringatan atau indikasi kesalahan dalam antarmuka."
+  }
+]

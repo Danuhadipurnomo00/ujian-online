@@ -1,0 +1,74 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Dalam proses pengambilan keputusan manajerial, tahap dimana manajer mengidentifikasi, mendefinisikan, dan memahami masalah yang terjadi dalam organisasi disebut dengan tahap...",
+    "pilihan": {
+      "A": "Design (Perancangan)",
+      "B": "Intelligence (Pemahaman/Kecerdasan)",
+      "C": "Choice (Pemilihan)",
+      "D": "Implementation (Implementasi)"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Berdasarkan teori Simon, tahap Intelligence merupakan fase awal yang berfokus pada identifikasi masalah, pengumpulan data, dan pemahaman terhadap situasi atau gejala masalah."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Manakah di antara komponen berikut yang berfungsi sebagai mesin penggerak utama dalam melakukan analisis kuantitatif pada Sistem Pendukung Keputusan (SPK)?",
+    "pilihan": {
+      "A": "Data Management Subsystem",
+      "B": "User Interface Subsystem",
+      "C": "Model Management Subsystem",
+      "D": "Knowledge-based Subsystem"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Model Management Subsystem bertanggung jawab penuh dalam menyimpan, mengelola, dan mengeksekusi berbagai model keuangan, statistik, ilmu manajemen, atau model kuantitatif lainnya."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Metode analisis multikriteria yang menggunakan prinsip pembobotan dengan cara menjumlahkan hasil perkalian rating performa setiap atribut dengan bobot kepentingan atribut tersebut adalah...",
+    "pilihan": {
+      "A": "Weighted Product (WP)",
+      "B": "Analytical Hierarchy Process (AHP)",
+      "C": "Simple Additive Weighting (SAW)",
+      "D": "Technique for Order Preference by Similarity to Ideal Solution (TOPSIS)"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Metode SAW sering juga dikenal sebagai metode penjumlahan terbobot. Konsep dasar metode ini adalah mencari penjumlahan terbobot dari rating kinerja pada setiap alternatif di semua atribut."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Dalam arsitektur basis data SPK, data yang diekstraksi dari berbagai sumber internal dan eksternal, kemudian disatukan dalam sebuah penyimpanan terpusat yang dioptimalkan untuk analisis disebut...",
+    "pilihan": {
+      "A": "Data Transaction",
+      "B": "Data Warehouse",
+      "C": "Data Dictionary",
+      "D": "Data Metadata"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Data Warehouse adalah repositori data terpusat yang mengintegrasikan data dari berbagai sistem operasional untuk mendukung kebutuhan analisis dan pengambilan keputusan."
+  },
+  {
+    "nomor": 99,
+    "pertanyaan": "Sistem informasi yang dirancang khusus untuk menyediakan akses interaktif bagi eksekutif senior terhadap informasi ringkas mengenai faktor-faktor keberhasilan kritis organisasi adalah...",
+    "pilihan": {
+      "A": "Transaction Processing System (TPS)",
+      "B": "Executive Information System (EIS)",
+      "C": "Expert System (ES)",
+      "D": "Office Automation System (OAS)"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "EIS atau Executive Information System memfokuskan diri pada kebutuhan informasi tingkat tinggi (eksekutif) yang membutuhkan visualisasi tren dan ringkasan eksekutif secara cepat."
+  },
+  {
+    "nomor": 100,
+    "pertanyaan": "Keberhasilan implementasi Organizational Decision Support System (ODSS) sangat bergantung pada dukungan manajemen puncak karena...",
+    "pilihan": {
+      "A": "Manajemen puncak mendorong perubahan budaya organisasi dan penggunaan sistem secara luas",
+      "B": "Manajemen puncak menyediakan dana yang cukup",
+      "C": "Manajemen puncak memiliki akses ke data internal",
+      "D": "Manajemen puncak dapat menggantikan peran analis sistem"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Dukungan manajemen puncak sangat penting bukan hanya untuk masalah finansial, melainkan untuk mengatasi resistensi perubahan, mendorong adopsi sistem secara menyeluruh, serta menyelaraskan sistem dengan budaya organisasi."
+  }
+]

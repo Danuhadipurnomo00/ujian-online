@@ -1,0 +1,590 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Himpunan vektor-vektor di R^3 dengan operasi penjumlahan vektor biasa dan perkalian skalar biasa. Manakah dari himpunan berikut yang merupakan ruang bagian (subspace) dari R^3?",
+    "pilihan": {
+      "A": "Semua vektor (x, y, z) dengan x+y+z=1",
+      "B": "Semua vektor (x,y,z) dengan x^2+y^2=1",
+      "C": "Semua vektor (x,y,z) dengan x=y=z",
+      "D": "Semua vektor (x,y,z) dengan xyz =0"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Himpunan vektor dengan x=y=z tertutup terhadap penjumlahan dan perkalian skalar, sehingga merupakan ruang bagian. Opsi lain tidak tertutup terhadap salah satu operasi tersebut."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Diketahui V adalah himpunan semua matriks berukuran 2x2 dengan entri bilangan real. Manakah dari himpunan berikut yang merupakan ruang bagian dari V?",
+    "pilihan": {
+      "A": "Semua matriks yang simetris",
+      "B": "Semua matriks yang determinannya nol",
+      "C": "Semua matriks yang invertible",
+      "D": "Semua matriks yang memiliki elemen diagonal sama dengan 1"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Matriks simetris tertutup terhadap penjumlahan dan perkalian skalar, jadi merupakan ruang bagian. Opsi lain tidak tertutup."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Misalkan V adalah ruang vektor Rn. Jika W adalah himpunan semua vektor di Rn yang komponen pertamanya sama dengan nol, maka pernyataan yang benar adalah:",
+    "pilihan": {
+      "A": "W bukan ruang bagian karena tidak mengandung vektor nol",
+      "B": "W bukan ruang bagian karena tidak tertutup terhadap perkalian skalar",
+      "C": "W bukan ruang bagian karena tidak tertutup terhadap penjumlahan",
+      "D": "W adalah ruang bagian dari V"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Himpunan semua vektor dengan komponen pertama nol mengandung vektor nol, tertutup terhadap penjumlahan dan perkalian skalar, sehingga merupakan ruang bagian."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Diberikan himpunan S={(a,b,c) ∈ R^3 | a=2b}. Himpunan S merupakan ruang bagian dari R^3. Manakah pernyataan yang benar mengenai dimensi dari S?",
+    "pilihan": {
+      "A": "Dimensi S adalah 0",
+      "B": "Dimensi S adalah 2",
+      "C": "Dimensi S adalah 1",
+      "D": "Dimensi S adalah 3"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "S adalah bidang dalam R^3 karena satu persamaan linear (a=2b) sehingga dimensinya adalah 3-1=2."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Jika W adalah ruang bagian dari ruang vektor V, maka pernyataan di bawah ini yang benar adalah:",
+    "pilihan": {
+      "A": "W harus sama dengan V",
+      "B": "W hanya berisi vektor-vektor yang bebas linear",
+      "C": "W tidak boleh mengandung vektor nol",
+      "D": "W harus mengandung vektor nol dari V"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Setiap ruang bagian harus mengandung vektor nol dari ruang vektor induknya sebagai syarat perlu."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Himpunan semua vektor di R^2 dengan bentuk (t, 2t) untuk t bilangan real, merupakan ruang bagian dari R^2. Pernyataan yang tepat mengenai ruang bagian ini adalah:",
+    "pilihan": {
+      "A": "Tidak mengandung vektor nol",
+      "B": "Merupakan garis lurus yang melalui titik asal",
+      "C": "Bukan ruang bagian karena tidak tertutup terhadap perkalian skalar",
+      "D": "Merupakan bidang datar"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Himpunan tersebut adalah semua kelipatan dari vektor (1,2) yang membentuk garis lurus melalui titik asal, dan memenuhi syarat ruang bagian."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Vektor-vektor v1=(1,2,3), v2=(2,4,6), dan v3=(0,1,1) di R^3 Apakah himpunan {v1, v2, v3} bebas linear?",
+    "pilihan": {
+      "A": "Ya, karena ketiga vektor tersebut tidak saling berkelipatan",
+      "B": "Ya, karena jumlah vektor sama dengan dimensi ruang",
+      "C": "Tidak, karena v2=2.v1, sehingga ada ketergantungan linear",
+      "D": "Tidak, karena hanya ada dua vektor yang bebas linear"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "v2 merupakan kelipatan dari v1, sehingga himpunan tersebut bergantung linear."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Diberikan vektor-vektor u=(1,2), v=(3,4), dan w=(5,6) di R^2 Manakah pernyataan yang benar?",
+    "pilihan": {
+      "A": "{u,v,w} bergantung linear karena jumlah vektor melebihi dimensi ruang",
+      "B": "{u,v,w} bebas linear karena tidak ada yang nol",
+      "C": "{u,v,w} bebas linear karena semua vektor berbeda",
+      "D": "{u, v, w} bergantung linear karena u dan v bebas linear"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Di R^2, dimensi maksimal himpunan bebas linear adalah 2. Tiga vektor pasti bergantung linear."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Vektor-vektor p1=1+x p2=1-x dan p3=2 di ruang vektor polinom P2. Manakah pernyataan yang benar?",
+    "pilihan": {
+      "A": "p3 dapat dinyatakan sebagai kombinasi linear p1 dan p2",
+      "B": "Ketiga vektor bebas linear",
+      "C": "Tidak ada kombinasi linear yang menghasilkan vektor nol",
+      "D": "Ketiga vektor membangun P2"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "p1+p2=(1+x)+(1-x)=2=p3, sehingga p3 adalah kombinasi linear dari p1 dan p2."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Diketahui himpunan S={(1,0,1),(0,1,1),(1,1,2)} di R^3. Manakah pernyataan yang benar?",
+    "pilihan": {
+      "A": "S bebas linear dan membangun R^3",
+      "B": "S bergantung linear, karena (1,1,2)=(1,0,1)+(0,1,1)",
+      "C": "S bebas linear tetapi tidak membangun R^3",
+      "D": "S bergantung linear, dan tidak membangun R^3"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Vektor ketiga merupakan jumlah dua vektor pertama, sehingga himpunan bergantung linear."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Vektor-vektor v1=(1,2,1), v2=(2,3,2) v3=(1,1,1) di R^3. Apakah vektor-vektor tersebut membangun R^3?",
+    "pilihan": {
+      "A": "Ya, karena ketiganya bebas linear",
+      "B": "Tidak, karena hanya ada tiga vektor dan tidak cukup untuk membangun R^3",
+      "C": "Tidak, karena ketiganya bergantung linear",
+      "D": "Ya, karena determinan matriks yang dibentuk vektor-vektor tersebut tidak nol"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Determinan matriks dengan baris v1, v2, v3 adalah 0, sehingga ketiga vektor bebas linear dan membangun R^3."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Diberikan vektor-vektor a=(1,0), b=(0,1), c=(1,1) di R^2. Kombinasi linear mana yang menghasilkan vektor (2, 3)?",
+    "pilihan": {
+      "A": "3a+b",
+      "B": "2a+b",
+      "C": "3a+2b",
+      "D": "2a + 3b"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "2a+3b=2(1,0)+3(0,1)=(2,3)."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Basis standar untuk ruang vektor polinom P2 adalah:",
+    "pilihan": {
+      "A": "{1, x, x^2}",
+      "B": "{1, x}",
+      "C": "{x,x^2}",
+      "D": "{1, x^2}"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Basis standar P2 adalah {1,x,x^2} karena setiap polinom derajat ≤2 dapat dinyatakan secara tunggal sebagai kombinasi linear dari ketiganya."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Diketahui himpunan B={(1,1),(1,-1)} di R^2. Manakah pernyataan yang benar tentang B?",
+    "pilihan": {
+      "A": "B bukan basis karena kedua vektor tidak membangun R^2",
+      "B": "B bukan basis karena kedua vektor bergantung linear",
+      "C": "B adalah basis untuk R^2",
+      "D": "B hanya dapat membangun subset dari R^2"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Kedua vektor bebas linear (determinan matriksnya -2 ≠ 0) dan jumlahnya sesuai dimensi R^2, sehingga B adalah basis."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Dimensi dari ruang vektor semua matriks berukuran 2x2 dengan entri real adalah:",
+    "pilihan": {
+      "A": "4",
+      "B": "2",
+      "C": "3",
+      "D": "1"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Basis standar matriks 2x2 terdiri dari 4 matriks, sehingga dimensinya adalah 4."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Diberikan himpunan S = { (1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0) } di R^3. Manakah pernyataan yang benar mengenai S?",
+    "pilihan": {
+      "A": "S adalah basis untuk R^3 karena mengandung vektor-vektor yang bebas linear",
+      "B": "S adalah basis karena membangun R^3",
+      "C": "S bukan basis karena jumlah vektor melebihi dimensi R^3",
+      "D": "S bukan basis karena tidak mengandung vektor nol"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Basis untuk R^3 harus tepat 3 vektor yang bebas linear. S memiliki 4 vektor, sehingga bukan basis meskipun membangun R^3."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Misalkan W adalah ruang bagian dari R^3 yang dibangun oleh vektor-vektor (1, 1, 0) dan (0, 1, 1). Dimensi dari W adalah:",
+    "pilihan": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "0"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Kedua vektor pembangun bebas linear (not saling berkelipatan), sehingga dimensi W adalah 2."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Diketahui basis B={(1,0),(0,1)} pada R^2. Dimensi dari ruang vektor R^2 adalah...",
+    "pilihan": {
+      "A": "2",
+      "B": "1",
+      "C": "3",
+      "D": "0"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Ruang vektor R^2 memiliki basis yang terdiri dari 2 vektor, sehingga dimensinya adalah 2."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Diberikan vektor u=(2,-1,3) dan v=(4,0,-2) di R^3. Hasil perkalian skalar uv adalah...",
+    "pilihan": {
+      "A": "8",
+      "B": "4",
+      "C": "2",
+      "D": "6"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "u · v = (2)(4) + (-1)(0) + (3)(-2) = 8 + 0 - 6 = 2."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Vektor a=(1,2) dan b=(3,4) di R^2. Nilai dari a · b adalah...",
+    "pilihan": {
+      "A": "10",
+      "B": "13",
+      "C": "12",
+      "D": "11"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "a · b = (1)(3) + (2)(4) = 3 + 8 = 11."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Diketahui vektor p=(0,1,1) dan q = (1,0,1) di R^3. Perkalian skalar p·q sama dengan...",
+    "pilihan": {
+      "A": "1",
+      "B": "0",
+      "C": "2",
+      "D": "3"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "p · q = (0)(1) + (1)(0) + (1)(1) = 0 + 0 + 1 = 1."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Jika u=(2,-3) dan v=(-1,2), maka u·v adalah...",
+    "pilihan": {
+      "A": "-4",
+      "B": "8",
+      "C": "-8",
+      "D": "4"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "u · v = (2)(-1) + (-3)(2) = -2 - 6 = -8."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Hasil perkalian skalar antara vektor x=(1,0,0) and y=(0,1,0) di R^3 adalah...",
+    "pilihan": {
+      "A": "1",
+      "B": "0",
+      "C": "-1",
+      "D": "2"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "x · y = (1)(0) + (0)(1) + (0)(0) = 0."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Diberikan vektor s=(3,1,2) dan t=(2,0,-1). Nilai s·t adalah...",
+    "pilihan": {
+      "A": "7",
+      "B": "5",
+      "C": "6",
+      "D": "4"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "s · t = (3)(2) + (1)(0) + (2)(-1) = 6 + 0 - 2 = 4."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Panjang vektor u=(3,4) di R^2 adalah...",
+    "pilihan": {
+      "A": "7",
+      "B": "5",
+      "C": "√7",
+      "D": "25"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Panjang u = √(3^2 + 4^2) = √(9 + 16) = √25 = 5."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Diketahui vektor v = (1,1,1) di R^3. Panjang vektor v adalah...",
+    "pilihan": {
+      "A": "1",
+      "B": "3",
+      "C": "√3",
+      "D": "√2"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Panjang v = √(1^2 + 1^2 + 1^2) = √3."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Sudut antara vektor a=(1,0) dan b=(0,1) di R^2 adalah...",
+    "pilihan": {
+      "A": "0°",
+      "B": "45°",
+      "C": "90°",
+      "D": "180°"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "a · b = 0. Maka cos θ = 0 sehingga θ = 90°."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Jika u=(2,2) dan v=(2,0) di R^2, maka cosinus sudut antara u dan v adalah...",
+    "pilihan": {
+      "A": "√2/2",
+      "B": "1/2",
+      "C": "1",
+      "D": "0"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "u · v = 4, |u| = √8 = 2√2, |v| = 2. cos θ = 4 / (2√2 * 2) = 4 / 4√2 = 1/√2 = √2/2."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Panjang vektor w=(0,0,5) di R^3 adalah...",
+    "pilihan": {
+      "A": "5",
+      "B": "0",
+      "C": "25",
+      "D": "√5"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Panjang w = √(0 + 0 + 25) = 5."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Diketahui vektor p=(1,2,2) dan q=(2,1,2) di R^3. Nilai cosinus sudut antara p dan q adalah...",
+    "pilihan": {
+      "A": "7/9",
+      "B": "8/9",
+      "C": "1/3",
+      "D": "2/3"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "p · q = 8, |p| = 3, |q| = 3. cos θ = 8 / (3 * 3) = 8/9."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Basis ortogonal untuk R^2 yang terdiri dari vektor-vektor satuan disebut...",
+    "pilihan": {
+      "A": "basis vektor",
+      "B": "basis standar",
+      "C": "basis linear",
+      "D": "basis orthonormal"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Basis ortogonal dengan panjang vektor 1 disebut basis orthonormal."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Diberikan himpunan vektor {(1,0), (0,1)} di R^2. Himpunan ini bersifat...",
+    "pilihan": {
+      "A": "ortogonal dan orthonormal",
+      "B": "hanya ortogonal",
+      "C": "hanya orthonormal",
+      "D": "tidak ortogonal"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Kedua vektor tegak lurus dan panjangnya 1, sehingga ortogonal dan orthonormal."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Jika B={v1,v2,v3} adalah basis ortogonal untuk R^3, maka v1·v2 adalah...",
+    "pilihan": {
+      "A": "1",
+      "B": "0",
+      "C": "-1",
+      "D": "tak terdefinisi"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Pada basis ortogonal, setiap dua vektor berbeda saling tegak lurus sehingga hasil kali skalarnya 0."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Himpunan vektor {(1/√2, 1//√2), (-1/√2, 1/√2)} di R^2 membentuk basis yang...",
+    "pilihan": {
+      "A": "bukan ortogonal",
+      "B": "hanya ortogonal",
+      "C": "hanya orthonormal",
+      "D": "ortogonal dan orthonormal"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Perkalian skalar kedua vektor = 0, dan panjang masing-masing = 1, sehingga merupakan basis orthonormal."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Diketahui vektor u = (1,2) dan v = (2,1) di R^2 dengan hasil kali dalam Euclidean. Manakah dari pasangan vektor berikut yang ortogonal?",
+    "pilihan": {
+      "A": "u dan u",
+      "B": "v dan v",
+      "C": "u dan v",
+      "D": "(1,0) dan (0,1)"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Dua vektor ortogonal jika hasil kali dalamnya nol. Untuk (1,0) dan (0,1), hasil kali dalamnya 1*0 + 0*1 = 0. Untuk u dan v, hasilnya 1*2 + 2*1 = 4 (bukan nol)."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Himpunan vektor {v1, v2, …, vn} dalam ruang hasil kali dalam disebut ortogonal jika setiap pasangan vektor yang berbeda memenuhi kondisi:",
+    "pilihan": {
+      "A": "hasil kali dalam kedua vektor sama dengan satu",
+      "B": "hasil kali dalam kedua vektor sama dengan nol",
+      "C": "panjang kedua vektor sama",
+      "D": "kedua vektor saling segaris"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Definisi himpunan ortogonal menyatakan bahwa untuk i tidak sama dengan j, hasil kali dalam antara vi dan vj adalah nol."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Diketahui titik x = (3,4) pada bidang R^2 dan subruang W yang merupakan sumbu x (garis y=0). Proyeksi ortogonal x pada W adalah:",
+    "pilihan": {
+      "A": "(0,4)",
+      "B": "(3,4)",
+      "C": "(3,0)",
+      "D": "(0,0)"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Subruang W adalah sumbu x yaitu semua vektor (a,0). Proyeksi ortogonal (3,4) pada sumbu x adalah (3,0)."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Diketahui vektor x = (2,3,1) di R^3 dengan hasil kali dalam Euclidean dan subruang W yang dibangun oleh vektor (1,0,0). Proyeksi ortogonal x pada W adalah:",
+    "pilihan": {
+      "A": "(2,0,0)",
+      "B": "(0,3,1)",
+      "C": "(2,3,1)",
+      "D": "(1,0,0)"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Subruang W adalah sumbu x. Proyeksi ortogonal (2,3,1) pada sumbu x adalah (2,0,0)."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Diketahui vektor u = (1,2) dan v = (2,1) di R^2 dengan hasil kali dalam Euclidean. Jika W adalah ruang yang dibangun oleh v, maka proyeksi ortogonal u pada W adalah:",
+    "pilihan": {
+      "A": "(1,2)",
+      "B": "(1,2) kali v",
+      "C": "((u.v)/(v.v)) v",
+      "D": "v"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Proyeksi ortogonal u pada ruang yang dibangun v adalah ((u.v)/(v.v)) v. Karena u.v = 1*2 + 2*1 = 4, dan v.v = 2*2 + 1*1 = 5, maka proyeksinya (4/5)v."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Jika W adalah subruang dari ruang hasil kali dalam V dan x anggota V, maka proyeksi ortogonal x pada W adalah anggota W yang memenuhi kondisi:",
+    "pilihan": {
+      "A": "jarak antara x dan proyeksinya maksimal",
+      "B": "vektor x dikurangi proyeksinya tegak lurus terhadap setiap anggota W",
+      "C": "proyeksi tersebut sama dengan x",
+      "D": "proyeksi tersebut nol"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Proyeksi ortogonal x pada W adalah vektor w di W sehingga x-w ortogonal terhadap semua anggota W."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Diketahui vektor x = (1,2,2) dan subruang W yang dibangun oleh vektor (1,0,0) dan (0,1,1). Proyeksi ortogonal x pada W adalah:",
+    "pilihan": {
+      "A": "(1,2,2)",
+      "B": "(1,1,1)",
+      "C": "(1,2,2) tidak dapat dihitung",
+      "D": "(1,0,0)"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Karena x sendiri merupakan kombinasi linear dari (1,0,0) dan (0,1,1) yaitu (1,2,2) = 1*(1,0,0) + 2*(0,1,1), maka x sudah berada di W sehingga proyeksinya adalah x sendiri."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Diketahui vektor x = (2,0,1) dan subruang W yang dibangun oleh vektor (1,0,0). Proyeksi ortogonal x pada W adalah:",
+    "pilihan": {
+      "A": "(2,0,0)",
+      "B": "(0,0,1)",
+      "C": "(2,0,1)",
+      "D": "(1,0,0)"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Subruang W adalah sumbu x. Proyeksi (2,0,1) pada sumbu x adalah (2,0,0)."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Proses Gram-Schmidt digunakan untuk mengubah suatu basis menjadi basis:",
+    "pilihan": {
+      "A": "ortonormal",
+      "B": "ortogonal",
+      "C": "standar",
+      "D": "sembarang"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Proses Gram-Schmidt mengubah suatu basis menjadi basis ortogonal, dan jika dilanjutkan dengan normalisasi menjadi basis ortonormal."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Diketahui basis {v1, v2} di R^2 dengan v1=(1,1) dan v2=(1,0) dan hasil kali dalam Euclidean. Dengan proses Gram-Schmidt, vektor ortogonal pertama u1 adalah:",
+    "pilihan": {
+      "A": "(1,0)",
+      "B": "(1,1)",
+      "C": "(0,1)",
+      "D": "(1,1) dinormalisasi"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Dalam proses Gram-Schmidt, vektor pertama u1 diambil sama dengan v1 yaitu (1,1)."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Diketahui basis {v1, v2} di R^2 dengan v1=(1,1), v2=(1,0) dan hasil kali dalam Euclidean. Setelah memperoleh u1=(1,1), vektor u2 yang ortogonal terhadap u1 adalah:",
+    "pilihan": {
+      "A": "(0, -1)",
+      "B": "(1, -1)",
+      "C": "(0,5, -0,5)",
+      "D": "(1, 0)"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "u2 = v2 – ((v2.u1)/(u1.u1)) u1. Nilai v2.u1 = 1*1 + 0*1 = 1, u1.u1 = 1 + 1 = 2. Maka u2 = (1,0) – (1/2)(1,1) = (0,5, -0,5)."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Proses Gram-Schmidt pada basis {v1, v2, v3} menghasilkan vektor u3 dengan rumus:",
+    "pilihan": {
+      "A": "u3 = v3 – ((v3.u1)/(u1.u1)) u1 – ((v3.u2)/(u2.u2)) u2",
+      "B": "u3 = v3 – ((v3.v1)/(v1.v1)) v1 – ((v3.v2)/(v2.v2)) v2",
+      "C": "u3 = v3 – ((v3.u1)/(u1.u1)) u1",
+      "D": "u3 = u1 + u2"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Rumus Gram-Schmidt untuk vektor ketiga adalah u3 = v3 dikurangi proyeksi pada u1 dan u2 yaitu u3 = v3 – ((v3.u1)/(u1.u1)) u1 – ((v3.u2)/(u2.u2)) u2."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Diketahui basis {v1, v2} dengan v1=(1,0), v2=(1,2) di R^2. Hasil proses Gram-Schmidt (tanpa normalisasi) menghasilkan basis ortogonal:",
+    "pilihan": {
+      "A": "{(1,0), (1,2)}",
+      "B": "{(1,0), (0,2)}",
+      "C": "{(1,0), (0,1)}",
+      "D": "{(1,0), (2,2)}"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "u1=v1=(1,0). v2.u1 = 1*1 + 2*0 = 1, u1.u1 = 1. u2 = (1,2) – (1/1)(1,0) = (0,2). Jadi basis ortogonalnya adalah {(1,0), (0,2)}."
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Diketahui basis {v1, v2} dengan v1=(1,1), v2=(1,2) di R^2. Hasil proses Gram-Schmidt (tanpa normalisasi) menghasilkan basis ortogonal:",
+    "pilihan": {
+      "A": "{(1,1), (0,1)}",
+      "B": "{(1,1), (1,2)}",
+      "C": "{(1,1), (-0,5, 0,5)}",
+      "D": "{(1,1), (0,5, -0,5)}"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "u1=(1,1). v2.u1 = 1*1 + 2*1 = 3, u1.u1 = 2. u2 = (1,2) - (3/2)(1,1) = (-0,5, 0,5). Jadi basis ortogonalnya adalah {(1,1), (-0,5, 0,5)}."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Diketahui titik-titik data (1,1), (2,3), (3,4). Garis lurus hampiran terbaik y = a + bx dengan metode kuadrat terkecil diperoleh dari sistem:",
+    "pilihan": {
+      "A": "3a + 6b = 8 dan 6a + 14b = 19",
+      "B": "3a + 6b = 19 dan 6a + 14b = 8",
+      "C": "a + 2b = 3 dan 2a + 3b = 4",
+      "D": "3a + 2b = 8 dan 2a + 14b = 19"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Sistem normal untuk garis y=a+bx adalah: n a + (Sigma xi) b = Sigma yi, dan (Sigma xi) a + (Sigma xi^2) b = Sigma xi yi. Dengan n=3, Sigma xi=6, Sigma yi=8, Sigma xi^2=14, Sigma xi yi=19, maka diperoleh 3a+6b=8 dan 6a+14b=19."
+  }
+]

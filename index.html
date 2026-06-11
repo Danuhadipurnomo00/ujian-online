@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Latihan Ujian UT</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- MathJax untuk rumus matematika -->
+
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['$', '$']]
+    }
+};
+</script>
+
+<script async
+src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Latihan Ujian UT</h1>
+
+    <div class="setup-box">
+    <div class="control-group">
+        <label for="matkulSelect">Mata Kuliah:</label>
+        <select id="matkulSelect">
+            <option value="">Pilih Mata Kuliah</option>
+            <option value="data/aljabar-linear.json">Aljabar Linear Elementer I</option>
+            <option value="data/aljabar-linear2.json">Aljabar Linear Elementer II</option>
+            <option value="data/komunikasi-bisnis.json">Komunikasi Bisnis</option>
+            <option value="data/belajar-di-era-digital.json">Belajar di Era Digital</option>
+            <option value="data/pancasila.json">Pancasila</option>
+            <option value="data/interaksi-manusia-dan-jomputer.json">Interaksi Manusia dan Komputer</option>
+            <option value="data/pemograman-berbasis-dekstop.json">Pemrograman Berbasis Desktop</option>
+            <option value="data/rekayasa-perangkat-lunak.json">Rekayasa Perangkat Lunak</option>
+            <option value="data/sistem-pendukug-keputusan.json">Sistem Pendukung Keputusan</option>
+            <option value="data/Pemograman-berbasis-perangkat-bergerak.json">Pemrograman Berbasis Perangkat Bergerak</option>
+            <option value="data/pendidikan-agama-islam.json">Pendidikan Agama Islam</option>
+            <option value="data/ekonomi-ziswaf.json">Ekonomi Ziswaf</option>
+            <option value="data/kewirausahaan-di-era-digital.json">Kewirausahaan Di Era Digital</option>
+            <option value="data/manajemen-keuangan-islam.json">Manajemen Keuangan Islam</option>
+            <option value="data/Manajemen-sdi.json">Manajemen SDI</option>
+            <option value="data/perbankan-umum-dan-syariah.json">Perbankan Umum dan Syariah</option>
+            <option value="data/arbitrase.json">Arbitrase</option>
+            <option value="data/bahasa-inggris.json">Bahasa Inggris</option>
+            <option value="data/komunikasi-bisnis-2.json">Komunikasi Bisnis 2</option>
+        </select>
+    </div>
+
+    <div class="options-group">
+        <label class="check-option">
+            <input type="checkbox" id="acakSoalCheck"> Acak Urutan Soal
+        </label>
+        
+        <label class="check-option">
+            <input type="checkbox" id="aktifkanTimerCheck" checked onchange="toggleTimerInput()"> Aktifkan Timer
+        </label>
+        
+        <div id="timerInputContainer" style="display: inline-block;">
+            <input type="number" id="durasiMenit" value="30" min="1" max="180" style="width: 60px; padding: 5px; text-align: center; border-radius: 4px; border: 1px solid #ccc;"> Menit
+        </div>
+    </div>
+
+    <button onclick="mulaiUjian()">Mulai Ujian</button>
+</div>
+
+    <div id="ujian">
+        <h3 style="text-align:center; color:#64748b; font-weight:normal; margin-top:40px;">
+            Silakan pilih mata kuliah lalu klik "Mulai Ujian" untuk memulai simulasi.
+        </h3>
+    </div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

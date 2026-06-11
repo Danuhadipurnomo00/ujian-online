@@ -1,0 +1,890 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Perangkat lunak sistem operasi termasuk dalam kategori perangkat lunak apa?",
+    "pilihan": {
+      "A": "Perangkat lunak aplikasi",
+      "B": "Perangkat lunak utilitas",
+      "C": "Perangkat lunak sistem",
+      "D": "Perangkat lunak middleware"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Perangkat lunak sistem operasi adalah contoh perangkat lunak sistem yang mengelola sumber daya komputer."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Apa yang dimaksud dengan perangkat lunak dalam konteks rekayasa perangkat lunak?",
+    "pilihan": {
+      "A": "Program komputer dan dokumentasi terkait",
+      "B": "Kumpulan perangkat keras komputer",
+      "C": "Hanya kode program saja",
+      "D": "Alat bantu pengembangan perangkat lunak"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Perangkat lunak mencakup program komputer, data, dan dokumentasi yang terkait."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Karakteristik utama perangkat lunak yang membedakannya dari perangkat keras adalah?",
+    "pilihan": {
+      "A": "Dapat dilihat secara fisik",
+      "B": "Tidak memerlukan perawatan",
+      "C": "Dapat diubah setelah dibuat",
+      "D": "Tidak mungkin rusak"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Perangkat lunak bersifat logis dan dapat dimodifikasi tanpa mengubah komponen fisik."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Perangkat lunak yang dirancang untuk memenuhi kebutuhan spesifik suatu organisasi disebut?",
+    "pilihan": {
+      "A": "Perangkat lunak generik",
+      "B": "Perangkat lunak khusus",
+      "C": "Perangkat lunak sistem",
+      "D": "Perangkat lunak gratis"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Perangkat lunak khusus dibuat sesuai permintaan untuk kebutuhan unik suatu organisasi."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Contoh perangkat lunak aplikasi adalah?",
+    "pilihan": {
+      "A": "Microsoft Windows",
+      "B": "Microsoft Excel",
+      "C": "Linux kernel",
+      "D": "Driver printer"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Microsoft Excel adalah perangkat lunak aplikasi yang digunakan untuk pengolahan data spreadsheet."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Apa yang menjadi ciri perangkat lunak open source?",
+    "pilihan": {
+      "A": "Kode sumber tidak tersedia",
+      "B": "Tidak memiliki lisensi",
+      "C": "Hanya digunakan secara gratis",
+      "D": "Kode sumber dapat diakses dan dimodifikasi"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Perangkat lunak open source memungkinkan pengguna mengakses dan mengubah kode sumbernya."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Rekayasa perangkat lunak adalah disiplin yang berkaitan dengan?",
+    "pilihan": {
+      "A": "Pengembangan perangkat keras baru",
+      "B": "Pembuatan program tanpa dokumentasi",
+      "C": "Perbaikan perangkat keras komputer",
+      "D": "Pengembangan perangkat lunak secara sistematis"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Rekayasa perangkat lunak menerapkan pendekatan sistematis dalam pengembangan perangkat lunak."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Tujuan utama dari rekayasa perangkat lunak adalah?",
+    "pilihan": {
+      "A": "Menekan biaya produksi perangkat keras",
+      "B": "Membuat program secepat mungkin",
+      "C": "Menghasilkan perangkat lunak berkualitas tinggi",
+      "D": "Menggantikan peran programmer"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Rekayasa perangkat lunak bertujuan menghasilkan perangkat lunak yang andal, efisien, dan sesuai kebutuhan."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Aktivitas dalam rekayasa perangkat lunak yang melibatkan pengumpulan kebutuhan pengguna disebut?",
+    "pilihan": {
+      "A": "Desain",
+      "B": "Analisis kebutuhan",
+      "C": "Pengujian",
+      "D": "Pemeliharaan"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Analisis kebutuhan adalah tahap awal untuk memahami apa yang diinginkan pengguna dari perangkat lunak."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Salah satu prinsip dalam rekayasa perangkat lunak adalah?",
+    "pilihan": {
+      "A": "Mengabaikan perubahan permintaan",
+      "B": "Menggunakan pendekatan trial and error",
+      "C": "Mengelola kompleksitas dengan baik",
+      "D": "Menghindari dokumentasi"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Mengelola kompleksitas penting agar perangkat lunak dapat dikembangkan dan dipelihara dengan mudah."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Apa yang membedakan rekayasa perangkat lunak dari pemrograman biasa?",
+    "pilihan": {
+      "A": "Rekayasa perangkat lunak tidak memerlukan coding",
+      "B": "Pemrograman biasa lebih terstruktur",
+      "C": "Pemrograman biasa selalu menghasilkan perangkat lunak berkualitas",
+      "D": "Rekayasa perangkat lunak menggunakan metodologi dan alat formal"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Rekayasa perangkat lunak menerapkan metodologi, standar, dan alat untuk pengembangan yang sistematis."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Model proses rekayasa perangkat lunak yang paling sederhana adalah?",
+    "pilihan": {
+      "A": "Model spiral",
+      "B": "Model agile",
+      "C": "Model prototype",
+      "D": "Model waterfall"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Model waterfall adalah model linier berurutan yang sederhana untuk dipahami dan diterapkan."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Tahap pertama dalam model waterfall adalah?",
+    "pilihan": {
+      "A": "Analisis kebutuhan",
+      "B": "Desain sistem",
+      "C": "Implementasi",
+      "D": "Pengujian"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Model waterfall dimulai dengan analisis kebutuhan untuk memahami apa yang harus dibuat."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Proses rekayasa perangkat lunak yang berfokus pada iterasi cepat dan respons terhadap perubahan disebut?",
+    "pilihan": {
+      "A": "Model agile",
+      "B": "Model spiral",
+      "C": "Model waterfall",
+      "D": "Model V"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Model agile menekankan iterasi cepat, kolaborasi, dan adaptasi terhadap perubahan kebutuhan."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Apa fungsi utama dari dokumentasi dalam proses rekayasa perangkat lunak?",
+    "pilihan": {
+      "A": "Sebagai arsip saja",
+      "B": "Memudahkan pemeliharaan dan komunikasi",
+      "C": "Memperlambat pengembangan",
+      "D": "Menambah biaya proyek"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Dokumentasi membantu tim memahami, memelihara, dan mengkomunikasikan perangkat lunak secara efektif."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Umpan balik dari pengguna pada tahap pengujian termasuk dalam aktivitas?",
+    "pilihan": {
+      "A": "Validasi",
+      "B": "Verifikasi",
+      "C": "Desain",
+      "D": "Koding"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Validasi memastikan perangkat lunak memenuhi kebutuhan dan harapan pengguna melalui umpan balik."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Apa yang dimaksud dengan pemeliharaan perangkat lunak?",
+    "pilihan": {
+      "A": "Penambahan fitur setelah peluncuran",
+      "B": "Penghapusan semua modul lama",
+      "C": "Pembuatan perangkat lunak baru",
+      "D": "Penggantian perangkat keras"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Pemeliharaan meliputi perubahan perangkat lunak untuk memperbaiki bug atau menambah fitur setelah dirilis."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Pada proses rekayasa perangkat lunak, tahap yang bertujuan untuk memahami kebutuhan pengguna dan mendefinisikan ruang lingkup sistem adalah...",
+    "pilihan": {
+      "A": "Implementasi",
+      "B": "Desain sistem",
+      "C": "Pemeliharaan",
+      "D": "Analisis kebutuhan"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Analisis kebutuhan adalah tahap awal dalam proses rekayasa perangkat lunak untuk memahami kebutuhan pengguna."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Dalam analisis sistem, pengumpulan data yang dilakukan dengan mengamati langsung aktivitas pengguna disebut...",
+    "pilihan": {
+      "A": "Wawancara",
+      "B": "Kuesioner",
+      "C": "Observasi",
+      "D": "Studi dokumen"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Observasi adalah teknik pengumpulan data dengan mengamati langsung aktivitas pengguna untuk memahami proses bisnis."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Salah satu tujuan analisis sistem adalah...",
+    "pilihan": {
+      "A": "Make kode program",
+      "B": "Menguji perangkat lunak",
+      "C": "Merancang antarmuka",
+      "D": "Menentukan spesifikasi sistem"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Analisis sistem bertujuan menentukan spesifikasi kebutuhan sistem berdasarkan kebutuhan pengguna."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Diagram yang digunakan dalam analisis sistem untuk menunjukkan aliran data dalam suatu sistem adalah...",
+    "pilihan": {
+      "A": "Flowchart",
+      "B": "ERD",
+      "C": "DFD",
+      "D": "UML"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Data Flow Diagram (DFD) digunakan untuk menggambarkan aliran data dalam sistem."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Dalam analisis sistem, kebutuhan fungsional berkaitan dengan...",
+    "pilihan": {
+      "A": "Batasan sistem",
+      "B": "Keamanan sistem",
+      "C": "Kinerja sistem",
+      "D": "Fitur yang harus disediakan sistem"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Kebutuhan fungsional mendefinisikan fitur atau fungsi yang harus disediakan oleh sistem."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Teknik pengumpulan data yang melibatkan interaksi langsung antara analis dan pengguna untuk mendapatkan informasi mendalam adalah...",
+    "pilihan": {
+      "A": "Wawancara",
+      "B": "Observasi",
+      "C": "Kuesioner",
+      "D": "Sampling"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Wawancara memungkinkan analis berinteraksi langsung dengan pengguna untuk menggali informasi mendalam."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Analisis sistem yang berfokus pada identifikasi masalah dan peluang perbaikan disebut...",
+    "pilihan": {
+      "A": "Analisis kebutuhan",
+      "B": "Analisis kelayakan",
+      "C": "Analisis sistem",
+      "D": "Analisis risiko"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Analisis kelayakan menilai apakah sistem layak dikembangkan dari segi teknis, ekonomi, dan operasional."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Dokumentasi dalam rekayasa perangkat lunak berfungsi untuk...",
+    "pilihan": {
+      "A": "Menyimpan kode program",
+      "B": "Mencatat semua aktivitas pengembangan",
+      "C": "Menjual perangkat lunak",
+      "D": "Menginstal sistem"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Dokumentasi mencatat seluruh aktivitas pengembangan perangkat lunak agar mudah dipahami dan dipelihara."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Jenis dokumentasi yang menjelaskan cara penggunaan perangkat lunak oleh pengguna adalah...",
+    "pilihan": {
+      "A": "Dokumentasi pengguna",
+      "B": "Dokumentasi teknis",
+      "C": "Dokumentasi desain",
+      "D": "Dokumentasi proyek"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Dokumentasi pengguna berisi panduan penggunaan perangkat lunak untuk pengguna akhir."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Dokumentasi yang berisi spesifikasi arsitektur dan desain sistem disebut...",
+    "pilihan": {
+      "A": "Dokumentasi pengguna",
+      "B": "Dokumentasi pemeliharaan",
+      "C": "Dokumentasi teknis",
+      "D": "Dokumentasi pelatihan"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Dokumentasi teknis mencakup spesifikasi arsitektur, desain, dan detail teknis sistem."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Manfaat utama dokumentasi perangkat lunak adalah...",
+    "pilihan": {
+      "A": "Mempercepat proses coding",
+      "B": "Memudahkan pemeliharaan dan pengembangan",
+      "C": "Mengurangi biaya perangkat keras",
+      "D": "Meningkatkan kecepatan internet"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Dokumentasi membantu pemeliharaan dan pengembangan selanjutnya dengan menyediakan informasi lengkap."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Standar dokumentasi yang umum digunakan dalam rekayasa perangkat lunak adalah...",
+    "pilihan": {
+      "A": "IEEE 830",
+      "B": "ISO 9001",
+      "C": "ISO 14001",
+      "D": "IEEE 802.11"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "IEEE 830 adalah standar untuk dokumentasi spesifikasi kebutuhan perangkat lunak."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Dalam dokumentasi, diagram yang menggambarkan hubungan antar entitas dalam basis data adalah...",
+    "pilihan": {
+      "A": "ERD",
+      "B": "DFD",
+      "C": "Flowchart",
+      "D": "Use case diagram"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Entity Relationship Diagram (ERD) menggambarkan hubungan antar entitas dalam basis data."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Dalam SDLC, tahap dimana kode program ditulis berdasarkan desain yang telah dibuat adalah...",
+    "pilihan": {
+      "A": "Analisis",
+      "B": "Desain",
+      "C": "Pengujian",
+      "D": "Implementasi"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Implementasi adalah tahap penulisan kode program sesuai dengan spesifikasi desain."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Model SDLC yang mengadopsi pendekatan berurutan dan linier disebut...",
+    "pilihan": {
+      "A": "Agile",
+      "B": "Waterfall",
+      "C": "Spiral",
+      "D": "Prototype"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Model Waterfall adalah pendekatan SDLC yang berurutan dan linier dari analisis hingga pemeliharaan."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Pada model SDLC Waterfall, tahap pengujian dilakukan setelah...",
+    "pilihan": {
+      "A": "Analisis",
+      "B": "Desain",
+      "C": "Implementasi",
+      "D": "Pemeliharaan"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Dalam Waterfall, pengujian dilakukan setelah implementasi untuk memverifikasi kode."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Kelemahan utama model Waterfall adalah...",
+    "pilihan": {
+      "A": "Sulit beradaptasi dengan perubahan",
+      "B": "Cepat dalam pengembangan",
+      "C": "Melibatkan pengguna secara aktif",
+      "D": "Cocok untuk proyek besar"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Waterfall sulit beradaptasi dengan perubahan karena bersifat linier dan kaku."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Dalam model SDLC waterfall, tahapan yang dilakukan setelah analisis kebutuhan adalah…",
+    "pilihan": {
+      "A": "Pengujian",
+      "B": "Implementasi",
+      "C": "Desain sistem",
+      "D": "Pemeliharaan"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Dalam model waterfall, urutan tahapan adalah analisis kebutuhan, desain sistem, implementasi, pengujian, dan pemeliharaan."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Dalam model SDLC iteratif, keunggulan utama dibandingkan model waterfall adalah…",
+    "pilihan": {
+      "A": "Perubahan dapat diakomodasi lebih mudah",
+      "B": "Dokumentasi lebih lengkap",
+      "C": "Lebih murah dalam biaya",
+      "D": "Waktu pengerjaan lebih singkat"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Model iteratif memungkinkan iterasi berulang sehingga perubahan kebutuhan dapat diterima di setiap siklus."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Pada tahap pengujian dalam SDLC, pengujian yang dilakukan oleh pengguna akhir untuk memastikan sistem memenuhi kebutuhan disebut…",
+    "pilihan": {
+      "A": "Unit testing",
+      "B": "User acceptance testing",
+      "C": "System testing",
+      "D": "Integration testing"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "User acceptance testing dilakukan oleh pengguna untuk memvalidasi bahwa sistem sesuai dengan kebutuhan yang ditetapkan."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Salah satu kelemahan model waterfall adalah…",
+    "pilihan": {
+      "A": "Sulit menangani perubahan kebutuhan di tengah proyek",
+      "B": "Tidak ada dokumentasi",
+      "C": "Tidak ada tahap pengujian",
+      "D": "Terlalu fleksibel"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Model waterfall bersifat linear sehingga perubahan kebutuhan sulit diimplementasikan setelah tahap awal."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Dalam SDLC, fase yang bertujuan untuk memperbaiki kesalahan yang ditemukan setelah sistem digunakan adalah…",
+    "pilihan": {
+      "A": "Analisis kebutuhan",
+      "B": "Desain",
+      "C": "Implementasi",
+      "D": "Pemeliharaan"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Fase pemeliharaan dilakukan setelah sistem beroperasi untuk melakukan perbaikan dan penyesuaian."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Model SDLC yang menggabungkan elemen waterfall dengan prototyping adalah…",
+    "pilihan": {
+      "A": "Model V",
+      "B": "Model spiral",
+      "C": "Model RAD",
+      "D": "Model agile"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Model spiral mengintegrasikan prototyping dan waterfall dengan pendekatan iteratif dan manajemen risiko."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Dalam pemrograman terstruktur, konsep yang membagi program menjadi modul-modul kecil adalah…",
+    "pilihan": {
+      "A": "Pewarisan",
+      "B": "Enkapsulasi",
+      "C": "Polimorfisme",
+      "D": "Modularisasi"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Modularisasi adalah teknik memecah program menjadi subprogram yang lebih kecil dan independen."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Struktur kontrol dasar dalam pemrograman terstruktur meliputi sekuens, seleksi, dan…",
+    "pilihan": {
+      "A": "Iterasi",
+      "B": "Rekursi",
+      "C": "Pewarisan",
+      "D": "Abstraksi"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Tiga struktur kontrol dasar adalah sekuens, seleksi (if-else), dan iterasi (perulangan)."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Dalam rekayasa perangkat lunak terstruktur, alat bantu yang digunakan untuk menggambarkan aliran data adalah…",
+    "pilihan": {
+      "A": "ERD",
+      "B": "DFD",
+      "C": "UML",
+      "D": "Flowchart"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Data Flow Diagram (DFD) digunakan untuk memodelkan aliran data dalam sistem."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Prinsip yang mendorong bahwa setiap modul dalam pemrograman terstruktur harus memiliki satu fungsi tunggal adalah…",
+    "pilihan": {
+      "A": "Coupling",
+      "B": "Abstraksi",
+      "C": "Cohesion",
+      "D": "Enkapsulasi"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Cohesion tinggi berarti modul fokus pada satu tanggung jawab, meningkatkan kemudahan pemeliharaan."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Dalam pemrograman terstruktur, teknik untuk mengurangi ketergantungan antar modul disebut…",
+    "pilihan": {
+      "A": "Cohesion rendah",
+      "B": "Modularisasi",
+      "C": "Coupling rendah",
+      "D": "Refactoring"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Coupling rendah berarti modul memiliki ketergantungan minimal, memudahkan perubahan dan pengujian."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Pada studi kasus pengembangan sistem perpustakaan menggunakan pemrograman terstruktur, langkah pertama yang dilakukan adalah…",
+    "pilihan": {
+      "A": "Menulis kode program",
+      "B": "Analisis kebutuhan",
+      "C": "Pengujian sistem",
+      "D": "Desain database"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Analisis kebutuhan dilakukan untuk memahami fungsi yang diperlukan sistem perpustakaan sebelum desain."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Dalam studi kasus pemrograman terstruktur, pembuatan flowchart digunakan pada tahap…",
+    "pilihan": {
+      "A": "Implementasi",
+      "B": "Analisis",
+      "C": "Pemeliharaan",
+      "D": "Desain"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Flowchart dibuat pada tahap desain untuk memvisualisasikan alur logika program."
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Pada studi kasus sistem penjualan, modul yang bertanggung jawab mengelola data pelanggan sebaiknya memiliki…",
+    "pilihan": {
+      "A": "Cohesion tinggi",
+      "B": "Cohesion rendah",
+      "C": "Coupling tinggi",
+      "D": "Dependency tinggi"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Modul pengelola data pelanggan harus memiliki cohesion tinggi agar fokus dan mudah dipelihara."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Contoh studi kasus yang menggunakan pemrograman terstruktur sering mengimplementasikan algoritma dengan menggunakan…",
+    "pilihan": {
+      "A": "Class diagram",
+      "B": "UML diagram",
+      "C": "Use case diagram",
+      "D": "Pseudocode"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Pseudocode digunakan untuk menggambarkan algoritma dalam studi kasus pemrograman terstruktur."
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Hasil akhir dari studi kasus pemrograman terstruktur biasanya berupa…",
+    "pilihan": {
+      "A": "Kode program",
+      "B": "Class diagram",
+      "C": "Use case scenario",
+      "D": "Sequence diagram"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Kode program adalah output utama dari implementasi studi kasus pemrograman terstruktur."
+  },
+  {
+    "nomor": 51,
+    "pertanyaan": "Dalam pemrograman berorientasi objek, konsep yang menyembunyikan detail implementasi dari pengguna adalah…",
+    "pilihan": {
+      "A": "Polimorfisme",
+      "B": "Pewarisan",
+      "C": "Enkapsulasi",
+      "D": "Abstraksi"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Enkapsulasi melindungi data dengan menyembunyikan detail internal dan hanya menyediakan antarmuka publik."
+  },
+  {
+    "nomor": 52,
+    "pertanyaan": "Dalam rekayasa perangkat lunak berorientasi objek, konsep yang memungkinkan suatu kelas untuk mewarisi atribut dan metode dari kelas lain disebut?",
+    "pilihan": {
+      "A": "Enkapsulasi",
+      "B": "Polimorfisme",
+      "C": "Inheritance",
+      "D": "Abstraksi"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Inheritance adalah mekanisme yang memungkinkan suatu kelas mewarisi properti dari kelas lain."
+  },
+  {
+    "nomor": 53,
+    "pertanyaan": "Prinsip enkapsulasi dalam pemrograman berorientasi objek bertujuan untuk?",
+    "pilihan": {
+      "A": "Memungkinkan banyak bentuk method",
+      "B": "Menyembunyikan detail implementasi dan melindungi data",
+      "C": "Mewariskan sifat kelas induk",
+      "D": "Mengelompokkan objek serupa"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Enkapsulasi menyembunyikan detail internal dan melindungi data dari akses langsung."
+  },
+  {
+    "nomor": 54,
+    "pertanyaan": "Polimorfisme dalam OOP memungkinkan?",
+    "pilihan": {
+      "A": "Objek memiliki banyak bentuk method dengan nama sama",
+      "B": "Kelas induk menutup akses data",
+      "C": "Objek hanya memiliki satu method",
+      "D": "Data disembunyikan dari pengguna"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Polimorfisme memungkinkan method dengan nama sama berperilaku berbeda di kelas berbeda."
+  },
+  {
+    "nomor": 55,
+    "pertanyaan": "Abstraksi dalam OOP berarti?",
+    "pilihan": {
+      "A": "Membagi kode menjadi bagian kecil",
+      "B": "Menyembunyikan kompleksitas dan hanya menampilkan fitur esensial",
+      "C": "Menggabungkan data dan method",
+      "D": "Mewariskan properti"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Abstraksi fokus pada penyederhanaan dengan menunjukkan fungsi penting, menyembunyikan detail rumit."
+  },
+  {
+    "nomor": 56,
+    "pertanyaan": "Apa kepanjangan dari UML?",
+    "pilihan": {
+      "A": "User Modeling Language",
+      "B": "Universal Markup Language",
+      "C": "Unified Machine Language",
+      "D": "Unified Modeling Language"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "UML adalah Unified Modeling Language, bahasa pemodelan standar untuk perangkat lunak."
+  },
+  {
+    "nomor": 57,
+    "pertanyaan": "Diagram UML yang digunakan untuk menampilkan interaksi antar objek dalam urutan waktu adalah?",
+    "pilihan": {
+      "A": "Sequence Diagram",
+      "B": "Use Case Diagram",
+      "C": "Class Diagram",
+      "D": "Activity Diagram"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Sequence Diagram menunjukkan urutan interaksi antar objek berdasarkan waktu."
+  },
+  {
+    "nomor": 58,
+    "pertanyaan": "Use Case Diagram dalam UML berfungsi untuk?",
+    "pilihan": {
+      "A": "Menjelaskan struktur kelas",
+      "B": "Menunjukkan alur kerja",
+      "C": "Menggambarkan fungsionalitas sistem dari sudut pandang pengguna",
+      "D": "Memodelkan basis data"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Use Case Diagram merepresentasikan interaksi antara pengguna dan sistem untuk mencapai tujuan."
+  },
+  {
+    "nomor": 59,
+    "pertanyaan": "Class Diagram digunakan untuk menunjukkan?",
+    "pilihan": {
+      "A": "Urutan langkah proses",
+      "B": "Hubungan antar kelas dalam sistem",
+      "C": "Aktivitas pengguna",
+      "D": "Siklus hidup objek"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Class Diagram menggambarkan kelas, atribut, metode, dan relasi antar kelas."
+  },
+  {
+    "nomor": 60,
+    "pertanyaan": "Diagram UML yang paling tepat untuk memodelkan alur kerja atau proses bisnis adalah?",
+    "pilihan": {
+      "A": "Sequence Diagram",
+      "B": "Use Case Diagram",
+      "C": "Activity Diagram",
+      "D": "Class Diagram"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Activity Diagram mendeskripsikan aliran aktivitas dari satu langkah ke langkah lain dalam proses."
+  },
+  {
+    "nomor": 61,
+    "pertanyaan": "Salah satu prinsip utama metodologi Agile adalah?",
+    "pilihan": {
+      "A": "Dokumentasi yang lengkap dan detail",
+      "B": "Proses pengembangan yang kaku",
+      "C": "Respon cepat terhadap perubahan",
+      "D": "Perencanaan jangka panjang"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Agile mengutamakan fleksibilitas dan adaptasi terhadap perubahan kebutuhan."
+  },
+  {
+    "nomor": 62,
+    "pertanyaan": "Dalam Agile, interaksi dan kolaborasi lebih dihargai dibandingkan?",
+    "pilihan": {
+      "A": "Pengiriman cepat",
+      "B": "Kualitas perangkat lunak",
+      "C": "Kepuasan pelanggan",
+      "D": "Alat dan proses"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Manifesto Agile menekankan interaksi dan kolaborasi daripada alat dan proses kaku."
+  },
+  {
+    "nomor": 63,
+    "pertanyaan": "Salah satu kerangka kerja dalam Agile yang menggunakan sprint adalah?",
+    "pilihan": {
+      "A": "Waterfall",
+      "B": "Prototyping",
+      "C": "Spiral",
+      "D": "Scrum"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Scrum is generic framework Agile dengan siklus kerja pendek bernama sprint."
+  },
+  {
+    "nomor": 64,
+    "pertanyaan": "Prinsip Agile yang menyatakan bahwa perangkat lunak berjalan adalah ukuran utama kemajuan adalah?",
+    "pilihan": {
+      "A": "Simplicity",
+      "B": "Working software",
+      "C": "Customer collaboration",
+      "D": "Responding to change"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Agile menekankan bahwa perangkat lunak yang berfungsi menjadi indikator kemajuan utama."
+  },
+  {
+    "nomor": 65,
+    "pertanyaan": "Dalam Agile, tim pengembang sebaiknya?",
+    "pilihan": {
+      "A": "Bekerja secara independen",
+      "B": "Mengikuti instruksi ketat",
+      "C": "Bergantung pada manajer",
+      "D": "Self-organizing dan cross-functional"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Tim Agile idealnya mandiri dan memiliki berbagai keahlian untuk menyelesaikan pekerjaan."
+  },
+  {
+    "nomor": 66,
+    "pertanyaan": "Pada proyek Agile, product backlog berisi?",
+    "pilihan": {
+      "A": "Daftar prioritas kebutuhan dan fitur yang akan dikerjakan",
+      "B": "Daftar fitur yang sudah selesai",
+      "C": "Laporan bug",
+      "D": "Dokumentasi teknis"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Product backlog adalah daftar kebutuhan atau fitur yang diurutkan berdasarkan prioritas."
+  },
+  {
+    "nomor": 67,
+    "pertanyaan": "Dalam Scrum, sprint planning bertujuan untuk?",
+    "pilihan": {
+      "A": "Merencanakan pekerjaan yang akan dilakukan dalam sprint",
+      "B": "Meninjau hasil sprint sebelumnya",
+      "C": "Mengeauasi kinerja tim",
+      "D": "Memperbaiki bug"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Sprint planning adalah sesi untuk menentukan tujuan dan tugas yang akan dikerjakan dalam sprint."
+  },
+  {
+    "nomor": 68,
+    "pertanyaan": "Daily stand-up meeting dalam proyek Agile biasanya berlangsung selama?",
+    "pilihan": {
+      "A": "15 menit",
+      "B": "1-2 jam",
+      "C": "30 menit",
+      "D": "45 menit"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Daily stand-up dibatasi singkat, sekitar 15 menit, untuk sinkronisasi tim."
+  },
+  {
+    "nomor": 69,
+    "pertanyaan": "Dalam metodologi Agile, salah satu prinsip utama adalah merespon perubahan daripada mengikuti rencana. Apa yang dimaksud dengan 'merespon perubahan' dalam konteks proyek Agile?",
+    "pilihan": {
+      "A": "Tim dapat menyesuaikan prioritas dan backlog berdasarkan umpan balik pelanggan atau perubahan kebutuhan",
+      "B": "Tim harus mengabaikan rencana awal dan mengikuti perubahan yang muncul",
+      "C": "Perubahan hanya diterima pada awal proyek sebelum pengembangan dimulai",
+      "D": "Perubahan hanya diizinkan setelah setiap sprint selesai tanpa mempengaruhi sprint berikutnya"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Prinsip Agile menekankan fleksibilitas, sehingga tim harus mampu menyesuaikan prioritas dan backlog berdasarkan umpan balik untuk merespon perubahan kebutuhan."
+  },
+  {
+    "nomor": 70,
+    "pertanyaan": "Dalam proyek Agile, product backlog memiliki peran penting. Manakah dari berikut ini yang benar mengenai product backlog?",
+    "pilihan": {
+      "A": "Product backlog bersifat statis dan tidak boleh berubah selama proyek",
+      "B": "Product backlog adalah daftar prioritas fitur, perbaikan, dan tugas yang perlu dikerjakan, yang dapat diperbarui secara terus-menerus",
+      "C": "Product backlog hanya berisi bug dan masalah teknis",
+      "D": "Product backlog hanya digunakan pada awal proyek dan tidak relevan setelah sprint pertama"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Product backlog adalah daftar dinamis yang berisi semua item yang diperlukan dalam proyek, dapat diperbarui berdasarkan prioritas dan umpan balik secara berkelanjutan."
+  },
+  {
+    "nomor": 71,
+    "pertanyaan": "Manajemen proyek perangkat lunak bertujuan untuk memastikan proyek selesai tepat waktu dan sesuai anggaran. Salah satu aspek utama dari manajemen proyek adalah…",
+    "pilihan": {
+      "A": "Mengelola sumber daya, jadwal, dan risiko",
+      "B": "Menguji perangkat lunak",
+      "C": "Menulis kode program",
+      "D": "Mendesain antarmuka pengguna"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Manajemen proyek berfokus pada pengelolaan sumber daya, jadwal, dan risiko untuk mencapai tujuan proyek secara efisien."
+  },
+  {
+    "nomor": 72,
+    "pertanyaan": "Dalam manajemen proyek perangkat lunak, Work Breakdown Structure (WBS) digunakan untuk…",
+    "pilihan": {
+      "A": "Menguraikan proyek menjadi komponen atau tugas yang lebih kecil dan terkelola",
+      "B": "Menentukan bahasa pemrograman yang akan digunakan",
+      "C": "Membuat jadwal pelatihan tim",
+      "D": "Mendokumentasikan bug selama pengujian"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "WBS adalah alat yang memecah proyek menjadi bagian-bagian kecil sehingga memudahkan perencanaan, estimasi, dan pengendalian."
+  },
+  {
+    "nomor": 73,
+    "pertanyaan": "Fase inisiasi dalam manajemen proyek perangkat lunak biasanya mencakup…",
+    "pilihan": {
+      "A": "Penulisan kode dan pengujian unit",
+      "B": "Pengembangan fitur baru berdasarkan umpan balik",
+      "C": "Pemeliharaan sistem setelah peluncuran",
+      "D": "Penyusunan rencana proyek dan penentuan ruang lingkup awal"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Fase inisiasi meliputi penetapan ruang lingkup, tujuan, dan rencana awal proyek sebelum pengembangan dimulai."
+  },
+  {
+    "nomor": 74,
+    "pertanyaan": "Salah satu tujuan dari manajemen proyek perangkat lunak adalah untuk meminimalkan risiko. Manakah dari berikut ini yang termasuk risiko dalam manajemen proyek?",
+    "pilihan": {
+      "A": "Ketidakstabilan kebutuhan pengguna",
+      "B": "Kelebihan staf pengembang",
+      "C": "Penggunaan bahasa pemrograman yang populer",
+      "D": "Dokumentasi yang terlalu lengkap"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Ketidakstabilan kebutuhan pengguna merupakan risiko eksternal yang signifikan karena dapat memicu pembengkakan biaya dan waktu pengerjaan proyek."
+  }
+]

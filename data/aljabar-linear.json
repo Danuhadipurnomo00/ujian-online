@@ -1,0 +1,233 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Jika diketahui matriks $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & 4 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 5 & 1 \\\\ 2 & 0 \\end{pmatrix}$, maka matriks $A + B$ adalah...",
+    "pilihan": {
+      "A": "\\begin{pmatrix} 7 & 4 \\\\ 3 & 4 \\end{pmatrix}",
+      "B": "\\begin{pmatrix} 7 & 2 \\\\ -1 & 4 \\end{pmatrix}",
+      "C": "\\begin{pmatrix} 10 & 3 \\\\ 2 & 0 \\end{pmatrix}",
+      "D": "\\begin{pmatrix} 3 & 2 \\\\ -1 & 4 \\end{pmatrix}"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Operasi Baris Elementer (OBE) yang menyatakan perkalian baris ke-$i$ dengan konstanta $k \\neq 0$ disimbolkan dengan...",
+    "pilihan": {
+      "A": "R_i \\leftrightarrow R_j",
+      "B": "kR_i",
+      "C": "R_i + kR_j",
+      "D": "R_i - R_j"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Nilai determinan dari matriks $C = \\begin{pmatrix} 4 & 5 \\\\ 2 & 3 \\end{pmatrix}$ adalah...",
+    "pilihan": {
+      "A": "2",
+      "B": "4",
+      "C": "6",
+      "D": "8"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Jika determinan suatu matriks persegi adalah nol, maka matriks tersebut dinamakan matriks...",
+    "pilihan": {
+      "A": "Invertibel",
+      "B": "Singular",
+      "C": "Non-singular",
+      "D": "Identitas"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Invers dari matriks $D = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ adalah...",
+    "pilihan": {
+      "A": "\\begin{pmatrix} -2 & 1 \\\\ 1.5 & -0.5 \\end{pmatrix}",
+      "B": "\\begin{pmatrix} 4 & -2 \\\\ -3 & 1 \\end{pmatrix}",
+      "C": "\\begin{pmatrix} -2 & 1 \\\\ -1.5 & 0.5 \\end{pmatrix}",
+      "D": "\\begin{pmatrix} 2 & -1 \\\\ -1.5 & 0.5 \\end{pmatrix}"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Sistem Persamaan Linear (SPL) yang memiliki tepat satu solusi atau tak hingga banyak solusi disebut SPL yang...",
+    "pilihan": {
+      "A": "Konsisten",
+      "B": "Inkonsisten",
+      "C": "Homogen",
+      "D": "Trivial"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Himpunan vektor $S = \\{v_1, v_2, ..., v_n\\}$ di $R^m$ dikatakan bebas linear jika persamaan vektor $c_1v_1 + c_2v_2 + ... + c_nv_n = 0$ hanya dipenuhi oleh...",
+    "pilihan": {
+      "A": "Semua $c_i > 0$",
+      "B": "Terdapat $c_i \\neq 0$",
+      "C": "c_1 = c_2 = ... = c_n = 0",
+      "D": "Semua $c_i < 0$"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Jika vektor $u = (1, 2, 3)$ dan $v = (2, -1, 4)$, maka hasil kali titik (dot product) $u \\cdot v$ adalah...",
+    "pilihan": {
+      "A": "10",
+      "B": "12",
+      "C": "14",
+      "D": "16"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Panjang (norm) dari vektor $w = (3, 4)$ di $R^2$ adalah...",
+    "pilihan": {
+      "A": "5",
+      "B": "7",
+      "C": "12",
+      "D": "25"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Dua vektor non-nol $u$ dan $v$ dikatakan saling ortogonal jika dan hanya jika...",
+    "pilihan": {
+      "A": "u \\cdot v = 1",
+      "B": "u \\cdot v = 0",
+      "C": "u \\times v = 0",
+      "D": "||u|| = ||v||"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Suatu himpunan vektor $B$ di ruang vektor $V$ dikatakan sebagai basis untuk $V$ jika $B$ memenuhi dua syarat, yaitu...",
+    "pilihan": {
+      "A": "Membangun $V$ dan saling ortogonal",
+      "B": "Bebas linear dan saling tegak lurus",
+      "C": "Bebas linear dan membangun $V$",
+      "D": "Mempunyai panjang satu dan membangun $V$"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Dimensi dari ruang vektor $R^3$ adalah...",
+    "pilihan": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "Tak hingga"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Jika matriks $A$ berukuran $3 \\times 4$ memiliki rank sama dengan 2, maka nulitas (nullity) dari matriks $A$ adalah...",
+    "pilihan": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Matriks transisi dari basis standar ke basis baru dalam $R^2$ diperoleh dengan cara susunan kolom-kolomnya merupakan...",
+    "pilihan": {
+      "A": "Vektor-vektor dari basis baru",
+      "B": "Vektor-vektor dari basis standar",
+      "C": "Invers dari basis baru",
+      "D": "Hasil kali silang basis lama dan baru"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Ruang baris dari sebuah matriks $A$ adalah ruang vektor yang dibangun oleh...",
+    "pilihan": {
+      "A": "Vektor-vektor kolom dari $A$",
+      "B": "Vektor-vektor baris dari $A$",
+      "C": "Solusi dari $Ax = 0$",
+      "D": "Vektor-vektor eigen dari $A$"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Berikut ini yang merupakan salah satu sifat dari transformasi linear $T: V \\rightarrow W$ adalah...",
+    "pilihan": {
+      "A": "T(u + v) = T(u) + T(v)",
+      "B": "T(uv) = T(u)T(v)",
+      "C": "T(u - v) = T(u)T(v)",
+      "D": "T(ku) = k^2 T(u)"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Kernel (inti) dari suatu transformasi linear $T: V \\rightarrow W$ didefinisikan sebagai himpunan semua vektor $v$ di $V$ sedemikian rupa sehingga...",
+    "pilihan": {
+      "A": "T(v) = v",
+      "B": "T(v) = 0",
+      "C": "T(v) = 1",
+      "D": "||T(v)|| = 1"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Jika $T: R^2 \\rightarrow R^2$ adalah transformasi linear yang memetakan $(x, y)$ ke $(x, -y)$, maka transformasi ini berupa...",
+    "pilihan": {
+      "A": "Rotasi sebesar $90^\\circ$",
+      "B": "Refleksi terhadap sumbu-$x$",
+      "C": "Refleksi terhadap sumbu-$y$",
+      "D": "Dilatasi dengan faktor skala 2"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Skalar $\\lambda$ disebut nilai eigen dari matriks persegi $A$ jika terdapat vektor non-nol $x$ sedemikian rupa sehingga memenuhi persamaan...",
+    "pilihan": {
+      "A": "Ax = \\lambda x",
+      "B": "Ax = 0",
+      "C": "A - \\lambda I = 0",
+      "D": "det(A) = \\lambda"
+    },
+    "kunci_jawaban": "A"
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Persamaan karakteristik yang digunakan untuk mencari nilai eigen dari matriks $A$ adalah...",
+    "pilihan": {
+      "A": "det(A) = 0",
+      "B": "det(\\lambda I - A) = 0",
+      "C": "(\\lambda I - A)x = 0",
+      "D": "A^2 - \\lambda A = 0"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Matriks persegi $A$ dikatakan dapat didiagonalkan (diagonalizable) jika terdapat matriks invertibel $P$ sedemikian rupa sehingga $P^{-1}AP$ berupa matriks...",
+    "pilihan": {
+      "A": "Identitas",
+      "B": "Skalar",
+      "C": "Diagonal",
+      "D": "Simetris"
+    },
+    "kunci_jawaban": "C"
+  }
+]

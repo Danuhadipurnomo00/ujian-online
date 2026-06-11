@@ -1,0 +1,566 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Secara historis, bank pertama yang tercatat dalam sejarah modern didirikan di kota...",
+    "pilihan": {
+      "A": "London",
+      "B": "Amsterdam",
+      "C": "Genoa",
+      "D": "Venice"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Bank pertama dalam sejarah modern tercatat didirikan di kota Genoa."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Berdasarkan UU Perbankan No. 10 Tahun 1998, yang dimaksud dengan bank adalah badan usaha yang...",
+    "pilihan": {
+      "A": "Menyalurkan dana kepada masyarakat dalam bentuk kredit saja",
+      "B": "Menghimpun dana masyarakat dan menyalurkannya kembali serta memberikan jasa keuangan lainnya",
+      "C": "Menerbitkan surat berharga untuk membiayai kegiatan pemerintah",
+      "D": "Mengelola dana pensiun dan asuransi bagi masyarakat"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Bank adalah badan usaha yang menghimpun dana masyarakat dan menyalurkannya kembali serta memberikan jasa keuangan lainnya."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Bank yang kegiatannya tidak memberikan jasa dalam lalu lintas pembayaran disebut...",
+    "pilihan": {
+      "A": "Bank Umum",
+      "B": "Bank Sentral",
+      "C": "Bank Perkreditan Rakyat",
+      "D": "Bank Devisa"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Bank Perkreditan Rakyat (BPR) adalah bank yang kegiatannya tidak memberikan jasa dalam lalu lintas pembayaran."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Perbedaan mendasar antara bank konvensional dan bank syariah terletak pada...",
+    "pilihan": {
+      "A": "Jenis nasabah yang dilayani",
+      "B": "Penerapan sistem bunga versus sistem bagi hasil",
+      "C": "Besaran modal yang dimiliki",
+      "D": "Jangkauan wilayah operasional"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Perbedaan mendasar keduanya adalah penerapan sistem bunga pada bank konvensional versus sistem bagi hasil pada bank syariah."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Dalam sistem perbankan syariah, prinsip yang melarang pengambilan keuntungan dari pinjaman uang disebut...",
+    "pilihan": {
+      "A": "Gharar",
+      "B": "Maysir",
+      "C": "Riba",
+      "D": "Mudharabah"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Riba adalah prinsip yang melarang pengambilan keuntungan tambahan dari pinjaman uang."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Produk penghimpunan dana bank yang memberikan bunga tetap dan memiliki jangka waktu tertentu adalah...",
+    "pilihan": {
+      "A": "Giro",
+      "B": "Tabungan",
+      "C": "Deposito Berjangka",
+      "D": "Rekening Koran"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Deposito Berjangka adalah produk penghimpunan dana dengan bunga tetap dan jangka waktu tertentu."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Rekening giro pada bank konvensional bersifat sangat likuid karena...",
+    "pilihan": {
+      "A": "Memberikan suku bunga tertinggi dibanding produk lainnya",
+      "B": "Dapat ditarik kapan saja menggunakan cek atau bilyet giro",
+      "C": "Dijamin penuh oleh Lembaga Penjamin Simpanan",
+      "D": "Tidak dikenakan pajak atas bunganya"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Giro bersifat sangat likuid karena dapat ditarik kapan saja menggunakan cek atau bilyet giro."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Dalam pencatatan transaksi tabungan, apabila nasabah menyetorkan uang tunai sebesar Rp5.000.000, maka jurnal yang benar adalah...",
+    "pilihan": {
+      "A": "Debit Kas, Kredit Tabungan Nasabah",
+      "B": "Debit Tabungan Nasabah, Kredit Kas",
+      "C": "Debit Pendapatan, Kredit Tabungan Nasabah",
+      "D": "Debit Kas, Kredit Pendapatan Bunga"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Jurnal yang benar adalah Debit Kas (bertambah) dan Kredit Tabungan Nasabah (kewajiban bertambah)."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Jika seorang nasabah memiliki deposito Rp100.000.000 dengan bunga 8% per tahun berjangka 3 bulan, maka bunga bruto yang diterima adalah...",
+    "pilihan": {
+      "A": "Rp8.000.000",
+      "B": "Rp4.000.000",
+      "C": "Rp2.000.000",
+      "D": "Rp1.000.000"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Perhitungan: (8% x 100.000.000) x (3/12) = 2.000.000."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Produk penyaluran dana bank kepada masyarakat dalam bentuk pinjaman dengan kewajiban melunasi pokok beserta bunga disebut...",
+    "pilihan": {
+      "A": "Investasi",
+      "B": "Kredit",
+      "C": "Giro",
+      "D": "Obligasi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Kredit adalah produk penyaluran dana dengan kewajiban melunasi pokok beserta bunga."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Salah satu prinsip analisis kredit yang digunakan bank untuk menilai karakter debitur adalah...",
+    "pilihan": {
+      "A": "Capacity",
+      "B": "Capital",
+      "C": "Character",
+      "D": "Collateral"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Character adalah prinsip analisis kredit yang menilai watak atau karakter debitur."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Metode perhitungan bunga kredit di mana bunga dihitung dari sisa pokok pinjaman yang belum terlunasi disebut metode...",
+    "pilihan": {
+      "A": "Flat",
+      "B": "Sliding Rate (Efektif)",
+      "C": "Anuitas",
+      "D": "Fixed Rate"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Metode yang menghitung bunga dari sisa pokok disebut Sliding Rate atau efektif."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Jika kredit sebesar Rp12.000.000 dengan bunga flat 12% per tahun berjangka 12 bulan, maka cicilan bunga per bulan adalah...",
+    "pilihan": {
+      "A": "Rp240.000",
+      "B": "Rp120.000",
+      "C": "Rp180.000",
+      "D": "Rp100.000"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Perhitungan: (12.000.000 x 12%) / 12 bulan = 120.000."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Jasa bank yang berfungsi sebagai perantara pembayaran antara eksportir dan importir dalam perdagangan internasional adalah...",
+    "pilihan": {
+      "A": "Safe Deposit Box",
+      "B": "Letter of Credit (L/C)",
+      "C": "Bank Garansi",
+      "D": "Inkaso"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Dalam dokumen ini, jawaban yang ditunjukkan adalah Inkaso."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Layanan bank yang menyewakan kotak pengaman bagi nasabah untuk menyimpan dokumen atau barang berharga disebut...",
+    "pilihan": {
+      "A": "Inkaso",
+      "B": "Safe Deposit Box",
+      "C": "Transfer",
+      "D": "Kliring"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Safe Deposit Box adalah layanan penyewaan kotak untuk menyimpan barang berharga."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Produk jasa bank konvensional yang digunakan untuk menjamin pembayaran suatu proyek apabila kontraktor wanprestasi adalah...",
+    "pilihan": {
+      "A": "Letter of Credit",
+      "B": "Inkaso",
+      "C": "Bank Garansi",
+      "D": "Traveller's Cheque"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Bank Garansi adalah produk untuk menjamin pembayaran proyek jika kontraktor wanprestasi."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Dalam perbankan syariah, produk jasa yang setara dengan bank garansi konvensional menggunakan akad...",
+    "pilihan": {
+      "A": "Mudharabah",
+      "B": "Musyarakah",
+      "C": "Kafalah",
+      "D": "Ijarah"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kafalah adalah akad yang digunakan dalam perbankan syariah untuk jasa yang setara dengan bank garansi."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Studi kasus produk jasa bank yang melibatkan pengiriman uang dari satu rekening ke rekening lain menggunakan mekanisme RTGS umumnya digunakan untuk transaksi...",
+    "pilihan": {
+      "A": "Di bawah Rp100.000",
+      "B": "Antar bank nominal kecil dan tidak mendesak",
+      "C": "Bernilai besar dan memerlukan penyelesaian segera",
+      "D": "Pembayaran tagihan listrik dan air"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "RTGS umumnya digunakan untuk transaksi bernilai besar yang memerlukan penyelesaian segera."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Dalam sistem bagi hasil bank syariah, nisbah adalah...",
+    "pilihan": {
+      "A": "Suku bunga yang disepakati antara bank dan nasabah",
+      "B": "Porsi pembagian keuntungan antara bank dan nasabah yang ditetapkan di awal",
+      "C": "Biaya administrasi yang dikenakan atas simpanan nasabah",
+      "D": "Denda yang dikenakan kepada nasabah yang telat membayar"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Nisbah adalah porsi pembagian keuntungan antara bank dan nasabah yang ditetapkan sejak awal."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Akad penghimpunan dana di bank syariah di mana nasabah sebagai pemilik modal (shahibul maal) dan bank sebagai pengelola (mudharib) adalah...",
+    "pilihan": {
+      "A": "Musyarakah",
+      "B": "Murabahah",
+      "C": "Mudharabah",
+      "D": "Wadiah"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Mudharabah adalah akad antara pemilik modal dan pengelola dana."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Dalam mudharabah mutlaqah, nasabah memberikan kewenangan kepada bank untuk...",
+    "pilihan": {
+      "A": "Mengelola dana hanya pada sektor yang ditentukan nasabah",
+      "B": "Mengelola dana secara bebas pada usaha apa pun yang menguntungkan",
+      "C": "Menyimpan dana tanpa diputar sama sekali",
+      "D": "Menginvestasikan dana hanya pada instrumen pemerintah"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Dalam mudharabah mutlaqah, bank diberikan keleluasaan dalam mengelola dana pada usaha yang menguntungkan."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Studi kasus perhitungan bagi hasil: Jika keuntungan bank dalam satu bulan Rp500.000.000, porsi nasabah 40%, dan total dana nasabah Rp1.000.000.000 dari total DPK Rp5.000.000.000, maka bagi hasil yang diterima nasabah tersebut adalah...",
+    "pilihan": {
+      "A": "Rp40.000.000",
+      "B": "Rp20.000.000",
+      "C": "Rp10.000.000",
+      "D": "Rp4.000.000"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Perhitungan: (Dana Nasabah / Total DPK) x Keuntungan x Nisbah = (1 M / 5 M) x 500 Juta x 40% = 40.000.000."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Penetapan nisbah bagi hasil pada produk pembiayaan bank syariah dipengaruhi oleh faktor...",
+    "pilihan": {
+      "A": "Inflasi dan nilai tukar mata uang asing saja",
+      "B": "Tingkat suku bunga bank konvensional pesaing, risiko usaha, dan proyeksi keuntungan",
+      "C": "Kebijakan fiskal pemerintah semata",
+      "D": "Jumlah nasabah yang dimiliki bank"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Penetapan nisbah dipengaruhi oleh tingkat suku bunga pesaing, risiko, dan proyeksi keuntungan."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Pembiayaan bank syariah dengan akad jual beli di mana bank membeli barang dan menjualnya kepada nasabah dengan harga perolehan ditambah margin keuntungan yang disepakati adalah...",
+    "pilihan": {
+      "A": "Ijarah",
+      "B": "Salam",
+      "C": "Murabahah",
+      "D": "Istishna"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Murabahah adalah akad jual beli dengan harga perolehan ditambah margin keuntungan."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Dalam penetapan margin keuntungan murabahah, bank syariah mengacu pada...",
+    "pilihan": {
+      "A": "Suku bunga Bank Indonesia secara langsung",
+      "B": "Benchmark rate internal bank yang mempertimbangkan biaya dana dan keuntungan yang diharapkan",
+      "C": "Harga emas dunia",
+      "D": "Inflasi tahunan yang ditetapkan BPS"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Penetapan margin mengacu pada benchmark rate internal bank yang memperhatikan biaya dana dan target keuntungan."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Produk pembiayaan bank syariah yang cocok untuk membiayai proyek konstruksi atau manufaktur barang yang belum ada adalah...",
+    "pilihan": {
+      "A": "Murabahah",
+      "B": "Musyarakah",
+      "C": "Istishna",
+      "D": "Wadiah"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Istishna adalah akad yang tepat untuk membiayai konstruksi atau manufaktur barang yang belum ada."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Akad pembiayaan syariah di mana bank dan nasabah sama-sama menyetor modal untuk menjalankan usaha bersama disebut...",
+    "pilihan": {
+      "A": "Mudharabah",
+      "B": "Musyarakah",
+      "C": "Murabahah",
+      "D": "Kafalah"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Musyarakah adalah akad kerjasama usaha dengan penyertaan modal dari kedua belah pihak."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Penetapan nisbah bagi hasil pembiayaan musyarakah berbeda dari margin murabahah karena...",
+    "pilihan": {
+      "A": "Musyarakah menggunakan bunga tetap sedangkan murabahah menggunakan bagi hasil",
+      "B": "Nisbah musyarakah berbasis pada realisasi keuntungan usaha, sedangkan margin murabahah bersifat tetap sejak awal akad",
+      "C": "Musyarakah hanya untuk nasabah perorangan",
+      "D": "Murabahah tidak memerlukan agunan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Nisbah musyarakah berbasis realisasi keuntungan, sementara margin murabahah bersifat tetap."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Mekanisme kredit pada bank umum diawali dengan tahap...",
+    "pilihan": {
+      "A": "Pencairan dana kredit",
+      "B": "Penandatanganan akad kredit",
+      "C": "Pengajuan permohonan kredit oleh calon debitur",
+      "D": "Penilaian agunan oleh appraisal"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Tahap awal mekanisme kredit adalah pengajuan permohonan kredit oleh debitur."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Dalam mekanisme kredit bank umum, dokumen yang menyatakan keputusan persetujuan kredit dari bank kepada debitur disebut...",
+    "pilihan": {
+      "A": "Surat Perjanjian Kredit",
+      "B": "Offering Letter (SP3K)",
+      "C": "Akta Jaminan Fidusia",
+      "D": "Laporan Penilaian Agunan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Offering Letter atau SP3K adalah dokumen persetujuan kredit."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Perbedaan utama mekanisme pembiayaan bank syariah dibanding kredit bank umum terletak pada...",
+    "pilihan": {
+      "A": "Jangka waktu pembiayaan yang lebih pendek",
+      "B": "Tidak adanya proses analisis kelayakan nasabah",
+      "C": "Penggunaan akad syariah yang sesuai syariat Islam sebagai pengganti perjanjian kredit berbunga",
+      "D": "Agunan yang tidak diperlukan sama sekali"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Perbedaan utamanya adalah penggunaan akad syariah sebagai pengganti perjanjian kredit berbunga."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Risiko yang timbul akibat kegagalan debitur dalam memenuhi kewajibannya kepada bank disebut...",
+    "pilihan": {
+      "A": "Risiko Pasar",
+      "B": "Risiko Operasional",
+      "C": "Risiko Likuiditas",
+      "D": "Risiko Kredit"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Risiko kegagalan debitur memenuhi kewajiban adalah risiko kredit."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Risiko yang dihadapi bank akibat ketidakmampuan memenuhi kewajiban jangka pendek karena kekurangan dana tunai disebut...",
+    "pilihan": {
+      "A": "Risiko Kredit",
+      "B": "Risiko Likuiditas",
+      "C": "Risiko Reputasi",
+      "D": "Risiko Hukum"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Ketidakmampuan memenuhi kewajiban jangka pendek disebut risiko likuiditas."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Salah satu cara bank konvensional mengelola risiko kredit adalah dengan menerapkan...",
+    "pilihan": {
+      "A": "Kebijakan zero-interest",
+      "B": "Diversifikasi portofolio kredit dan pembentukan Cadangan Kerugian Penurunan Nilai (CKPN)",
+      "C": "Penghapusan semua pinjaman bermasalah",
+      "D": "Pemberian kredit hanya kepada nasabah premium"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Bank mengelola risiko kredit melalui diversifikasi dan pembentukan CKPN."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Dalam pengelolaan risiko bank syariah, risiko yang muncul karena kontrak syariah tidak sesuai dengan ketentuan syariah atau regulasi disebut risiko...",
+    "pilihan": {
+      "A": "Reputasi",
+      "B": "Kepatuhan Syariah (Sharia Compliance Risk)",
+      "C": "Operasional",
+      "D": "Pasar"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Risiko ketidakpatuhan kontrak terhadap syariah disebut Sharia Compliance Risk."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Lembaga yang berwenang mengawasi penerapan prinsip syariah dalam operasional bank syariah di Indonesia adalah...",
+    "pilihan": {
+      "A": "Bank Indonesia",
+      "B": "Otoritas Jasa Keuangan",
+      "C": "Dewan Pengawas Syariah (DPS)",
+      "D": "Majelis Ulama Indonesia"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Dewan Pengawas Syariah (DPS) adalah lembaga pengawas penerapan prinsip syariah di bank."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Laporan keuangan bank yang menunjukkan posisi aset, liabilitas, dan ekuitas pada suatu tanggal tertentu adalah...",
+    "pilihan": {
+      "A": "Laporan Laba Rugi",
+      "B": "Laporan Arus Kas",
+      "C": "Laporan Perubahan Ekuitas",
+      "D": "Neraca (Laporan Posisi Keuangan)"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Neraca atau Laporan Posisi Keuangan menunjukkan aset, liabilitas, dan ekuitas."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Laporan keuangan bank yang menyajikan pendapatan bunga, beban bunga, dan laba bersih dalam satu periode disebut...",
+    "pilihan": {
+      "A": "Neraca",
+      "B": "Laporan Laba Rugi Komprehensif",
+      "C": "Laporan Arus Kas",
+      "D": "Catatan atas Laporan Keuangan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Laporan Laba Rugi Komprehensif menyajikan performa pendapatan dan beban bank."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Rasio keuangan bank yang mengukur kemampuan bank dalam menghasilkan laba dari total aset yang dimiliki adalah...",
+    "pilihan": {
+      "A": "Capital Adequacy Ratio (CAR)",
+      "B": "Non-Performing Loan (NPL)",
+      "C": "Return on Assets (ROA)",
+      "D": "Loan to Deposit Ratio (LDR)"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "ROA mengukur kemampuan bank menghasilkan laba dari total aset."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Analisis teknik laporan keuangan bank yang membandingkan pos-pos laporan keuangan sebagai persentase dari total aset disebut analisis...",
+    "pilihan": {
+      "A": "Horizontal",
+      "B": "Rasio",
+      "C": "Vertikal (Common Size)",
+      "D": "Trend"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Analisis vertikal atau common size membandingkan pos-pos laporan keuangan terhadap total aset."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Bank yang berstatus devisa memiliki kewenangan untuk…",
+    "pilihan": {
+      "A": "Menerima simpanan dalam rupiah saja",
+      "B": "Melakukan transaksi valuta asing dan berhubungan dengan bank luar negeri",
+      "C": "Memberikan kredit kepada BUMN saja",
+      "D": "Menetapkan suku bunga secara independen tanpa mengacu pada BI Rate"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Bank devisa berwenang melakukan transaksi valuta asing dan berhubungan dengan bank luar negeri."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Penggolongan bank berdasarkan kepemilikannya membedakan antara…",
+    "pilihan": {
+      "A": "Bank kecil dan bank besar",
+      "B": "Bank lokal dan bank internasional",
+      "C": "Bank pemerintah, bank swasta nasional, bank asing, dan bank campuran",
+      "D": "Bank syariah dan bank konvensional"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Penggolongan berdasarkan kepemilikan meliputi bank pemerintah, swasta nasional, asing, dan campuran."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Tabungan syariah dengan akad mudharabah berbeda dari tabungan syariah dengan akad wadiah karena…",
+    "pilihan": {
+      "A": "Tabungan wadiah memberikan bagi hasil, tabungan mudharabah tidak",
+      "B": "Tabungan mudharabah memberikan bagi hasil dari keuntungan pengelolaan dana, sedangkan tabungan wadiah hanya memberikan bonus tidak mengikat",
+      "C": "Tabungan mudharabah dapat ditarik sewaktu-waktu tanpa syarat",
+      "D": "Tabungan wadiah dikenakan biaya pengelolaan lebih tinggi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Perbedaannya terletak pada pemberian bagi hasil pada mudharabah dan bonus yang tidak mengikat pada wadiah."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Rasio yang mengukur kecukupan modal bank untuk menanggung risiko aset tertimbang menurut risiko (ATMR) adalah…",
+    "pilihan": {
+      "A": "LDR",
+      "B": "ROE",
+      "C": "NPL",
+      "D": "CAR"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "CAR (Capital Adequacy Ratio) mengukur kecukupan modal bank terhadap ATMR."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Bank syariah menggunakan istilah Financing to Deposit Ratio (FDR) sebagai padanan dari LDR bank konvensional. Batas FDR yang sehat menurut regulasi OJK umumnya berada pada kisaran…",
+    "pilihan": {
+      "A": "20% – 50%",
+      "B": "50% – 75%",
+      "C": "78% – 92%",
+      "D": "95% – 115%"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Batas FDR yang sehat menurut regulasi umumnya berada di kisaran 78% – 92%."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Dalam mekanisme pembiayaan bank syariah, akad ijarah muntahiyah bittamlik (IMBT) merupakan kombinasi dari…",
+    "pilihan": {
+      "A": "Jual beli dan gadai",
+      "B": "Sewa dan hibah atau janji jual beli di akhir masa sewa",
+      "C": "Bagi hasil dan jual beli",
+      "D": "Pinjaman dan bagi hasil"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "IMBT adalah kombinasi akad sewa dengan hibah atau janji jual beli di akhir masa sewa."
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Kredit yang masuk kategori Non-Performing Loan (NPL) adalah kredit dengan kolektibilitas…",
+    "pilihan": {
+      "A": "Lancar",
+      "B": "Dalam Perhatian Khusus",
+      "C": "Kurang Lancar, Diragukan, dan Macet",
+      "D": "Lancar dan Dalam Perhatian Khusus"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kategori NPL mencakup kredit dengan kolektibilitas Kurang Lancar, Diragukan, dan Macet."
+  }
+]

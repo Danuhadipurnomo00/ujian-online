@@ -1,0 +1,552 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Komunikasi bisnis adalah proses pertukaran informasi yang dilakukan dalam konteks organisasi dengan tujuan utama untuk...",
+    "pilihan": {
+      "A": "Meningkatkan popularitas perusahaan di media sosial",
+      "B": "Mencapai tujuan organisasi secara efektif dan efisien",
+      "C": "Memperkenalkan produk kepada konsumen baru",
+      "D": "Menyampaikan laporan keuangan kepada pemegang saham"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Dalam proses komunikasi bisnis, komponen yang berfungsi sebagai penerima pesan disebut...",
+    "pilihan": {
+      "A": "Encoder",
+      "B": "Channel",
+      "C": "Receiver",
+      "D": "Feedback"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Hambatan komunikasi yang berasal dari perbedaan persepsi antara pengirim dan penerima pesan disebut hambatan...",
+    "pilihan": {
+      "A": "Fisik",
+      "B": "Semantik",
+      "C": "Psikologis",
+      "D": "Teknis"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Perencanaan pesan komunikasi bisnis yang baik dimulai dengan langkah...",
+    "pilihan": {
+      "A": "Menulis draft pesan secara lengkap",
+      "B": "Menentukan media penyampaian pesan",
+      "C": "Mengidentifikasi tujuan dan audiens pesan",
+      "D": "Melakukan revisi terhadap isi pesan"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Salah satu prinsip utama dalam penulisan korespondensi bisnis yang efektif adalah...",
+    "pilihan": {
+      "A": "Menggunakan bahasa yang rumit agar terkesan profesional",
+      "B": "Pesan disampaikan secara jelas, singkat, dan tepat sasaran",
+      "C": "Selalu menyertakan lampiran dalam setiap surat",
+      "D": "Menghindari penggunaan salam pembuka"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Format surat bisnis yang paling umum digunakan dalam korespondensi formal di Indonesia adalah...",
+    "pilihan": {
+      "A": "Semi-block style",
+      "B": "Simplified style",
+      "C": "Full-block style",
+      "D": "Indented style"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Pesan bisnis yang menyampaikan berita baik kepada pelanggan, seperti persetujuan kredit, termasuk dalam kategori...",
+    "pilihan": {
+      "A": "Pesan negatif",
+      "B": "Pesan persuasif",
+      "C": "Pesan rutin",
+      "D": "Pesan positif dan informatif"
+    },
+    "kunci_jawaban": "D"
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Pendekatan langsung (direct approach) dalam penulisan pesan positif berarti...",
+    "pilihan": {
+      "A": "Menyampaikan alasan sebelum menyampaikan berita baik",
+      "B": "Menempatkan berita utama di bagian akhir pesan",
+      "C": "Menyampaikan ide pokok di awal pesan, diikuti detail pendukung",
+      "D": "Menggunakan bahasa formal yang panjang dan terstruktur"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Komunikasi interpersonal dalam bisnis merujuk pada...",
+    "pilihan": {
+      "A": "Komunikasi yang dilakukan melalui media digital",
+      "B": "Interaksi langsung antara dua orang atau lebih dalam lingkup bisnis",
+      "C": "Penyampaian informasi resmi dari manajemen kepada karyawan",
+      "D": "Komunikasi satu arah dari pemimpin ke bawahan"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Strategi yang paling tepat digunakan saat menyampaikan pesan negatif kepada pelanggan adalah...",
+    "pilihan": {
+      "A": "Menyampaikan penolakan secara langsung di awal paragraf",
+      "B": "Menggunakan pendekatan tidak langsung dengan penjelasan yang empatis",
+      "C": "Menghindari memberikan alasan atas penolakan",
+      "D": "Menggunakan bahasa teknis untuk menutupi penolakan"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Dalam konteks korespondensi bisnis, memo digunakan untuk...",
+    "pilihan": {
+      "A": "Komunikasi eksternal dengan pelanggan",
+      "B": "Penawaran produk kepada mitra bisnis",
+      "C": "Komunikasi internal dalam organisasi",
+      "D": "Laporan tahunan perusahaan"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Teknik AIDA dalam penulisan pesan persuasif terdiri dari Attention, Interest, Desire, dan...",
+    "pilihan": {
+      "A": "Analysis",
+      "B": "Action",
+      "C": "Application",
+      "D": "Approach"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Etika komunikasi bisnis mengharuskan seorang komunikator untuk...",
+    "pilihan": {
+      "A": "Menyampaikan informasi yang menguntungkan perusahaan meskipun tidak akurat",
+      "B": "Selalu menggunakan bahasa formal dalam setiap situasi",
+      "C": "Menjaga kejujuran, keakuratan, dan integritas dalam setiap pesan",
+      "D": "Menghindari konflik dengan cara tidak menyampaikan informasi negatif"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Pesan persuasif yang bertujuan mengubah keyakinan atau perilaku audiens harus dibangun atas dasar...",
+    "pilihan": {
+      "A": "Tekanan dan otoritas pengirim pesan",
+      "B": "Bukti yang kuat, logika, dan daya tarik emosional yang tepat",
+      "C": "Pengulangan pesan secara terus-menerus",
+      "D": "Janji manfaat tanpa perlu bukti pendukung"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "In penulisan pesan persuasif, etika mengharuskan penulis untuk...",
+    "pilihan": {
+      "A": "Menyembunyikan kelemahan produk demi keberhasilan penjualan",
+      "B": "Menggunakan teknik manipulasi psikologis",
+      "C": "Menyajikan klaim yang dapat diverifikasi dan tidak menyesatkan",
+      "D": "Menghindari penggunaan data statistik"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Komunikasi bisnis di lingkungan sosial menuntut pelaku bisnis untuk memahami...",
+    "pilihan": {
+      "A": "Hanya regulasi pemerintah yang berlaku",
+      "B": "Norma, nilai, dan ekspektasi masyarakat sekitar organisasi",
+      "C": "Teknik negosiasi harga yang efektif",
+      "D": "Cara penggunaan platform digital terkini"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Efektivitas komunikasi bisnis dalam kolaborasi tim dapat ditingkatkan dengan cara...",
+    "pilihan": {
+      "A": "Membatasi jumlah anggota yang boleh menyampaikan pendapat",
+      "B": "Mengandalkan satu saluran komunikasi saja",
+      "C": "Membangun budaya keterbukaan, saling mendengarkan, dan umpan balik konstruktif",
+      "D": "Menghindari pertemuan tatap muka demi efisiensi waktu"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Yang dimaksud dengan komunikasi bisnis saluran digital adalah...",
+    "pilihan": {
+      "A": "Komunikasi yang hanya dilakukan melalui telepon",
+      "B": "Pertukaran informasi bisnis menggunakan teknologi berbasis internet dan perangkat digital",
+      "C": "Penyampaian presentasi melalui proyektor",
+      "D": "Pengiriman surat fisik melalui jasa kurir"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Salah satu prinsip utama komunikasi bisnis melalui saluran digital adalah...",
+    "pilihan": {
+      "A": "Menggunakan bahasa informal untuk semua jenis pesan",
+      "B": "Mengirim pesan hanya pada jam kerja resmi",
+      "C": "Menjaga keamanan data dan privasi informasi bisnis",
+      "D": "Menghindari penggunaan gambar atau infografis"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Media sosial dalam konteks komunikasi bisnis berfungsi sebagai sarana untuk...",
+    "pilihan": {
+      "A": "Menggantikan seluruh komunikasi internal perusahaan",
+      "B": "Membangun relasi, meningkatkan visibilitas merek, dan berinteraksi dengan pelanggan",
+      "C": "Menyimpan dokumen rahasia perusahaan",
+      "D": "Membuat laporan keuangan secara otomatis"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Dalam komunikasi bisnis media sosial, konten yang baik harus memiliki karakteristik...",
+    "pilihan": {
+      "A": "Panjang, padat teks, dan penuh istilah teknis",
+      "B": "Tidak perlu mempertimbangkan target audiens",
+      "C": "Relevan, menarik, konsisten, dan mendorong interaksi audiens",
+      "D": "Selalu berpromosi secara langsung tanpa konten edukatif"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Peluang pasar global melalui komunikasi bisnis dapat dimanfaatkan dengan cara...",
+    "pilihan": {
+      "A": "Menggunakan satu bahasa dan budaya yang seragam untuk semua pasar",
+      "B": "Memahami kebutuhan lokal sambil mempertahankan pesan inti merek",
+      "C": "Menghindari adaptasi pesan agar biaya pemasaran lebih hemat",
+      "D": "Berfokus hanya pada pasar domestik yang sudah dikuasai"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Komunikasi bisnis media visual mencakup penggunaan elemen seperti...",
+    "pilihan": {
+      "A": "Laporan tertulis dan memo internal",
+      "B": "Grafik, infografis, diagram, dan presentasi visual",
+      "C": "Rekaman suara dan podcast bisnis",
+      "D": "Formulir pengajuan dan dokumen hukum"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Tantangan utama komunikasi bisnis lintas budaya di pasar global adalah...",
+    "pilihan": {
+      "A": "Perbedaan zona waktu antarnegara",
+      "B": "Keterbatasan akses internet di negara berkembang",
+      "C": "Perbedaan nilai, norma, dan interpretasi pesan antarbudaya",
+      "D": "Biaya pengiriman produk yang berbeda-beda"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Konsep komunikasi berbudaya tinggi (high-context communication) berarti...",
+    "pilihan": {
+      "A": "Pesan disampaikan secara eksplisit dan langsung",
+      "B": "Komunikasi sangat bergantung pada konteks, hubungan, dan isyarat non-verbal",
+      "C": "Penggunaan teknologi tinggi dalam penyampaian pesan",
+      "D": "Formalisasi pesan dalam dokumen tertulis yang panjang"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Networking skill dalam komunikasi bisnis adalah kemampuan untuk...",
+    "pilihan": {
+      "A": "Mengoperasikan perangkat jaringan komputer",
+      "B": "Membangun dan memelihara hubungan profesional yang saling menguntungkan",
+      "C": "Mengelola database pelanggan perusahaan",
+      "D": "Merancang infrastruktur komunikasi digital perusahaan"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Tantangan utama dalam pengembangan networking skill komunikasi bisnis di era digital adalah...",
+    "pilihan": {
+      "A": "Terlalu banyak waktu luang untuk bersosialisasi",
+      "B": "Kurangnya platform digital yang tersedia",
+      "C": "Membangun kepercayaan dan hubungan otentik di tengah interaksi yang sering bersifat virtual",
+      "D": "Regulasi pemerintah yang membatasi penggunaan media sosial bisnis"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Penyampaian presentasi komunikasi bisnis yang efektif mensyaratkan pembicara untuk...",
+    "pilihan": {
+      "A": "Membaca seluruh teks dari slide tanpa kontak mata dengan audiens",
+      "B": "Mengisi slide dengan teks sebanyak mungkin agar informatif",
+      "C": "Menguasai materi, menggunakan visual yang mendukung, dan berinteraksi dengan audiens",
+      "D": "Berbicara secepat mungkin agar semua materi tersampaikan"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Laporan bisnis yang baik harus memenuhi prinsip utama berikut, kecuali...",
+    "pilihan": {
+      "A": "Akurat dan berdasarkan data yang dapat diverifikasi",
+      "B": "Disusun secara sistematis dan logis",
+      "C": "Menggunakan bahasa yang boros dan berulang untuk kesan mendalam",
+      "D": "Objektif dan tidak memihak"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Proposal bisnis berfungsi sebagai dokumen yang...",
+    "pilihan": {
+      "A": "Merekam seluruh transaksi keuangan perusahaan",
+      "B": "Mengajukan rencana, ide, atau solusi kepada pihak tertentu untuk mendapatkan persetujuan atau dukungan",
+      "C": "Menginformasikan kebijakan internal perusahaan kepada karyawan",
+      "D": "Melaporkan kinerja tahunan perusahaan kepada pemegang saham"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Bagian pertama dalam struktur proposal bisnis yang formal biasanya berisi...",
+    "pilihan": {
+      "A": "Kesimpulan dan rekomendasi",
+      "B": "Anggaran biaya secara rinci",
+      "C": "Ringkasan eksekutif dan latar belakang masalah",
+      "D": "Daftar referensi dan lampiran"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Evaluasi proses komunikasi informatif dalam bisnis bertujuan untuk...",
+    "pilihan": {
+      "A": "Menentukan besarnya anggaran komunikasi perusahaan",
+      "B": "Mengukur sejauh mana pesan informatif dipahami dan mencapai tujuannya",
+      "C": "Meningkatkan jumlah karyawan di divisi komunikasi",
+      "D": "Menyusun laporan pajak perusahaan"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Proses finalisasi proposal bisnis mencakup kegiatan...",
+    "pilihan": {
+      "A": "Menyederhanakan proposal menjadi satu halaman saja",
+      "B": "Mengirim proposal tanpa terlebih dahulu melakukan review",
+      "C": "Menghapus semua data pendukung untuk menghemat ruang",
+      "D": "Revisi, pengecekan konsistensi data, dan pemastian ketepatan format serta bahasa"
+    },
+    "kunci_jawaban": "D"
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Apa yang dimaksud dengan saluran komunikasi formal dalam organisasi bisnis?",
+    "pilihan": {
+      "A": "Komunikasi yang terjadi secara spontan di luar jam kerja",
+      "B": "Jalur komunikasi resmi yang ditetapkan oleh struktur organisasi",
+      "C": "Percakapan informal antarkaryawan di kantin",
+      "D": "Pesan yang disampaikan melalui media sosial pribadi"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Komunikasi ke atas (upward communication) dalam organisasi adalah...",
+    "pilihan": {
+      "A": "Pesan dari manajemen puncak kepada karyawan level bawah",
+      "B": "Komunikasi antardepartemen yang setara kedudukannya",
+      "C": "Penyampaian informasi dari karyawan tingkat bawah kepada atasan",
+      "D": "Komunikasi yang ditujukan kepada pelanggan eksternal"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Dalam perencanaan pesan bisnis, analisis audiens penting dilakukan agar...",
+    "pilihan": {
+      "A": "Penulis dapat menggunakan template yang sudah ada",
+      "B": "Pesan dapat disesuaikan dengan kebutuhan, pengetahuan, dan ekspektasi penerima",
+      "C": "Proses penulisan menjadi lebih cepat",
+      "D": "Pesan tidak perlu direvisi setelah ditulis"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Pesan bisnis yang informatif harus disusun dengan prinsip \"you attitude\", yang berarti...",
+    "pilihan": {
+      "A": "Berfokus pada kepentingan dan keuntungan pengirim pesan",
+      "B": "Menggunakan kata \"Anda\" sebanyak mungkin dalam teks",
+      "C": "Menyusun pesan dari sudut pandang dan kepentingan pembaca",
+      "D": "Selalu mengawali pesan dengan informasi tentang perusahaan"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Salah satu contoh nyata komunikasi bisnis sosial yang etis adalah...",
+    "pilihan": {
+      "A": "Mengabaikan keluhan masyarakat terkait dampak lingkungan operasional perusahaan",
+      "B": "Kampanye CSR yang transparan dan dapat diverifikasi manfaatnya bagi masyarakat",
+      "C": "Memanfaatkan isu sosial semata demi keuntungan citra tanpa tindakan nyata",
+      "D": "Membatasi informasi publik tentang kebijakan lingkungan perusahaan"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Dalam komunikasi negosiasi bisnis, pendekatan win-win solution berarti...",
+    "pilihan": {
+      "A": "Salah satu pihak harus menyerah untuk kepentingan pihak lain",
+      "B": "Negosiasi berhasil hanya jika satu pihak mendapat semua yang diinginkan",
+      "C": "Kedua pihak berupaya mencapai kesepakatan yang menguntungkan semua pihak",
+      "D": "Penyelesaian masalah dilakukan oleh pihak ketiga yang netral"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Kegagalan komunikasi bisnis lintas budaya sering disebabkan oleh...",
+    "pilihan": {
+      "A": "Penggunaan teknologi komunikasi yang canggih",
+      "B": "Terlalu banyak anggota tim yang terlibat",
+      "C": "Asumsi bahwa nilai dan norma budaya sendiri berlaku universal",
+      "D": "Penggunaan bahasa Inggris sebagai lingua franca"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Fungsi utama umpan balik (feedback) dalam komunikasi bisnis adalah...",
+    "pilihan": {
+      "A": "Mempersulit proses komunikasi agar lebih selektif",
+      "B": "Memberikan informasi kepada pengirim tentang bagaimana pesan diterima dan dipahami",
+      "C": "Menggantikan pesan awal jika dianggap tidak relevan",
+      "D": "Memperpanjang durasi proses komunikasi"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Dalam penulisan surat penolakan bisnis, bagian buffer di awal surat berfungsi untuk...",
+    "pilihan": {
+      "A": "Menyampaikan penolakan secara langsung dan tegas",
+      "B": "Menjelaskan alasan penolakan secara panjang lebar",
+      "C": "Membuka komunikasi dengan nada netral atau positif sebelum menyampaikan berita buruk",
+      "D": "Menawarkan kompensasi kepada pihak yang ditolak"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Presentasi bisnis yang menggunakan media visual seperti infografis memberikan manfaat berupa...",
+    "pilihan": {
+      "A": "Mengurangi interaksi antara pembicara dan audiens",
+      "B": "Menyederhanakan data kompleks agar lebih mudah dipahami audiens",
+      "C": "Meningkatkan durasi presentasi secara signifikan",
+      "D": "Menggantikan sepenuhnya kebutuhan akan penjelasan verbal"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "E-mail bisnis yang profesional harus memperhatikan aspek berikut, kecuali...",
+    "pilihan": {
+      "A": "Subjek e-mail yang jelas dan informatif",
+      "B": "Bahasa yang sopan dan sesuai konteks",
+      "C": "Penggunaan huruf kapital pada seluruh isi pesan untuk penekanan",
+      "D": "Salam pembuka dan penutup yang tepat"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Komunikasi bisnis yang efektif di era digital membutuhkan kemampuan untuk...",
+    "pilihan": {
+      "A": "Mengabaikan saluran komunikasi konvensional sepenuhnya",
+      "B": "Memilih saluran komunikasi yang paling tepat sesuai jenis dan tujuan pesan",
+      "C": "Menggunakan semua saluran digital secara bersamaan untuk setiap pesan",
+      "D": "Mengandalkan otomatisasi tanpa keterlibatan manusia"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Dalam pengelolaan reputasi merek melalui media sosial, respons terhadap komentar negatif sebaiknya...",
+    "pilihan": {
+      "A": "Diabaikan agar tidak memperbesar masalah",
+      "B": "Dihapus segera sebelum menyebar luas",
+      "C": "Dijawab dengan serangan balik yang tegas",
+      "D": "Ditangani secara cepat, profesional, dan empatik"
+    },
+    "kunci_jawaban": "D"
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Perbedaan utama antara laporan formal dan laporan informal dalam komunikasi bisnis terletak pada...",
+    "pilihan": {
+      "A": "Panjang dokumen dan jumlah halaman",
+      "B": "Tingkat struktur, formalitas bahasa, dan kelengkapan komponen dokumen",
+      "C": "Warna dan desain tampilan dokumen",
+      "D": "Jumlah data statistik yang digunakan"
+    },
+    "kunci_jawaban": "B"
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Kemampuan mendengarkan aktif (active listening) dalam komunikasi bisnis interpersonal mencakup...",
+    "pilihan": {
+      "A": "Menyiapkan argumen balasan saat orang lain berbicara",
+      "B": "Berpura-pura memahami pesan meskipun tidak jelas",
+      "C": "Memberikan perhatian penuh, memahami makna, dan merespons secara tepat",
+      "D": "Menghindari kontak mata agar tidak terlihat mendominasi"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Sifat pesan persuasif yang membedakannya dari pesan informatif biasa adalah...",
+    "pilihan": {
+      "A": "Pesan persuasif tidak memerlukan data pendukung",
+      "B": "Pesan persuasif hanya ditujukan untuk audiens eksternal",
+      "C": "Pesan persuasif dirancang untuk mengubah sikap, keyakinan, atau mendorong tindakan tertentu",
+      "D": "Pesan persuasif selalu lebih pendek dari pesan informatif"
+    },
+    "kunci_jawaban": "C"
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Laporan bisnis yang mengandung rekomendasi harus memenuhi syarat berikut agar dapat dipercaya...",
+    "pilihan": {
+      "A": "Ditulis oleh pejabat tertinggi dalam organisasi",
+      "B": "Menggunakan desain grafis yang menarik",
+      "C": "Dicetak dengan kertas berkualitas tinggi",
+      "D": "Didasarkan pada analisis data yang objektif, metode yang valid, dan argumen yang logis"
+    },
+    "kunci_jawaban": "D"
+  }
+]

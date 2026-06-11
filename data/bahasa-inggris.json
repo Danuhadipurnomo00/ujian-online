@@ -1,0 +1,494 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Bahasa kasual didefinisikan sebagai bahasa yang digunakan dalam situasi tidak formal. Berdasarkan pengertian tersebut, manakah pernyataan yang paling tepat menggambarkan ciri utama bahasa kasual?",
+    "pilihan": {
+      "A": "Bahasa kasual mengikuti standar aturan tata bahasa Inggris secara ketat",
+      "B": "Bahasa kasual bersifat spontan, langsung, dan cenderung lebih sederhana serta pendek",
+      "C": "Bahasa kasual hanya digunakan dalam bentuk lisan, bukan tulisan",
+      "D": "Bahasa kasual selalu dipersiapkan terlebih dahulu sebelum disampaikan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Bahasa kasual bersifat improvisasi dan tidak dipersiapkan sebelumnya. Tipe bahasa ini cenderung lebih sederhana dan pendek sehingga menghemat waktu."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Dalam bentuk tulisan, bahasa kasual biasanya digunakan untuk kegiatan berikut ini, kecuali....",
+    "pilihan": {
+      "A": "Mengirim pesan kepada teman atau anggota keluarga",
+      "B": "Menulis status di media sosial",
+      "C": "Menulis di blog pribadi",
+      "D": "Menulis laporan bisnis untuk atasan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Laporan bisnis termasuk konteks formal sehingga tidak menggunakan bahasa kasual, berbeda dengan pesan teman, media sosial, atau blog pribadi."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Perhatikan kalimat berikut: \"I would've worked harder to win the tender.\" Kata yang digarisbawahi merupakan contoh ciri bahasa kasual yang disebut....",
+    "pilihan": {
+      "A": "Penyingkatan kata kerja (verb contraction)",
+      "B": "Penggunaan kata slang (slang words)",
+      "C": "Penggunaan ekspresi klise (cliches)",
+      "D": "Penggunaan colloquialism"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Kata \"would've\" merupakan bentuk penyingkatan (contraction) dari \"would have\" yang umum dalam bahasa kasual."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Kalimat \"My co-workers are like frenemies to me\" mengandung ciri bahasa kasual berupa....",
+    "pilihan": {
+      "A": "Penyingkatan kata kerja",
+      "B": "Ungkapan idiomatis",
+      "C": "Ucapan populer (slang)",
+      "D": "Ekspresi klise (cliches)"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kata \"frenemies\" (gabungan dari \"friend\" dan \"enemies\") adalah contoh ucapan populer atau slang yang merupakan salah satu ciri khas bahasa kasual."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Dalam percakapan dan pembicaraan kasual, topik mana yang paling tepat untuk dibicarakan?",
+    "pilihan": {
+      "A": "Pernikahan beda agama dan isu minoritas",
+      "B": "Cuaca, hobi, makanan, dan peliharaan",
+      "C": "Gaji, status pernikahan, dan berat badan",
+      "D": "Isu rasisme dan kelompok minoritas"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Topik yang aman untuk percakapan kasual adalah subjek yang bersifat umum seperti cuaca, hobi, makanan, dan minuman."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Seorang karyawan baru hadir dalam acara gathering perusahaan dan belum mengenal rekan-rekan kerjanya. Untuk memulai percakapan kasual yang baik, langkah yang sebaiknya tidak dilakukan adalah....",
+    "pilihan": {
+      "A": "Mengajukan pertanyaan terbuka agar lawan bicara bisa berbicara lebih banyak",
+      "B": "Memilih topik yang tidak bersifat pribadi atau kontroversial",
+      "C": "Menjaga keseimbangan antara pertanyaan dan respons",
+      "D": "Mendominasi percakapan tanpa memberi kesempatan orang lain untuk terlibat"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Mendominasi pembicaraan bertentangan dengan prinsip percakapan kasual yang saling menghargai dan memberi ruang orang lain untuk terlibat."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Bahasa formal lebih sering digunakan dalam situasi berikut, kecuali....",
+    "pilihan": {
+      "A": "Memberikan presentasi di seminar atau konferensi",
+      "B": "Menulis laporan bisnis dan email resmi",
+      "C": "Berbincang santai dengan rekan kerja di kantin",
+      "D": "Melakukan wawancara kerja (job interview)"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Berbincang santai di kantin merupakan situasi informal, sedangkan wawancara, presentasi, dan laporan bisnis bersifat formal."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Penggunaan bahasa formal dalam pidato bisnis dianggap penting terutama karena....",
+    "pilihan": {
+      "A": "Dapat menunjukkan keahlian dan kompetensi pembicara di bidang yang dibahas",
+      "B": "Membuat pendengar merasa lebih nyaman dan akrab dengan pembicara",
+      "C": "Mempersingkat waktu penyampaian informasi kepada audiens",
+      "D": "Memudahan pembicara untuk berimprovisasi saat berbicara"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Bahasa formal dipercaya sangat efektif dalam menunjukkan keahlian seseorang dan kredibilitas profesional pada disiplin tertentu."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Perhatikan pasangan kalimat berikut: (1) \"She's decided to accept the offer.\" dan (2) \"She has decided to accept the offer.\" Perbedaan utama antara kalimat (1) dan kalimat (2) dari sisi penggunaan tata bahasa formal adalah....",
+    "pilihan": {
+      "A": "Kalimat (1) menggunakan kata kerja yang lebih panjang dibanding kalimat (2)",
+      "B": "Kalimat (2) menggunakan elipsis untuk mempersingkat informasi",
+      "C": "Kalimat (1) menggunakan kata ganti orang pertama yang harus dihindari dalam bahasa formal",
+      "D": "Kalimat (1) menggunakan pemendekan kata yang tidak diperbolehkan dalam bahasa formal"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Dalam bahasa formal, pemendekan kata (contraction) seperti \"She's\" tidak diperbolehkan, sehingga \"She has\" lebih tepat."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Dalam penulisan surat bisnis formal, manakah pasangan kata informal dan padanan formalnya yang paling tepat?",
+    "pilihan": {
+      "A": "\"Make up\" digantikan dengan \"Represent\"",
+      "B": "\"Find out\" digantikan dengan \"Discover\"",
+      "C": "\"Keep\" digantikan dengan \"Demonstrate\"",
+      "D": "\"Show\" digantikan dengan \"Undermine\""
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "\"Find out\" (informal) memiliki padanan formal \"Discover\". Pilihan lain salah karena padanan yang tepat adalah \"Make up\" -> \"Fabricate\", \"Keep\" -> \"Retain\", dan \"Show\" -> \"Demonstrate\"."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Ketika berbicara kepada seseorang yang memiliki status sosial lebih tinggi, seperti seorang manajer atau tokoh agama, penggunaan bahasa yang tepat adalah....",
+    "pilihan": {
+      "A": "Bahasa formal, untuk menunjukkan rasa hormat dan kesopanan",
+      "B": "Bahasa kasual, agar suasana percakapan terasa lebih akrab",
+      "C": "Bahasa kasual, karena lebih mudah dipahami oleh semua kalangan",
+      "D": "Bahasa formal, agar percakapan berlangsung lebih singkat dan efisien"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Penggunaan bahasa formal kepada orang dengan status sosial lebih tinggi berfungsi untuk menunjukkan sikap hormat dan menjaga etika."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Seorang kandidat manajer menyampaikan kalimat: \"I reckon working at this company makes me a better person.\" Jika dibandingkan dengan kalimat \"I believe working at this company would allow me the opportunities to grow as an individual\", kelemahan utama kalimat pertama dalam konteks wawancara kerja adalah....",
+    "pilihan": {
+      "A": "Kalimat pertama terlalu panjang dan sulit dipahami oleh pewawancara",
+      "B": "Kalimat pertama tidak memuat informasi yang cukup tentang kompetensi kandidat",
+      "C": "Kalimat pertama menggunakan kosakata kasual seperti \"reckon\" dan \"makes\" sehingga terkesan kurang profesional",
+      "D": "Kalimat pertama tidak mengikuti aturan tata bahasa Inggris yang benar"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kosakata kasual seperti \"reckon\" kurang cocok dalam wawancara kerja yang menuntut profesionalisme dan penggunaan bahasa yang tepat."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "According to Jacob Morgan (2015), which of the following is NOT one of the five types of organizational structures?",
+    "pilihan": {
+      "A": "Traditional hierarchy",
+      "B": "Military structure",
+      "C": "Flatarchies",
+      "D": "Holacratic organization"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Lima tipe struktur menurut Jacob Morgan adalah: traditional hierarchy, flatter organization, flat organization, flatarchies, dan holacratic organization."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "A traditional hierarchy organizational structure uses one-way communication because...",
+    "pilihan": {
+      "A": "People at the top have the power and information",
+      "B": "Technology is needed to enable collaboration everywhere",
+      "C": "It removes layers in the structure to allow multiple communication lines",
+      "D": "Every individual is considered equal in the organization"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Dalam hierarki tradisional, kekuasaan dan informasi terpusat di tingkat atas, sehingga arus komunikasi umumnya mengalir dari atas ke bawah."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "A flatter organizational structure is most suitable for large and medium-sized companies because it is practical, logical, and scalable. One key feature of this structure is that it requires executives and managers to...",
+    "pilihan": {
+      "A": "Maintain strict top-down communication lines at all times",
+      "B": "Allow every employee to join any project they choose independently",
+      "C": "Monitor their employees and arrange flexible working schedules",
+      "D": "Distribute equal decision-making power based on department circles"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Struktur flatter menuntut manajer untuk lebih fleksibel dalam mengawasi karyawan dan mengatur jadwal kerja."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "A company is focused heavily on innovation programs and needs to form new teams frequently with greater autonomy and fewer bureaucratic processes. Based on the organizational types discussed in the module, which structure best fits this company?",
+    "pilihan": {
+      "A": "Traditional hierarchy",
+      "B": "Holacratic organization",
+      "C": "Flatter organization",
+      "D": "Flatarchies"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Flatarchies memungkinkan otonomi tinggi, formasi tim yang dinamis, serta pengurangan birokrasi, sehingga sangat ideal bagi perusahaan inovatif."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "In a company's organizational structure, the Managing Director (CEO) is responsible for running the company based on the direction of the board of directors. Which departments directly assist the Managing Director?",
+    "pilihan": {
+      "A": "Personnel, public relations, and advertising departments",
+      "B": "Finance, marketing, and production departments",
+      "C": "Sales, purchasing, and works factory departments",
+      "D": "Chief accountant, sales manager, and advertising manager departments"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Departemen keuangan, pemasaran, dan produksi adalah pilar utama yang berkoordinasi langsung di bawah direktur manajer."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "During a company's recruitment process, candidates who pass the selection are required to join a training program first. The person undergoing this training before officially becoming an employee is called a...",
+    "pilihan": {
+      "A": "Trainee",
+      "B": "Candidate",
+      "C": "Applicant",
+      "D": "Intern"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Trainee adalah sebutan bagi seseorang yang sedang dalam masa pelatihan sebelum diangkat menjadi karyawan tetap."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Which of the following adjectives is most appropriate to describe a city that has a mix of people from many different countries and cultures, offering various international facilities and lifestyles?",
+    "pilihan": {
+      "A": "Compact",
+      "B": "Classical",
+      "C": "Cosmopolitan",
+      "D": "Contemporary"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Cosmopolitan merujuk pada tempat dengan keberagaman budaya dan fasilitas internasional."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Read the following sentence: \"The meeting room is located the third floor.\" The correct preposition of place to complete this sentence is...",
+    "pilihan": {
+      "A": "in",
+      "B": "at",
+      "C": "above",
+      "D": "on"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Preposisi \"on\" digunakan untuk menyatakan posisi lantai dalam sebuah bangunan."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Choose the correct preposition to complete the sentence: \"The Sanctuary, positioned 170 metres sea-level, is located on a high point of the immediate area surrounding Avebury.\"",
+    "pilihan": {
+      "A": "over",
+      "B": "above",
+      "C": "on",
+      "D": "across"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "\"Above\" digunakan untuk menyatakan ketinggian atau posisi di atas permukaan laut."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "A student is writing an essay describing her workplace. She wants to write an introductory paragraph. Based on the writing framework taught in the module, which elements should be included in the opening paragraph?",
+    "pilihan": {
+      "A": "Main sentence, details of the room, and feelings about the workspace",
+      "B": "Transition from previous paragraph, outstanding features, and overall impression",
+      "C": "Main sentence as introduction, office location, and feelings or impression about the office",
+      "D": "Transition sentence, explanation of office details, and impression of the workspace"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kerangka paragraf awal deskripsi tempat mencakup pengantar utama, lokasi, serta kesan personal tentang tempat tersebut."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "In the text \"My Office\" from the module, several prepositions of place are used to describe the location of objects. Which sentence correctly uses a preposition of place as exemplified in that text?",
+    "pilihan": {
+      "A": "They have their own laptops and mobile phones on the table",
+      "B": "They have their own laptops and mobile phones above the table",
+      "C": "They have their own laptops and mobile phones at the table",
+      "D": "They have their own laptops and mobile phones in the table"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "\"On\" adalah preposisi yang tepat untuk menyatakan benda di atas permukaan (dan menyentuh) meja."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Penggunaan alamat email @gmail.com lebih disarankan dibandingkan @yahoo.com atau @hotmail.com dalam komunikasi profesional karena alasan berikut, kecuali...",
+    "pilihan": {
+      "A": "Penerima email lebih percaya untuk membuka email dari pengirim",
+      "B": "Gmail merupakan satu-satunya penyedia email yang mendukung lampiran file",
+      "C": "Sebagian besar angkatan kerja adalah generasi milenial yang terbiasa dengan @gmail.com",
+      "D": "Tampilan alamat email terlihat lebih profesional di kotak masuk penerima"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Tidak ada aturan bahwa hanya Gmail yang mendukung lampiran file; poin lain merupakan alasan profesionalisme umum."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Dalam penulisan email informal bahasa Inggris, salam pembuka yang tepat digunakan pada kontak pertama dengan seseorang yang namanya diketahui adalah...",
+    "pilihan": {
+      "A": "Dear + first name + second name",
+      "B": "Hello + jabatan + nama belakang",
+      "C": "Hi + nama depan saja",
+      "D": "To Whom It May Concern"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Penggunaan \"Dear + first name + last name\" adalah standar sopan untuk kontak pertama meskipun sifatnya tidak terlalu kaku."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Perhatikan dua contoh subject line berikut. (1) Subject: Quick question, (2) Subject: Quiz software questions. Perbedaan utama yang membuat subject line nomor 2 lebih tepat dibandingkan nomor 1 adalah…",
+    "pilihan": {
+      "A": "Subject line nomor 2 lebih panjang sehingga terasa lebih formal",
+      "B": "Subject line nomor 2 menggunakan huruf kapital yang lebih banyak",
+      "C": "Subject line nomor 2 menunjukkan topik dan fokus masalah yang spesifik",
+      "D": "Subject line nomor 2 menggunakan kata yang lebih sopan dan resmi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Subjek email yang baik harus bersifat informatif, spesifik, dan menjelaskan topik secara langsung."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Bentuk modal auxiliaries seperti may, can, could, dan would sering digunakan dalam email karena alasan berikut…",
+    "pilihan": {
+      "A": "Membuat kalimat terasa lebih singkat dan efisien",
+      "B": "Digunakan khusus untuk email yang bersifat formal kepada atasan",
+      "C": "Menunjukkan bahwa pengirim tidak yakin dengan isi pesannya",
+      "D": "Membuat permohonan terdengar lebih sopan dan tidak langsung"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Penggunaan modal auxiliaries berfungsi untuk memperhalus permintaan agar tidak terdengar seperti perintah langsung."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Seorang staf HRD di perusahaan nasional menerima email dari koleganya dengan nada yang ramah dan santai. Ketika membalas email tersebut, tindakan yang paling tepat adalah…",
+    "pilihan": {
+      "A": "Selalu menggunakan nada formal agar tetap profesional meskipun email yang diterima bersifat santai",
+      "B": "Memperhatikan nada email yang diterima dan membalasnya dengan nada yang serupa",
+      "C": "Mengubah subject line agar tidak membingungkan penerima berikutnya",
+      "D": "Mengabaikan nada email asli dan fokus hanya pada substansi balasan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Menyesuaikan nada (tone) dengan email yang diterima adalah cara membangun komunikasi yang harmonis."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Ketika mengirim file yang berukuran sangat besar melalui email, praktik terbaik yang disarankan adalah…",
+    "pilihan": {
+      "A": "Mengunggah file ke layanan seperti Dropbox and mengirimkan tautan langsung kepada penerima",
+      "B": "Memecah file menjadi beberapa bagian dan mengirimkannya dalam email terpisah",
+      "C": "Meminta penerima untuk menghubungi pengirim agar file dapat dikirim lewat jalur lain",
+      "D": "Mengompres file sebesar mungkin sebelum dilampirkan langsung ke email"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Penggunaan layanan cloud (seperti Dropbox) lebih efisien dan menghindari masalah limit ukuran lampiran email."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Memo merupakan bentuk komunikasi tertulis yang digunakan di lingkungan organisasi. Salah satu batasan utama penggunaan memo adalah memo tidak tepat digunakan untuk…",
+    "pilihan": {
+      "A": "Memberitahukan perubahan jam kerja kepada seluruh karyawan",
+      "B": "Mengajukan permohonan kepada atasan mengenai kebutuhan pelatihan",
+      "C": "Memberitahukan bahwa seorang pegawai dikenakan sanksi karena pelanggaran disiplin",
+      "D": "Menginformasikan jadwal rapat perencanaan yang dijadwalkan ulang"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Memo diperuntukkan bagi pesan resmi yang bersifat netral atau positif, bukan untuk teguran personal atau kabar buruk."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Bagian Introduction dalam sebuah memo bisnis berfungsi untuk…",
+    "pilihan": {
+      "A": "Menyampaikan kesimpulan akhir dari seluruh isi memo",
+      "B": "Menguraikan detail siapa, apa, di mana, kapan, mengapa, dan bagaimana",
+      "C": "Memotivasi pembaca agar senang menerima isi memo tersebut",
+      "D": "Memberitahukan apa yang diinginkan penulis dan mengapa memo tersebut ditulis"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Bagian pendahuluan (introduction) bertujuan menyatakan maksud dan alasan penulis mengirimkan memo tersebut."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Perbedaan antara complimentary close dan directive close pada bagian penutup memo adalah…",
+    "pilihan": {
+      "A": "Complimentary close digunakan untuk memo formal, sedangkan directive close untuk memo informal",
+      "B": "Complimentary close memotivasi pembaca dengan nada positif, sedangkan directive close mengharapkan tindakan dari pembaca",
+      "C": "Complimentary close berisi instruksi teknis, sedangkan directive close berisi ucapan terima kasih",
+      "D": "Complimentary close hanya digunakan oleh atasan, sedangkan directive close digunakan oleh bawahan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Complimentary close bertujuan memberikan kesan positif, sedangkan directive close secara spesifik mengharapkan aksi dari pembaca."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Sebuah memo dengan subject line “Personal computer” dianggap tidak tepat. Perbaikan yang benar sesuai prinsip penulisan subject line memo yang baik adalah…",
+    "pilihan": {
+      "A": "The feedback of using personal computer",
+      "B": "Personal computer usage",
+      "C": "About personal computer in the office",
+      "D": "Personal computer: important information"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Subject line yang baik harus memuat topik dan fokus masalah (feedback), bukan hanya subjek tunggal yang ambigu."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Seorang manajer menerima memo dari bawahannya yang isinya kacau, tidak terstruktur, menggunakan kalimat panjang dan berbelit, serta nada yang tidak sopan. Berdasarkan prinsip 5C dalam penulisan memo bisnis, aspek yang paling banyak dilanggar dalam memo tersebut adalah…",
+    "pilihan": {
+      "A": "Complete dan correct",
+      "B": "Correct dan clear",
+      "C": "Clear, concise, dan courteous",
+      "D": "Complete dan concise"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kacau (melanggar Clear), berbelit (melanggar Concise), dan nada kasar (melanggar Courteous) adalah inti pelanggaran prinsip 5C."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Penulisan dalam bisnis secara umum dapat didefinisikan sebagai jenis komunikasi tertulis yang memiliki focus utama pada….",
+    "pilihan": {
+      "A": "penyampaian pesan kepada semua khalayak umum tanpa memandang topik",
+      "B": "kebutuhan khalayak tertentu dengan prosa untuk topik tertentu yang berfokus pada bisnis",
+      "C": "pengiriman dokumen formal dari satu perusahaan kepada perusahaan lain secara berkala",
+      "D": "pembuatan laporan keuangan dan dokumen administratif internal perusahaan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Business writing berfokus pada audiens spesifik dengan tujuan dan topik yang berorientasi pada kebutuhan bisnis."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Salah satu keuntungan menggunakan dokumentasi tertulis dalam bisnis adalah bahwa dokumen tersebut dapat dijadikan sebagai….",
+    "pilihan": {
+      "A": "sarana untuk menyampaikan pesan secara lisan kepada banyak orang",
+      "B": "alat untuk mempercepat proses umpan balik dari penerima pesan",
+      "C": "media komunikasi yang tidak memerlukan perangkat teknologi apapun",
+      "D": "rekaman permanen pesan yang dapat disimpan dan dipelajari kembali"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Keunggulan utama tulisan adalah sebagai jejak rekam (permanen) yang bisa didokumentasikan dan dianalisis di masa depan."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Menurut Carpenter (2014), komunikasi yang bertujuan untuk mendorong penerima dokumen melakukan sesuatu melalui instruksi dan panduan disebut komunikasi….",
+    "pilihan": {
+      "A": "berorientasi hasil",
+      "B": "informatif",
+      "C": "negatif",
+      "D": "persuasif"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Result-oriented communication difokuskan pada pengarahan tindakan penerima untuk mencapai hasil tertentu melalui instruksi."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Seorang manajer SDM diminta membuat dokumen resmi yang memberitahukan karyawan bahwa kontrak kerja mereka tidak diperpanjang. Berdasarkan klasifikasi Carpenter (2014), jenis komunikasi yang paling tepat digunakan untuk dokumen ini adalah komunikasi….",
+    "pilihan": {
+      "A": "berorientasi hasil, karena bertujuan mendorong karyawan mengambil tindakan tertentu",
+      "B": "informatif, karena dokumen harus eksplisit dan jelas agar tidak terjadi salah tafsir",
+      "C": "negatif, karena menyampaikan tanggapan yang tidak menyenangkan dengan nada tegas namun berempati",
+      "D": "persuasif, karena bertujuan meyakinkan karyawan untuk menerima keputusan perusahaan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Komunikasi negatif digunakan untuk menyampaikan pesan yang tidak menyenangkan (seperti PHK) dengan tetap menjaga profesionalisme dan empati."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Menurut Brieger (1997), salah satu komponen yang harus menentukan kualitas sebuah tulisan bisnis adalah kefasihan (fluency). Yang dimaksud dengan kefasihan dalam konteks penulisan bisnis adalah….",
+    "pilihan": {
+      "A": "penggunaan bentuk bahasa yang benar mencakup tata bahasa, kosakata, dan ejaan",
+      "B": "hal-hal yang diperlukan penulis untuk membuat dokumen, meliputi kecepatan menulis, upaya menulis, dan alur penulisan",
+      "C": "dampak dokumen yang telah selesai terhadap pembaca, termasuk tata letak dan keringkasan",
+      "D": "kemampuan penulis untuk menyesuaikan gaya dan nada tulisan sesuai tujuan dokumen"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Fluency lebih ke arah mekanisme teknis penulisan, mencakup kemudahan dan kelancaran proses penulisan itu sendiri."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Dalam standar penulisan bisnis, efektivitas sebuah dokumen dapat ditingkatkan melalui aspek koherensi dan kohesi. Perbedaan utama antara koherensi dan kohesi dalam penulisan bisnis adalah….",
+    "pilihan": {
+      "A": "koherensi berkaitan dengan ejaan yang benar, sedangkan kohesi berkaitan dengan tata bahasa yang tepat",
+      "B": "koherensi mengatur kecepatan penulisan, sedangkan kohesi mengatur alur ide dalam dokumen",
+      "C": "koherensi berfokus pada pilihan kosakata, sedangkan kohesi berfokus pada variasi kalimat",
+      "D": "koherensi berkaitan dengan perasaan bahwa teks merupakan satu kesatuan, sedangkan kohesi merupakan panduan untuk mewujudkan koherensi melalui perangkat gramatikal dan leksikal"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Koherensi adalah keterpaduan ide (kesatuan), sedangkan kohesi adalah alat (tata bahasa/kata hubung) untuk mencapai keterpaduan tersebut."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Dalam struktur surat bisnis formal, kop surat yang menggunakan singkatan “Plc” setelah nama perusahaan mengindikasikan bahwa perusahaan tersebut adalah….",
+    "pilihan": {
+      "A": "public limited company yang sahamnya dapat dibeli dan dijual oleh publik",
+      "B": "perusahaan dengan kewajiban terbatas yang tiap individu bertanggung jawab atas saham",
+      "C": "perusahaan kemitraan yang dimiliki dua orang berdasarkan prinsip kemitraan keluarga",
+      "D": "perusahaan yang hanya dimiliki oleh keluarga inti"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Plc (Public Limited Company) menunjukkan perusahaan publik di mana sahamnya diperdagangkan secara luas."
+  }
+]

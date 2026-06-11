@@ -1,0 +1,86 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Apa yang dimaksud dengan pemrograman berorientasi objek (OOP)?",
+    "pilihan": {
+      "A": "Paradigma pemrograman yang menggunakan objek sebagai entitas utama",
+      "B": "Teknik pemrograman yang berfokus pada fungsi dan prosedur",
+      "C": "Metode pemrograman yang hanya menggunakan bahasa assembly",
+      "D": "Pendekatan pemrograman yang tidak menggunakan struktur data"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "OOP adalah paradigma yang menggunakan objek sebagai komponen utama, bukan fungsi atau prosedur."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Manakah di antara konsep berikut yang BUKAN merupakan pilar utama dari OOP?",
+    "pilihan": {
+      "A": "Inheritance (Pewarisan)",
+      "B": "Polymorphism (Polimorfisme)",
+      "C": "Encapsulation (Enkapsulasi)",
+      "D": "Compilation (Kompilasi)"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Pilar utama OOP adalah Enkapsulasi, Pewarisan, Polimorfisme, dan Abstraksi. Kompilasi adalah proses penerjemahan kode program."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Dalam bahasa pemrograman Java, apa nama tipe data yang digunakan untuk menyimpan satu karakter saja?",
+    "pilihan": {
+      "A": "String",
+      "B": "char",
+      "C": "int",
+      "D": "boolean"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Tipe data 'char' digunakan untuk menyimpan satu karakter tunggal, sedangkan 'String' digunakan untuk kumpulan karakter."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Struktur kontrol perulangan yang mengevaluasi kondisi di akhir blok perulangan sehingga minimal dilakukan satu kali eksekusi adalah...",
+    "pilihan": {
+      "A": "for",
+      "B": "while",
+      "C": "do-while",
+      "D": "switch-case"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Perulangan 'do-while' menjalankan pernyataan di dalam blok terlebih dahulu sebelum mengevaluasi kondisi di akhir."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Untuk membuat sebuah kelas turunan dari kelas induk (inheritance) di Java, kata kunci (keyword) yang digunakan adalah...",
+    "pilihan": {
+      "A": "implements",
+      "B": "extends",
+      "C": "super",
+      "D": "import"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Kata kunci 'extends' digunakan untuk mendeklarasikan pewarisan kelas dari kelas induk ke kelas anak."
+  },
+  {
+    "nomor": 99,
+    "pertanyaan": "Teknik yang digunakan untuk mencegah SQL Injection dengan cara mengikat parameter pada inputan pengguna di aplikasi Java Database Connectivity (JDBC) adalah...",
+    "pilihan": {
+      "A": "Statement biasa",
+      "B": "PreparedStatement",
+      "C": "CallableStatement",
+      "D": "DriverManager"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "SQL Injection dapat dicegah secara efektif menggunakan PreparedStatement dengan mekanisme parameter binding."
+  },
+  {
+    "nomor": 100,
+    "pertanyaan": "Setelah selesai menggunakan koneksi database pada aplikasi Java, urutan penutupan komponen resource data yang paling tepat dan aman adalah...",
+    "pilihan": {
+      "A": "Menutup ResultSet, lalu Connection, lalu Statement",
+      "B": "Menutup Connection, lalu Statement, lalu ResultSet",
+      "C": "Menutup Statement, lalu ResultSet, lalu Connection",
+      "D": "Menutup ResultSet, lalu Statement, lalu Connection"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Urutan penutupan yang benar dimulai dari resource paling dalam ke paling luar yaitu ResultSet, Statement, baru kemudian Connection untuk memastikan sumber daya dibebaskan dengan benar tanpa error."
+  }
+]

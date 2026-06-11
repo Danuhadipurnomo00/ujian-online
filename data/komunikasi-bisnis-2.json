@@ -1,0 +1,602 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Komunikasi bisnis pada dasarnya adalah proses penyampaian pesan yang bertujuan untuk...",
+    "pilihan": {
+      "A": "Mempengaruhi opini publik secara luas",
+      "B": "Mencapai tujuan organisasi melalui pertukaran informasi",
+      "C": "Menghibur karyawan di lingkungan kerja",
+      "D": "Mempromosikan produk kepada konsumen akhir"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Tujuan esensial dari komunikasi bisnis adalah memfasilitasi pertukaran informasi demi tercapainya target dan tujuan organisasi secara efektif[cite: 14, 16, 19]."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Salah satu konteks utama yang membedakan komunikasi bisnis dari komunikasi umum adalah...",
+    "pilihan": {
+      "A": "Komunikasi bisnis selalu menggunakan bahasa asing",
+      "B": "Komunikasi bisnis dilakukan secara tatap muka saja",
+      "C": "Adanya tujuan komersial dan organisasional yang mendasarinya",
+      "D": "Komunikasi bisnis tidak memerlukan umpan balik"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Berbeda dengan komunikasi umum, komunikasi bisnis didorong oleh motif pencapaian target organisasional maupun keuntungan komersial[cite: 21, 24, 26]."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Ruang lingkup komunikasi bisnis mencakup berbagai aspek, di antaranya...",
+    "pilihan": {
+      "A": "Hanya komunikasi internal perusahaan",
+      "B": "Komunikasi internal dan eksternal organisasi bisnis",
+      "C": "Hanya komunikasi dengan pelanggan",
+      "D": "Komunikasi antarpribadi saja"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Komunikasi bisnis tidak membatasi diri pada internal saja, melainkan menyangkut hubungan eksternal dengan pihak luar seperti klien dan pemasok[cite: 28, 30, 33]."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Konsep dasar komunikasi bisnis yang paling penting adalah bahwa pesan harus bersifat...",
+    "pilihan": {
+      "A": "Jelas, tepat, dan dapat dipahami oleh penerima",
+      "B": "Panjang dan terperinci agar tidak menimbulkan kesalahpahaman",
+      "C": "Sepihak sehingga pengirim memegang kendali penuh",
+      "D": "Formal dan menggunakan istilah teknis tinggi"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Agar tidak terjadi distorsi makna, pesan bisnis wajib dirumuskan secara jelas, tepat, dan mudah dipahami oleh komunikan[cite: 35, 36, 40]."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Bentuk komunikasi yang terjadi di dalam struktur organisasi bisnis dari atasan ke bawahan disebut...",
+    "pilihan": {
+      "A": "Komunikasi horizontal",
+      "B": "Komunikasi diagonal",
+      "C": "Komunikasi lateral",
+      "D": "Komunikasi vertikal ke bawah"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Aliran informasi yang bergerak dari tingkat hierarki atas (manajemen) ke tingkat yang lebih rendah (karyawan) disebut instruksi atau komunikasi vertikal ke bawah[cite: 42, 46, 47]."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Komunikasi yang mengalir dari bawahan kepada atasan dalam organisasi bisnis berfungsi terutama untuk...",
+    "pilihan": {
+      "A": "Memberikan instruksi kerja",
+      "B": "Menyampaikan umpan balik, laporan, dan saran",
+      "C": "Mengumumkan kebijakan perusahaan",
+      "D": "Mendistribusikan informasi promosi"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Komunikasi dari bawahan ke atasan (upward communication) berguna untuk memberikan laporan progres, masukan, ataupun umpan balik kepada pimpinan[cite: 49, 51, 54]."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Fungsi komunikasi dalam organisasi bisnis yang berkaitan dengan pencapaian target kerja karyawan adalah fungsi...",
+    "pilihan": {
+      "A": "Informasi",
+      "B": "Kontrol",
+      "C": "Motivasi",
+      "D": "Ekspresi emosi"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Komunikasi berfungsi sebagai pendorong (motivasi) untuk memacu kinerja karyawan agar mampu meraih target yang ditetapkan perusahaan[cite: 56, 59, 61]."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Media komunikasi bisnis yang termasuk kategori media cetak tradisional adalah...",
+    "pilihan": {
+      "A": "Email dan aplikasi pesan instan",
+      "B": "Video conference dan webinar",
+      "C": "Media sosial dan blog perusahaan",
+      "D": "Memo, surat, dan laporan tertulis"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Memo, surat fisik, dan dokumen laporan tertulis merupakan representasi media komunikasi bisnis berbasis cetak konvensional[cite: 63, 67, 68]."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Perkembangan teknologi digital paling berdampak pada komunikasi bisnis dalam hal...",
+    "pilihan": {
+      "A": "Menghilangkan kebutuhan komunikasi tatap muka sepenuhnya",
+      "B": "Memperlambat proses pengiriman pesan bisnis",
+      "C": "Mempercepat dan memperluas jangkauan penyebaran informasi",
+      "D": "Membatasi komunikasi hanya di lingkup lokal"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Disrupsi teknologi digital memicu transmisi data yang instan, efisien, serta sanggup menembus batasan geografis global[cite: 70, 73, 75]."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Teknologi komunikasi bisnis yang memungkinkan pertemuan jarak jauh secara real-time dengan tampilan visual adalah...",
+    "pilihan": {
+      "A": "Telepon konvensional",
+      "B": "Faksimile",
+      "C": "Video conference",
+      "D": "Surat elektronik"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Video conference memadukan transmisi audio dan video secara interaktif, memungkinkan rapat virtual jarak jauh terlaksana real-time[cite: 77, 80, 82]."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Proses komunikasi massa dalam bisnis mencakup penyampaian pesan kepada...",
+    "pilihan": {
+      "A": "Satu individu secara langsung",
+      "B": "Kelompok kecil yang terbatas",
+      "C": "Audiens yang luas dan heterogen melalui media massa",
+      "D": "Hanya karyawan internal perusahaan"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Komunikasi massa menyasar khalayak luas, anonim, serta majemuk (heterogen) dengan memanfaatkan saluran media massa[cite: 84, 87, 89]."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Dalam proses komunikasi interpersonal bisnis, elemen yang paling menentukan keberhasilan komunikasi adalah...",
+    "pilihan": {
+      "A": "Biaya komunikasi yang rendah",
+      "B": "Kemampuan mendengar aktif dan memberikan respons tepat",
+      "C": "Penggunaan teknologi terkini",
+      "D": "Jumlah pesan yang dikirimkan"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Keberhasilan jalinan interpersonal ditentukan oleh empati melalui mendengar aktif (active listening) serta kejituan dalam menanggapi rekan bicara[cite: 91, 93, 96]."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Komunikasi kelompok dalam konteks bisnis biasanya terjadi dalam situasi...",
+    "pilihan": {
+      "A": "Rapat tim, diskusi proyek, dan presentasi kelompok",
+      "B": "Negosiasi antara dua pihak saja",
+      "C": "Pengiriman surat resmi kepada klien",
+      "D": "Periklanan produk di media massa"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Komunikasi kelompok melibatkan interaksi beberapa individu terfokus, seperti aktivitas rapat divisi atau diskusi penyelesaian proyek[cite: 98, 99, 103]."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Proses komunikasi melalui media online (internet) dalam bisnis memiliki karakteristik utama berupa...",
+    "pilihan": {
+      "A": "Komunikasi hanya bersifat satu arah",
+      "B": "Interaktivitas tinggi dan dapat menjangkau audiens global",
+      "C": "Membutuhkan waktu yang lama untuk pengiriman pesan",
+      "D": "Hanya dapat digunakan oleh perusahaan besar"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Kekuatan utama media online berbasis internet terletak pada fleksibilitas interaksi dua arah (interaktif) serta cakupan penyebaran tanpa batas[cite: 105, 107, 110]."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Komunikasi verbal dalam bisnis mencakup bentuk komunikasi yang menggunakan...",
+    "pilihan": {
+      "A": "Ekspresi wajah dan gerakan tubuh",
+      "B": "Kata-kata lisan maupun tulisan",
+      "C": "Simbol, gambar, dan diagram",
+      "D": "Jarak dan sentuhan fisik"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Komunikasi verbal diartikan sebagai pesan yang dikemas menggunakan instrumen linguistik, baik dituturkan (lisan) maupun diketik/dicetak (tulisan)[cite: 112, 114, 117]."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Komunikasi nonverbal yang efektif dalam konteks bisnis mencakup hal-hal berikut, KECUALI...",
+    "pilihan": {
+      "A": "Kontak mata yang tepat saat presentasi",
+      "B": "Postur tubuh yang menunjukkan kepercayaan diri",
+      "C": "Penggunaan kalimat yang panjang dan berbelit",
+      "D": "Penampilan dan pakaian yang profesional"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Kalimat panjang dan berbelit-belit merupakan bagian dari kelemahan penataan bahasa atau komunikasi verbal, bukan aspek nonverbal[cite: 119, 122, 124]."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Komunikasi visual dalam bisnis mencakup penggunaan elemen seperti...",
+    "pilihan": {
+      "A": "Grafik, tabel, infografis, dan gambar untuk menyampaikan data",
+      "B": "Intonasi suara dan kecepatan bicara",
+      "C": "Kata-kata persuasif dalam negosiasi",
+      "D": "Salam pembuka dalam surat resmi"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Aspek visual mengandalkan indra penglihatan pembaca melalui diagram, ilustrasi grafik, tabel, maupun infografis terstruktur[cite: 125, 126, 130]."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Stakeholders dalam konteks komunikasi bisnis adalah...",
+    "pilihan": {
+      "A": "Hanya pemegang saham perusahaan",
+      "B": "Seluruh pihak yang memiliki kepentingan terhadap aktivitas bisnis perusahaan",
+      "C": "Karyawan tetap perusahaan saja",
+      "D": "Konsumen akhir produk atau jasa perusahaan"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Stakeholders adalah istilah kolektif bagi semua entitas (internal maupun eksternal) yang memengaruhi atau terkena dampak dari kebijakan korporasi[cite: 132, 134, 137]."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Jenis stakeholders yang termasuk dalam kategori internal perusahaan adalah...",
+    "pilihan": {
+      "A": "Pemasok dan distributor",
+      "B": "Pemerintah dan lembaga regulasi",
+      "C": "Komunitas lokal dan media massa",
+      "D": "Karyawan, manajemen, dan pemegang saham"
+    },
+    "kunci_jawaban": "D",
+    "pembahaman": "Pihak internal beroperasi di dalam ekosistem struktural perusahaan, yang terdiri atas jajaran manajemen, pekerja/karyawan, serta pemilik modal[cite: 139, 143, 144]."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Karakteristik utama dari stakeholders eksternal perusahaan adalah...",
+    "pilihan": {
+      "A": "Mereka bekerja di dalam struktur organisasi perusahaan",
+      "B": "Mereka tidak memiliki pengaruh terhadap keputusan bisnis",
+      "C": "Mereka berada di luar perusahaan tetapi dapat mempengaruhi atau dipengaruhi oleh perusahaan",
+      "D": "Mereka hanya berinteraksi dengan perusahaan saat transaksi terjadi"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Stakeholders eksternal berada di lingkaran luar operasional perusahaan, namun relasi timbal baliknya krusial terhadap eksistensi perusahaan[cite: 146, 149, 151]."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Lobi dalam komunikasi bisnis dapat didefinisikan sebagai...",
+    "pilihan": {
+      "A": "Ruang tunggu di kantor perusahaan",
+      "B": "Teknik presentasi formal di hadapan pemegang saham",
+      "C": "Proses penyelesaian konflik antarkaryawan",
+      "D": "Upaya mempengaruhi pengambil keputusan secara tidak resmi untuk kepentingan tertentu"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Lobi menekankan pada pendekatan persuasif informal (tidak resmi) guna mendekati pembuat regulasi demi kemaslahatan bisnis tertentu[cite: 152, 156, 157]."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Negosiasi dalam komunikasi bisnis bertujuan utama untuk...",
+    "pilihan": {
+      "A": "Mengalahkan pihak lain dalam perdebatan",
+      "B": "Mempertahankan posisi awal tanpa kompromi",
+      "C": "Mencapai kesepakatan yang saling menguntungkan bagi semua pihak",
+      "D": "Menyampaikan keluhan kepada mitra bisnis"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Esensi dari negosiasi adalah proses tawar-menawar strategis guna melahirkan keputusan konsensus yang memuaskan kedua belah pihak[cite: 159, 163, 165]."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Salah satu teknik lobi yang efektif dalam komunikasi bisnis adalah...",
+    "pilihan": {
+      "A": "Membangun relasi dan kepercayaan sebelum menyampaikan kepentingan",
+      "B": "Memaksakan kehendak kepada pihak yang dilobi",
+      "C": "Menggunakan ancaman untuk mencapai tujuan",
+      "D": "Menghindari komunikasi langsung dengan pengambil keputusan"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Pelobi yang handal mengedepankan keintiman relasi interpersonal dan kredibilitas di awal sebelum mengekspos misi atau target bisnisnya[cite: 167, 168, 172]."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Dalam teknik negosiasi, pendekatan 'win-win solution' berarti...",
+    "pilihan": {
+      "A": "Hanya satu pihak yang mendapatkan keuntungan maksimal",
+      "B": "Negosiasi berakhir tanpa ada kesepakatan",
+      "C": "Kedua pihak memperoleh hasil yang saling menguntungkan",
+      "D": "Pihak yang lebih kuat selalu memenangkan negosiasi"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Pendekatan integrative (win-win) mengupayakan kolaborasi agar kepentingan masing-masing negosiator dapat terpenuhi secara adil[cite: 173, 176, 178]."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Peran lobi dalam komunikasi bisnis adalah untuk...",
+    "pilihan": {
+      "A": "Menggantikan proses negosiasi formal",
+      "B": "Mempengaruhi kebijakan atau keputusan yang berdampak pada kepentingan bisnis",
+      "C": "Mempromosikan produk kepada pelanggan ritel",
+      "D": "Menyusun laporan keuangan perusahaan"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Lobi diaplikasikan sebagai langkah strategis dalam mengarahkan atau memitigasi kebijakan publik agar selaras dengan operasi bisnis[cite: 180, 182, 185]."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Penyusunan pesan bisnis yang efektif diawali dengan tahap...",
+    "pilihan": {
+      "A": "Pengeditan dan revisi teks",
+      "B": "Pengiriman pesan kepada penerima",
+      "C": "Evaluasi hasil komunikasi",
+      "D": "Perencanaan yang meliputi analisis tujuan, audiens, dan saluran komunikasi"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Tahapan krusial pertama (planning) wajib memetakan profil audiens, mendefinisikan goal, serta memilih media transmisi yang akurat[cite: 187, 191, 192]."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Korespondensi bisnis yang baik harus memenuhi prinsip 7C, salah satunya adalah 'Conciseness' yang berarti...",
+    "pilihan": {
+      "A": "Pesan disampaikan secara lengkap tanpa pengurangan",
+      "B": "Pesan menggunakan bahasa yang sopan dan penuh hormat",
+      "C": "Pesan disampaikan secara singkat, padat, dan tidak bertele-tele",
+      "D": "Pesan disertai bukti dan data yang kuat"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Conciseness bermakna efisiensi kata. Informasi dikemas sepadat mungkin tanpa membuang waktu pembaca dengan kalimat mubazir[cite: 194, 197, 199]."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Bagian surat bisnis yang berisi alasan atau tujuan penulisan surat disebut...",
+    "pilihan": {
+      "A": "Kepala surat (letterhead)",
+      "B": "Salam penutup",
+      "C": "Isi atau tubuh surat",
+      "D": "Tembusan"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Inti pesan, maksud utama, serta rincian kronologi surat bisnis ditempatkan pada komponen badan/tubuh surat (body of letter)[cite: 201, 204, 206]."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Surat lamaran kerja yang baik harus mencantumkan hal-hal berikut, KECUALI...",
+    "pilihan": {
+      "A": "Motivasi dan alasan melamar posisi tersebut",
+      "B": "Data pribadi seperti nomor rekening bank",
+      "C": "Kualifikasi dan pengalaman yang relevan",
+      "D": "Posisi yang dilamar secara jelas"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Informasi sensitif perbankan seperti nomor rekening tidak etis dan tidak aman ditaruh dalam dokumen lamaran tahap awal[cite: 208, 210, 213]."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Curriculum Vitae (CV) atau resume yang efektif dalam lamaran kerja harus bersifat...",
+    "pilihan": {
+      "A": "Ringkas, jelas, relevan, dan disesuaikan dengan posisi yang dilamar",
+      "B": "Sepanjang mungkin agar terlihat berpengalaman",
+      "C": "Ditulis dalam bahasa asing saja",
+      "D": "Mencantumkan seluruh riwayat hidup tanpa penyaringan"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "CV yang mumpuni menonjolkan ringkasan portofolio, rekam jejak, serta kompetensi yang sinkron dengan lowongan kerja yang diincar[cite: 215, 216, 220]."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Laporan bisnis berfungsi sebagai alat komunikasi yang menyampaikan...",
+    "pilihan": {
+      "A": "Hiburan dan cerita inspirasi kepada karyawan",
+      "B": "Informasi faktual, analisis, dan rekomendasi untuk pengambilan keputusan",
+      "C": "Promosi produk kepada pelanggan potensial",
+      "D": "Keluhan konsumen kepada manajemen"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Fungsi laporan bisnis adalah menyuplai data otentik lapangan yang dianalisis objektif untuk memandu pimpinan mengambil keputusan taktis[cite: 222, 224, 227]."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Penulisan laporan bisnis yang baik mengikuti struktur yang terdiri atas...",
+    "pilihan": {
+      "A": "Kata pengantar, daftar isi, dan lampiran saja",
+      "B": "Hanya kesimpulan dan rekomendasi",
+      "C": "Abstrak dan daftar pustaka saja",
+      "D": "Pendahuluan, isi/pembahasan, dan penutup/kesimpulan"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Sistematika standar laporan formal meliputi latar belakang (pendaluan), bedah data (isi), serta konklusi logis (penutup)[cite: 229, 233, 234]."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Presentasi bisnis yang efektif memerlukan persiapan yang mencakup...",
+    "pilihan": {
+      "A": "Menghafal seluruh teks tanpa memahami isinya",
+      "B": "Analisis audiens, perancangan konten, dan latihan penyampaian",
+      "C": "Mengandalkan improvisasi sepenuhnya tanpa persiapan",
+      "D": "Membaca langsung dari slide tanpa kontak mata"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Keberhasilan presentasi bertumpu pada ketajaman pemetaan audiens, keselarasan materi, serta penguasaan panggung lewat latihan[cite: 236, 238, 241]."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Dalam presentasi bisnis, fungsi slide visual adalah untuk...",
+    "pilihan": {
+      "A": "Menggantikan seluruh peran pembicara",
+      "B": "Mendukung dan memperkuat pesan yang disampaikan pembicara",
+      "C": "Memuat seluruh teks yang akan dibacakan",
+      "D": "Mengalihkan perhatian audiens dari pembicara"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Media presentasi bertindak sebagai jangkar visual yang mempertegas poin pembicara, bukan menyalin seluruh teks pidato[cite: 242, 244, 247]."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Briefing dalam komunikasi bisnis adalah kegiatan...",
+    "pilihan": {
+      "A": "Penulisan laporan panjang kepada direksi",
+      "B": "Sesi wawancara dengan calon karyawan baru",
+      "C": "Presentasi tahunan kepada pemegang saham",
+      "D": "Penyampaian informasi singkat dan padat kepada tim sebelum pelaksanaan tugas"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Briefing bercirikan pertemuan kilat guna memberikan instruksi operasional, pembagian tugas, atau penyelarasan fokus sebelum tim bergerak[cite: 249, 254, 255]."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Job interview (wawancara kerja) merupakan bentuk komunikasi bisnis yang termasuk kategori...",
+    "pilihan": {
+      "A": "Komunikasi massa",
+      "B": "Komunikasi verbal satu arah",
+      "C": "Komunikasi interpersonal dua arah",
+      "D": "Komunikasi nonverbal"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Wawancara melibatkan dialog langsung, penggalian potensi, serta konfirmasi timbal balik antara pewawancara dan pelamar[cite: 257, 260, 262]."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Dalam sebuah meeting bisnis, peran notulis adalah untuk...",
+    "pilihan": {
+      "A": "Memimpin jalannya diskusi",
+      "B": "Mencatat seluruh hasil pembahasan dan keputusan rapat",
+      "C": "Mpresentasikan laporan keuangan",
+      "D": "Mengundang peserta rapat"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Notulis berkewajiban merangkum dinamika rapat serta mendokumentasikan poin konklusi (minutes of meeting) sebagai acuan tindakan[cite: 264, 266, 269]."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Hambatan komunikasi bisnis yang bersifat semantik terjadi karena...",
+    "pilihan": {
+      "A": "Gangguan teknis pada perangkat komunikasi",
+      "B": "Suasana ruangan yang tidak kondusif",
+      "C": "Kurangnya anggaran untuk komunikasi",
+      "D": "Perbedaan interpretasi makna kata antara pengirim dan penerima"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Kendala semantik berakar pada perbedaan pemaknaan bahasa, jargon teknis, atau diksi yang memicu salah paham arti[cite: 271, 275, 276]."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Salah satu fungsi utama komunikasi horizontal dalam organisasi bisnis adalah…",
+    "pilihan": {
+      "A": "Menyampaikan instruksi dari manajemen puncak",
+      "B": "Memberikan laporan hasil kerja kepada atasan",
+      "C": "Meningkatkan koordinasi dan kerja sama antardepartemen yang setara",
+      "D": "Menyampaikan keluhan karyawan kepada HRD"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Komunikasi horizontal berlangsung antar-rekan sejawat atau unit kerja sederajat guna memperkuat sinergi dan koordinasi kerja lintas fungsi."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Komunikasi informal dalam organisasi bisnis yang sering disebut “grapevine” memiliki karakteristik…",
+    "pilihan": {
+      "A": "Selalu menghasilkan informasi yang akurat dan terverifikasi",
+      "B": "Berjalan cepat dan tidak mengikuti hierarki formal, tetapi rentan terhadap distorsi",
+      "C": "Hanya terjadi dalam rapat formal",
+      "D": "Dikendalikan sepenuhnya oleh manajemen"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Jaringan 'grapevine' menyebarkan isu/kabar angin dari mulut ke mulut secara kilat tanpa sekat birokrasi, namun tingkat biasnya tinggi[cite: 276, 277]."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Dalam proses negosiasi bisnis, tahap “opening” bertujuan untuk…",
+    "pilihan": {
+      "A": "Menandatangani kontrak kesepakatan",
+      "B": "Membangun suasana kondusif dan menetapkan agenda negosiasi",
+      "C": "Mengumumkan hasil akhir negosiasi",
+      "D": "Mengevaluasi pelaksanaan kesepakatan"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Fase pembuka dimanfaatkan untuk mencairkan ketegangan (ice breaking), membangun rasa percaya, serta menyamakan koridor pembicaraan."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Media sosial sebagai alat komunikasi bisnis modern memiliki keunggulan berupa…",
+    "pilihan": {
+      "A": "Kemampuan membangun interaksi langsung dengan pelanggan secara luas dan cepat",
+      "B": "Hanya dapat digunakan oleh generasi muda",
+      "C": "Tidak memerlukan strategi konten khusus",
+      "D": "Selalu menghasilkan citra positif bagi perusahaan"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Platform sosial memotong perantara, membolehkan entitas bisnis berdialog interaktif, menghimpun feedback, serta memantau pasar seketika[cite: 277, 279]."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Pesan bisnis yang bersifat “persuasif” bertujuan untuk…",
+    "pilihan": {
+      "A": "Sekadar menginformasikan fakta tanpa mempengaruhi sikap",
+      "B": "Memberikan instruksi teknis kepada karyawan",
+      "C": "Menyampaikan laporan rutin kepada manajemen",
+      "D": "Mempengaruhi sikap, keyakinan, atau tindakan penerima pesan"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Muatan pesan persuasif dirancang menggunakan pendekatan psikologis tertentu untuk memotivasi, mengubah mindset, atau memicu tindakan dari audiens."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Dalam konteks komunikasi bisnis, etika komunikasi mengharuskan penyampaian informasi yang…",
+    "pilihan": {
+      "A": "Mengutamakan keuntungan sepihak",
+      "B": "Jujur, tidak menyesatkan, dan menghormati hak penerima pesan",
+      "C": "Menyembunyikan informasi yang merugikan perusahaan",
+      "D": "Menggunakan teknik manipulasi untuk memenangkan negosiasi"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Etika menuntut transparansi, keabsahan data, serta tanggung jawab sosial guna mempertahankan reputasi jangka panjang korporasi[cite: 279, 280]."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Salah satu karakteristik penting dari stakeholders primer (primary stakeholders) adalah…",
+    "pilihan": {
+      "A": "Mereka tidak memiliki hubungan kontraktual dengan perusahaan",
+      "B": "Mereka hanya berkepentingan secara moral terhadap perusahaan",
+      "C": "Mereka memiliki hubungan langsung dan formal serta dapat sangat mempengaruhi keberlangsungan bisnis",
+      "D": "Mereka adalah kelompok masyarakat yang tidak dikenal perusahaan"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Pemangku kepentingan primer (seperti konsumen, karyawan, pemegang saham) mengikatkan diri langsung secara operasional, hukum, atau ekonomi dengan korporasi."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Komunikasi bisnis lintas budaya memerlukan pemahaman tentang…",
+    "pilihan": {
+      "A": "Hanya bahasa verbal yang digunakan",
+      "B": "Perbedaan nilai, norma, dan gaya komunikasi antarbangsa atau kelompok budaya",
+      "C": "Teknik penerjemahan dokumen resmi saja",
+      "D": "Sistem hukum negara tujuan bisnis"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Agar ekspansi global berhasil, pebisnis wajib sensitif terhadap etiket, adat istiadat, bahasa tubuh, serta tata nilai luhur komunitas lokal[cite: 280, 281, 282]."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Memo bisnis berbeda dari surat bisnis terutama karena memo…",
+    "pilihan": {
+      "A": "Digunakan untuk berkomunikasi dengan pihak eksternal perusahaan",
+      "B": "Umumnya digunakan untuk komunikasi internal yang singkat dan spesifik",
+      "C": "Memerlukan kop surat yang sangat lengkap",
+      "D": "Harus selalu ditandatangani oleh direktur utama"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Memorandum (memo) didesain sebagai peranti pemberitahuan praktis, instruksi kilat, atau pengingat yang beredar khusus di internal instansi."
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Dalam sebuah bisnis yang mengandung penolakan (bad news), pendekatan yang disarankan adalah…",
+    "pilihan": {
+      "A": "Menyampaikan berita buruk secara langsung tanpa basa-basi",
+      "B": "Menyembunyikan informasi negatif sepenuhnya",
+      "C": "Mendelegasikan penyampaian berita buruk kepada pihak ketiga",
+      "D": "Menggunakan pendekatan tidak langsung dengan memberi penjelasan sebelum menyampaikan penolakan atau berita buruk"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Pendekatan tidak langsung (indirect approach) mengawali surat dengan penyangga (buffer) serta alasan rasional demi meminimalisir kekecewaan pembaca[cite: 282, 283]."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Kemampuan mendengar aktif (active listening) dalam komunikasi bisnis penting karena…",
+    "pilihan": {
+      "A": "Memungkinkan penerima pesan mendominasi percakapan",
+      "B": "Menunjukkan bahwa penerima setuju dengan semua yang disampaikan",
+      "C": "Meningkatkan pemahaman, mengurangi kesalahpahaman, dan membangun hubungan kerja yang lebih baik",
+      "D": "Mempercepat proses komunikasi sehingga tidak perlu umpan balik"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Mendengar aktif mengkondisikan penerima memahami pesan secara utuh, berempati, serta meredam friksi internal di lingkungan kerja[cite: 283, 284]."
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Diskusi dalam komunikasi bisnis bertujuan untuk…",
+    "pilihan": {
+      "A": "Mengumumkan keputusan yang sudah final kepada peserta",
+      "B": "Menampilkan kemampuan retorika individu semata",
+      "C": "Menyelesaikan masalah secara sepihak oleh pimpinan",
+      "D": "Mempertukarkan ide, menganalisis masalah, dan mencapai pemahaman atau keputusan bersama"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Forum diskusi memacu urun rembuk (brainstorming), pembedahan akar masalah secara multi-perspektif, demi melahirkan mufakat bersama[cite: 284, 285]."
+  }
+]

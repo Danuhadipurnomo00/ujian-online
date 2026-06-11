@@ -1,0 +1,567 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Apa yang membedakan wirausaha konvensional dengan wirausaha digital dalam konteks operasional bisnis?",
+    "pilihan": {
+      "A": "Wirausaha digital hanya fokus pada produk fisik",
+      "B": "Wirausaha konvensional tidak memerlukan modal",
+      "C": "Wirausaha digital memanfaatkan teknologi internet sebagai platform utama",
+      "D": "Wirausaha konvensional selalu lebih menguntungkan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Wirausaha digital mengandalkan teknologi internet untuk menjalankan operasi bisnis, sedangkan wirausaha konvensional lebih bergantung pada interaksi fisik[cite: 20]."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Revolusi Industri 4.0 memberikan dampak signifikan terhadap bisnis digital. Salah satu dampak utamanya adalah...",
+    "pilihan": {
+      "A": "Meningkatnya biaya produksi secara drastis",
+      "B": "Berkurangnya akses informasi bagi konsumen",
+      "C": "Munculnya otomatisasi dan konektivitas yang mempercepat transformasi bisnis",
+      "D": "Menurunnya penggunaan data digital"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Revolusi Industri 4.0 ditandai dengan otomatisasi, Internet of Things (IoT), dan konektivitas yang memungkinkan bisnis digital beroperasi lebih efisien[cite: 28]."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Dalam kewirausahaan digital, growth mindset penting karena membantu wirausaha...",
+    "pilihan": {
+      "A": "Menolak segala bentuk perubahan",
+      "B": "Melihat kegagalan sebagai peluang untuk belajar dan berkembang",
+      "C": "Mengandalkan bakat alami tanpa usaha",
+      "D": "Menghindari risiko bisnis"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Growth mindset mendorong wirausaha untuk terus belajar dan beradaptasi, menganggap kegagalan sebagai bagian dari proses pengembangan diri[cite: 36]."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Teknik berpikir kreatif yang berfokus pada pemahaman kebutuhan pengguna melalui empati, definisi, ideasi, prototipe, dan uji coba disebut...",
+    "pilihan": {
+      "A": "Brainstorming",
+      "B": "Analisis SWOT",
+      "C": "Business Model Canvas",
+      "D": "Design Thinking"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Design Thinking adalah pendekatan inovatif yang menekankan pemahaman pengguna untuk menciptakan solusi bisnis yang relevan[cite: 44]."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Minimum Viable Product (MVP) dalam validasi ide bisnis digital berfungsi untuk...",
+    "pilihan": {
+      "A": "Meluncurkan produk akhir dengan fitur lengkap",
+      "B": "Menguji respons pasar dengan versi produk minimal",
+      "C": "Menghilangkan kebutuhan riset pasar",
+      "D": "Menjamin keberhasilan bisnis tanpa risiko"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "MVP adalah versi sederhana produk yang dirilis untuk menguji minat pasar dan mengumpulkan umpan balik sebelum pengembangan lebih lanjut[cite: 51]."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Dalam Business Model Canvas, komponen yang menjelaskan bagaimana perusahaan menghasilkan pendapatan adalah...",
+    "pilihan": {
+      "A": "Segmentasi Pelanggan",
+      "B": "Saluran Distribusi",
+      "C": "Sumber Pendapatan",
+      "D": "Struktur Biaya"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Sumber Pendapatan (Revenue Streams) menggambarkan cara perusahaan memperoleh uang dari pelanggan, misalnya melalui penjualan atau langganan[cite: 59]."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Model bisnis digital di mana pelanggan membayar secara berkala untuk mengakses produk atau layanan disebut...",
+    "pilihan": {
+      "A": "Freemium",
+      "B": "Marketplace",
+      "C": "Subscription",
+      "D": "Afiliasi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Model subscription (langganan) memungkinkan pelanggan membayar secara periodik, seperti bulanan atau tahunan, untuk terus menggunakan layanan[cite: 67]."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Dalam strategi pemasaran digital, Search Engine Optimization (SEO) bertujuan untuk...",
+    "pilihan": {
+      "A": "Meningkatkan peringkat situs web di hasil pencarian organik",
+      "B": "Membayar iklan agar muncul di halaman pertama",
+      "C": "Mengelola akun media sosial",
+      "D": "Mengirim email promosi ke pelanggan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "SEO adalah praktik mengoptimalkan situs web agar muncul lebih tinggi di hasil pencarian alami mesin pencari seperti Google[cite: 75]."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Platform media sosial seperti Instagram dan Tik Tok lebih efektif digunakan untuk pemasaran jika...",
+    "pilihan": {
+      "A": "Hanya fokus pada teks dan tautan",
+      "B": "Mengandalkan konten visual dan interaktif yang menarik",
+      "C": "Menampilkan iklan tanpa interaksi",
+      "D": "Mengabaikan analitik pengguna"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Konten visual dan interaktif, seperti video pendek dan gambar menarik, lebih resonan di platform yang mengutamakan estetika dan hiburan[cite: 83]."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Edupreneurship dalam teknologi pendidikan mencakup peluang bisnis seperti...",
+    "pilihan": {
+      "A": "Menjual perangkat keras komputer",
+      "B": "Mengembangkan platform kursus online berbasis LMS",
+      "C": "Membuka toko buku fisik",
+      "D": "Menyediakan jasa cetak modul"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Edupreneurship fokus pada inovasi pendidikan digital, seperti Learning Management System (LMS) yang menyediakan kursus online[cite: 91, 92]."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Salah satu prinsip desain konten pembelajaran digital yang efektif adalah...",
+    "pilihan": {
+      "A": "Mengabaikan interaktivitas pengguna",
+      "B": "Menyajikan materi secara monoton",
+      "C": "Mengadaptasi konten sesuai kebutuhan pembelajar",
+      "D": "Fokus pada teks panjang tanpa visual"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Konten pembelajaran digital harus adaptif dan interaktif agar sesuai dengan kebutuhan dan gaya belajar pengguna[cite: 100, 101]."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Sumber pendanaan untuk usaha digital yang melibatkan banyak individu secara online menyumbang dana disebut...",
+    "pilihan": {
+      "A": "Bootstrap",
+      "B": "Crowdfunding",
+      "C": "Angel Investor",
+      "D": "Venture Capital"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Crowdfunding adalah penggalangan dana dari banyak orang melalui platform online, sering digunakan startup digital[cite: 109]."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Bentuk badan usaha yang paling sederhana dan sering dipilih oleh wirausaha digital pemula di Indonesia adalah...",
+    "pilihan": {
+      "A": "Perseroan Terbatas (PT)",
+      "B": "Commanditaire Vennootschap (CV)",
+      "C": "Usaha Perseorangan",
+      "D": "Firma"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Usaha perseorangan mudah didirikan dengan modal kecil dan tanpa badan hukum kompleks, cocok untuk pemula[cite: 117, 118]."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Dalam Analisis SWOT untuk usaha digital, faktor eksternal yang menjadi peluang adalah...",
+    "pilihan": {
+      "A": "Merek dagang yang terdaftar",
+      "B": "Keterbatasan modal",
+      "C": "Tren adopsi teknologi oleh konsumen",
+      "D": "Tim yang tidak kompeten"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Peluang dalam SWOT adalah faktor eksternal positif, seperti tren pasar yang mendukung pertumbuhan bisnis digital[cite: 126]."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Growth hacking dalam pengembangan bisnis digital bertujuan untuk...",
+    "pilihan": {
+      "A": "Memperlambat pertumbuhan untuk stabilitas",
+      "B": "Menggunakan strategi eksperimental untuk pertumbuhan cepat",
+      "C": "Mengabaikan data pengguna",
+      "D": "Fokus pada produk lama tanpa inovasi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Growth hacking adalah pendekatan kreatif dan berbasis data untuk mencapai pertumbuhan bisnis yang cepat dan efisien[cite: 134]."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Dalam simulasi pengembangan ide bisnis digital, iterasi berdasarkan data pengguna dilakukan untuk...",
+    "pilihan": {
+      "A": "Menghentikan pengembangan produk",
+      "B": "Memperbaiki produk sesuai kebutuhan pasar",
+      "C": "Menjaga produk tetap tidak berubah",
+      "D": "Mengurangi biaya produksi tanpa analisis"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Iterasi berdasarkan umpan balik dan data memungkinkan produk terus disempurnakan agar lebih sesuai dengan keinginan konsumen[cite: 142]."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Pitch deck yang efektif untuk investor harus mencakup elemen penting, yaitu...",
+    "pilihan": {
+      "A": "Hiburan dan drama",
+      "B": "Masalah yang dipecahkan, solusi, dan proyeksi keuangan",
+      "C": "Hanya data keuangan tanpa cerita",
+      "D": "Desain yang rumit tanpa informasi inti"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Pitch deck yang baik menyampaikan masalah, solusi unik, model bisnis, dan potensi finansial secara jelas dan ringkas[cite: 150]."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Salah satu perbedaan utama antara wirausaha konvensional dan digital terletak pada...",
+    "pilihan": {
+      "A": "modal fisik dan jangkauan pasar",
+      "B": "keduanya tidak memerlukan inovasi",
+      "C": "keduanya tidak memerlukan riset pasar",
+      "D": "wirausaha konvensional selalu lebih menguntungkan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Wirausaha digital cenderung membutuhkan modal fisik lebih sedikit dan memiliki jangkauan pasar yang lebih luas melalui internet[cite: 158]."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Revolusi Industri 4.0 memberikan dampak signifikan terhadap bisnis, salah satunya adalah...",
+    "pilihan": {
+      "A": "menurunnya penggunaan teknologi informasi",
+      "B": "meningkatnya efisiensi melalui otomatisasi dan digitalisasi",
+      "C": "semakin sulitnya mengakses pasar global",
+      "D": "berkurangnya peluang usaha baru"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Revolusi Industri 4.0 mendorong efisiensi bisnis melalui otomatisasi dan digitalisasi proses[cite: 166]."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Seorang wirausaha digital yang memiliki growth mindset akan cenderung...",
+    "pilihan": {
+      "A": "menghindari tantangan dan risiko",
+      "B": "melihat kegagalan sebagai akhir dari segalanya",
+      "C": "percaya bahwa kemampuan dapat dikembangkan melalui usaha",
+      "D": "bergantung pada bakat alami tanpa perlu belajar"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Growth mindset meyakini bahwa kemampuan dapat dikembangkan melalui kerja keras dan pembelajaran[cite: 173]."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Teknik berpikir kreatif yang berfokus pada empati, definisi, ideasi, prototipe, dan uji coba dikenal dengan istilah...",
+    "pilihan": {
+      "A": "brainstorming",
+      "B": "design thinking",
+      "C": "analisis SWOT",
+      "D": "business model canvas"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Design thinking adalah pendekatan yang melibatkan lima tahap: emphatize, define, ideate, prototype, dan test[cite: 181]."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Metode untuk menguji ide bisnis dengan membuat versi sederhana dari produk yang memiliki fitur inti disebut...",
+    "pilihan": {
+      "A": "minimum viable product (MVP)",
+      "B": "break even point (BEP)",
+      "C": "search engine optimization (SEO)",
+      "D": "pitch deck"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "MVP adalah versi paling sederhana dari produk yang digunakan untuk memvalidasi ide bisnis dengan biaya dan risiko minimal[cite: 188]."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Dalam Business Model Canvas, komponen yang menjelaskan bagaimana perusahaan menghasilkan pendapatan adalah...",
+    "pilihan": {
+      "A": "saluran distribusi",
+      "B": "segmentasi pelanggan",
+      "C": "sumber pendapatan",
+      "D": "struktur biaya"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Sumber pendapatan (revenue streams) menggambarkan cara perusahaan memperoleh uang dari setiap segmen pelanggan[cite: 196]."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Model bisnis digital yang memungkinkan pengguna mengakses layanan dasar secara gratis dan membayar untuk fitur premium disebut...",
+    "pilihan": {
+      "A": "subscription",
+      "B": "marketplace",
+      "C": "affiliate",
+      "D": "freemium"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Freemium adalah model bisnis yang memberikan layanan dasar gratis dan menawarkan fitur berbayar untuk versi premium[cite: 203]."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Salah satu tantangan utama yang dihadapi UMKM dalam transformasi digital adalah...",
+    "pilihan": {
+      "A": "akses modal besar yang mudah",
+      "B": "keterbatasan kemampuan teknologi dan sumber daya manusia",
+      "C": "pasar yang terlalu sempit",
+      "D": "regulasi yang tidak ada"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "UMKM sering menghadapi keterbatasan dalam hal literasi digital, infrastruktur teknologi, dan SDM yang terampil[cite: 210]."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Tahap dalam digital marketing funnel di mana calon pelanggan mulai menunjukkan minat dan mencari informasi lebih lanjut disebut...",
+    "pilihan": {
+      "A": "awareness",
+      "B": "consideration",
+      "C": "conversion",
+      "D": "retention"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Tahap consideration adalah ketika konsumen sudah sadar dan mulai mempertimbangkan produk dengan mencari informasi[cite: 218]."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Strategi content marketing yang efektif di media sosial, terutama Instagram dan Tik Tok, sangat bergantung pada...",
+    "pilihan": {
+      "A": "penggunaan teks panjang dan formal",
+      "B": "frekuensi posting yang sangat jarang",
+      "C": "konten visual yang menarik dan relevan dengan audiens",
+      "D": "hanya mengandalkan iklan berbayar"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Media sosial visual seperti Instagram dan Tik Tok membutuhkan konten visual yang menarik, autentik, dan sesuai minat audiens[cite: 227]."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Kewirausahaan di bidang pendidikan atau edupreneurship mencakup peluang bisnis seperti...",
+    "pilihan": {
+      "A": "membuka toko pakaian online",
+      "B": "mengembangkan platform kursus online",
+      "C": "menjual makanan ringan digital",
+      "D": "menyewakan properti secara online"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Edupreneurship berfokus pada bisnis di sektor pendidikan, seperti platform kursus online (LMS, MOOC)[cite: 235]."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Prinsip penting dalam desain konten pembelajaran digital agar efektif adalah...",
+    "pilihan": {
+      "A": "menyajikan materi yang sangat panjang tanpa interaktivitas",
+      "B": "mengabaikan kebutuhan pengguna",
+      "C": "memastikan konten mudah dipahami, interaktif, dan sesuai sasaran belajar",
+      "D": "menggunakan banyak teks tanpa visual"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Konten digital edukatif yang baik harus interaktif, mudah dipahami, dan disesuaikan dengan tujuan pembelajaran[cite: 242]."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Sumber pendanaan awal untuk bisnis digital yang berasal dari tabungan pribadi atau aset sendiri disebut...",
+    "pilihan": {
+      "A": "bootstrap",
+      "B": "crowdfunding",
+      "C": "venture capital",
+      "D": "angel investor"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Bootstrap adalah pendanaan dari sumber internal wirausaha, seperti tabungan pribadi, tanpa melibatkan investor eksternal[cite: 250]."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Legalitas usaha digital di Indonesia dapat dimulai dengan mengurus...",
+    "pilihan": {
+      "A": "NPWP saja",
+      "B": "Nomor Induk Berusaha (NIB) melalui OSS",
+      "C": "izin mendirikan bangunan",
+      "D": "Surat Izin Usaha Perdagangan (SIUP) konvensional"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "NIB diterbitkan melalui sistem OSS sebagai identitas legal bagi pelaku usaha, termasuk usaha digital[cite: 258]."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Analisis yang digunakan untuk mengevaluasi faktor internal (kekuatan, kelemahan) dan eksternal (peluang, ancaman) dalam business plan digital adalah...",
+    "pilihan": {
+      "A": "analisis SWOT",
+      "B": "analisis PESTEL",
+      "C": "business model canvas",
+      "D": "analisis arus kas"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Analisis SWOT mencakup kekuatan (Strengths), kelemahan (Weaknesses), peluang (Opportunities), dan ancaman (Threats)[cite: 266]."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Strategi pertumbuhan bisnis digital yang berfokus pada eksperimen cepat dan pemasaran kreatif untuk mendapatkan banyak pengguna dalam waktu singkat disebut...",
+    "pilihan": {
+      "A": "digital marketing",
+      "B": "growth hacking",
+      "C": "pivot",
+      "D": "scalability"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Growth hacking adalah strategi pertumbuhan yang mengutamakan eksperimen cepat, murah, dan kreatif untuk meningkatkan basis pengguna[cite: 274]."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Dalam simulasi pitching bisnis, dokumen visual yang berisi ringkasan bisnis untuk menarik minat investor disebut...",
+    "pilihan": {
+      "A": "business plan",
+      "B": "pitch deck",
+      "C": "proposal keuangan",
+      "D": "laporan tahunan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Pitch deck adalah presentasi singkat berisi informasi kunci bisnis yang digunakan untuk meyakinkan calon investor[cite: 282]."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Apa yang membedakan wirausaha konvensional dengan wirausaha digital dalam konteks penjualan?",
+    "pilihan": {
+      "A": "Wirausaha digital memanfaatkan platform online untuk menjangkau pasar lebih luas",
+      "B": "Wirausaha konvensional selalu lebih menguntungkan",
+      "C": "Wirausaha digital tidak memerlukan modal",
+      "D": "Wirausaha konvensional tidak menggunakan teknologi sama sekali"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Wirausaha digital memanfaatkan platform online seperti e-commerce dan media sosial untuk menjual produk, sedangkan wirausaha konvensional umumnya mengandalkan toko fisik[cite: 286]."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Dalam kerangka Business Model Canvas, komponen apa yang menggambarkan cara perusahaan menghasilkan pendapatan dari setiap segmen pelanggan?",
+    "pilihan": {
+      "A": "Segmentasi Pelanggan",
+      "B": "Saluran Distribusi Digital",
+      "C": "Sumber Pendapatan",
+      "D": "Struktur Biaya"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Sumber pendapatan (Revenue Streams) dalam BMC menggambarkan bagaimana perusahaan memperoleh pendapatan, misalnya melalui penjualan langsung, langganan, atau iklan[cite: 289]."
+  },
+  {
+    "nomor": 37,
+    "nomor": 38,
+    "pertanyaan": "Dalam growth mindset, seorang wirausaha akan cenderung...",
+    "pilihan": {
+      "A": "Menolak kritik",
+      "B": "Menghindari kegagalan",
+      "C": "Melihat tantangan sebagai kesempatan untuk belajar",
+      "D": "Mengandalkan bakat alami"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Growth mindset mendorong wirausaha untuk belajar dari kegagalan, terbuka terhadap kritik, dan terus beradaptasi[cite: 291]."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Pemasaran digital yang bertujuan meningkatkan peringkat situs web di hasil pencarian organik disebut…",
+    "pilihan": {
+      "A": "Search Engine Optimization (SEO)",
+      "B": "Search Engine Marketing (SEM)",
+      "C": "Content Marketing",
+      "D": "Influencer Marketing"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "SEO adalah strategi untuk meningkatkan visibilitas situs web secara organik di mesin pencari seperti Google[cite: 293]."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Platform media sosial apa yang paling tepat untuk memasarkan produk fesyen dengan konten visual seperti foto dan video pendek?",
+    "pilihan": {
+      "A": "LinkedIn",
+      "B": "Instagram dan TikTok",
+      "C": "X (Twitter)",
+      "D": "Pinterest"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Instagram dan TikTok sangat cocok untuk konten visual dan video pendek yang menarik minat target pasar produk fesyen[cite: 296]."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Sumber pendanaan yang melibatkan penggalangan dana dari banyak orang secara online disebut...",
+    "pilihan": {
+      "A": "Bootstrap",
+      "B": "Pinjaman bank",
+      "C": "Crowdfunding",
+      "D": "Angel investor"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Crowdfunding adalah penggalangan dana dari banyak orang, biasanya melalui platform online seperti Kickstarter atau Kitabisa[cite: 299]."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Bentuk badan usaha yang paling sederhana dan cocok untuk usaha perseorangan tanpa modal besar adalah…",
+    "pilihan": {
+      "A": "Perseroan Terbatas (PT)",
+      "B": "Commanditaire Vennootschap (CV)",
+      "C": "Usaha Perseorangan",
+      "D": "Firma"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Usaha perseorangan didirikan oleh satu orang, mudah diurus, dan tidak memerlukan modal besar, cocok untuk usaha rintisan[cite: 301]."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Dalam business plan, komponen yang digunakan untuk menganalisis kekuatan, kelemahan, peluang, dan ancaman disebut…",
+    "pilihan": {
+      "A": "Analisis SWOT",
+      "B": "Proyeksi Keuangan",
+      "C": "Strategi Go-To-Market",
+      "D": "Break Even Point"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Analisis SWOT (Strengths, Weaknesses, Opportunities, Threats) adalah alat strategis untuk mengevaluasi posisi bisnis[cite: 303]."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Mengelola komunitas online dengan tujuan membangun loyalitas pelanggan adalah fungsi dari…",
+    "pilihan": {
+      "A": "Content Marketing",
+      "B": "Influencer Marketing",
+      "C": "Community Management",
+      "D": "Email Marketing"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Community management berfokus pada interaksi dan keterlibatan anggota komunitas untuk memperkuat hubungan merek dengan pelanggan[cite: 306]."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Dalam prinsip desain konten pembelajaran digital, media yang paling interaktif untuk menjelaskan proses kompleks adalah…",
+    "pilihan": {
+      "A": "Teks panjang",
+      "B": "Video animasi",
+      "C": "Gambar statis",
+      "D": "Audio saja"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Video animasi dapat menyajikan informasi kompleks dengan cara visual dinamis, meningkatkan pemahaman dan retensi[cite: 308]."
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Peraturan di Indonesia yang menyederhanakan perizinan usaha melalui sistem elektronik adalah…",
+    "pilihan": {
+      "A": "Undang-Undang Informasi dan Transaksi Elektronik (UU ITE)",
+      "B": "Online Single Submission (OSS)",
+      "C": "Peraturan Menteri Koperasi",
+      "D": "Undang-Undang Perpajakan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Sistem OSS menyederhanakan perizinan berusaha melalui mekanisme elektronik[cite: 309, 310]."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Faktor penting untuk sukses saat melakukan ekspansi bisnis digital ke pasar global adalah…",
+    "pilihan": {
+      "A": "Menggunakan satu bahasa untuk semua negara",
+      "B": "Menawarkan produk dengan bahasa dan mata uang lokal",
+      "C": "Hanya menjual produk tanpa menyesuaikan budaya",
+      "D": "Mengabaikan perbedaan budaya"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Untuk ekspansi global, adaptasi terhadap preferensi lokal seperti bahasa, mata uang, dan budaya sangat penting untuk sukses[cite: 312]."
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Setelah melakukan uji coba pasar dan pengumpulan umpan balik, langkah selanjutnya dalam pengembangan produk digital adalah…",
+    "pilihan": {
+      "A": "Melakukan iterasi berdasarkan data pengguna",
+      "B": "Menghentikan proyek",
+      "C": "Mengabaikan umpan balik",
+      "D": "Langsung meluncurkan produk akhir"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Iterasi berdasarkan data dan umpan balik pengguna memungkinkan perbaikan produk agar lebih sesuai dengan kebutuhan pasar[cite: 314]."
+  }
+]

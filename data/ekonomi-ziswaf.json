@@ -1,0 +1,518 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Zakat termasuk dalam rukun Islam yang ke berapa?",
+    "pilihan": {
+      "A": "Rukun Islam ke-2",
+      "B": "Rukun Islam ke-5",
+      "C": "Rukun Islam ke-4",
+      "D": "Rukun Islam ke-3"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Zakat merupakan rukun Islam yang ketiga setelah syahadat dan salat."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Hukum infaq bagi seorang muslim pada dasarnya adalah...",
+    "pilihan": {
+      "A": "Wajib",
+      "B": "Sunnah",
+      "C": "Haram",
+      "D": "Mubah"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Infaq hukumnya sunnah, berbeda dengan zakat yang wajib bagi yang memenuhi syarat."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Dimensi sosial zakat tercermin dalam fungsinya untuk...",
+    "pilihan": {
+      "A": "Meningkatkan ibadah pribadi",
+      "B": "Membersihkan harta dari hak orang lain",
+      "C": "Memperkaya mustahik",
+      "D": "Membangun infrastruktur negara"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Salah satu dimensi sosial zakat adalah membersihkan harta dengan memberikan hak fakir miskin."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Peran zakat dalam pembangunan peradaban Islam antara lain adalah...",
+    "pilihan": {
+      "A": "Menumpuk kekayaan pada segelintir orang",
+      "B": "Menciptakan kesenjangan sosial",
+      "C": "Mengentaskan kemiskinan dan meningkatkan kesejahteraan",
+      "D": "Hanya bersifat seremonial"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Zakat berperan mengentaskan kemiskinan dan meningkatkan kesejahteraan masyarakat Muslim."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Salah satu peran zakat dalam perekonomian adalah sebagai instrumen...",
+    "pilihan": {
+      "A": "Spekulatif",
+      "B": "Moneter",
+      "C": "Komersial",
+      "D": "Fiskal"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Zakat berperan sebagai instrumen fiskal dalam ekonomi Islam untuk redistribusi kekayaan."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Wakaf dalam konteks perekonomian berfungsi untuk...",
+    "pilihan": {
+      "A": "Kepentingan umum secara berkelanjutan",
+      "B": "Keuntungan pribadi",
+      "C": "Peningkatan ekspor",
+      "D": "Stabilisasi harga"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Wakaf adalah aset yang diperuntukkan bagi kepentingan umum secara berkelanjutan."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Negara yang dikenal sebagai pelopor wakaf produktif di era modern adalah...",
+    "pilihan": {
+      "A": "Arab Saudi",
+      "B": "Indonesia",
+      "C": "Mesir",
+      "D": "Turki"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Turki dianggap sebagai pelopor wakaf produktif modern dengan model pengelolaan yang profesional."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Potensi wakaf produktif di Indonesia sangat besar karena...",
+    "pilihan": {
+      "A": "Aset wakaf tanah yang luas",
+      "B": "Jumlah penduduk yang sedikit",
+      "C": "Tingkat inflasi yang rendah",
+      "D": "Banyaknya investor asing"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Indonesia memiliki potensi wakaf produktif yang besar dari segi luas tanah wakaf yang dimiliki."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Dasar hukum wakaf uang di Indonesia merujuk pada...",
+    "pilihan": {
+      "A": "UU No. 38 Tahun 1999",
+      "B": "UU No. 23 Tahun 2011",
+      "C": "UU No. 41 Tahun 2004",
+      "D": "UU No. 21 Tahun 2008"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Dasar hukum wakaf uang di Indonesia adalah UU No. 41 Tahun 2004 tentang Wakaf."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Unsur wakaf (wakif) adalah...",
+    "pilihan": {
+      "A": "Orang yang menerima wakaf",
+      "B": "Nazir yang mengelola wakaf",
+      "C": "Orang yang memberikan harta wakaf",
+      "D": "Saksi dalam akad wakaf"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Wakif adalah pihak yang mewakafkan harta bendanya."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Pejabat Pembuat Akta Ikrar Wakaf (PPAIW) bertugas membuat...",
+    "pilihan": {
+      "A": "Akta Ikrar Wakaf",
+      "B": "Akta hibah",
+      "C": "Akta jual beli",
+      "D": "Akta waris"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "PPAIW berwenang membuat Akta Ikrar Wakaf sebagai dokumen resmi perwakafan."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Tata cara pelaksanaan wakaf uang diatur secara khusus oleh...",
+    "pilihan": {
+      "A": "Badan Wakaf Indonesia",
+      "B": "Bank Indonesia",
+      "C": "Menteri Keuangan",
+      "D": "Otoritas Jasa Keuangan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Badan Wakaf Indonesia (BWI) mengatur tata cara pelaksanaan wakaf uang."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Istibdal dalam hukum fikih berarti...",
+    "pilihan": {
+      "A": "Pembagian harta wakaf",
+      "B": "Penggantian atau penjualan harta wakaf",
+      "C": "Penghapusan status wakaf",
+      "D": "Penggabungan dua harta wakaf"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Istibdal adalah proses penggantian atau penjualan harta wakaf dengan harta lain yang sepadan."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Menurut peraturan perundang-undangan di Indonesia, istibdal wakaf hanya dapat dilakukan dengan izin...",
+    "pilihan": {
+      "A": "Menteri Keuangan",
+      "B": "Kementerian Agama",
+      "C": "Bupati/Wali Kota",
+      "D": "Majelis Ulama Indonesia"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Izin istibdal wakaf menurut peraturan perundang-undangan diberikan oleh Menteri Agama."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Manajemen pengelolaan wakaf yang baik adalah yang menerapkan prinsip...",
+    "pilihan": {
+      "A": "Kekakuan dan otoritas tunggal",
+      "B": "Kerahasiaan dan monopoli",
+      "C": "Transparansi dan akuntabilitas",
+      "D": "Keuntungan maksimal tanpa aturan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Prinsip transparansi dan akuntabilitas sangat penting dalam manajemen wakaf untuk menjaga amanah."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Model pembiayaan wakaf produktif dapat dilakukan melalui skema...",
+    "pilihan": {
+      "A": "Sukuk",
+      "B": "Utang pribadi",
+      "C": "Pinjaman riba",
+      "D": "Dana talangan dengan bunga"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Sukuk sebagai instrumen keuangan syariah dapat digunakan untuk membiayai proyek wakaf produktif."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Sistem dan kelembagaan zakat di Indonesia diatur dalam...",
+    "pilihan": {
+      "A": "UU No. 38 Tahun 1999",
+      "B": "UU No. 41 Tahun 2004",
+      "C": "UU No. 21 Tahun 2008",
+      "D": "UU No. 23 Tahun 2011"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Undang-Undang Nomor 23 Tahun 2011 adalah dasar hukum pengelolaan zakat di Indonesia."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Zakat termasuk dalam rukun Islam yang ke berapa?",
+    "pilihan": {
+      "A": "Rukun ke-2",
+      "B": "Rukun ke-3",
+      "C": "Rukun ke-5",
+      "D": "Rukun ke-4"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Zakat merupakan rukun Islam yang keempat setelah puasa Ramadan."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Salah satu hikmah disyariatkannya infaq dan sedekah adalah...",
+    "pilihan": {
+      "A": "Menambah harta benda",
+      "B": "Membersihkan harta dan jiwa",
+      "C": "Meningkatkan status sosial",
+      "D": "Menghindari kewajiban zakat"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Infaq dan sedekah berfungsi membersihkan harta dari hak orang lain serta menyucikan jiwa dari sifat kikir."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Filosofi zakat dalam Islam menekankan pada...",
+    "pilihan": {
+      "A": "Hubungan vertikal antara hamba dengan Allah semata",
+      "B": "Penghapusan harta orang kaya",
+      "C": "Peningkatan kekayaan individu secara maksimal",
+      "D": "Keseimbangan antara aspek spiritual dan sosial ekonomi"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Zakat memiliki dimensi spiritual dan sosial ekonomi yang seimbang, tidak hanya hubungan vertikal."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Pada masa Khalifah Umar bin Abdul Aziz, zakat berperan dalam...",
+    "pilihan": {
+      "A": "Mensejahterakan rakyat hingga tidak ada mustahik",
+      "B": "Membangun perpustakaan",
+      "C": "Memperkuat militer",
+      "D": "Membangun istana"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Pada masa kepemimpinannya, pengelolaan zakat berhasil mencapai kesejahteraan sehingga tidak ditemukan lagi mustahik."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Dalam ekonomi Islam, zakat berfungsi sebagai alat...",
+    "pilihan": {
+      "A": "Utang negara",
+      "B": "Akumulasi modal bagi individu",
+      "C": "Spekulasi pasar",
+      "D": "Distribusi kekayaan dan mengurangi kesenjangan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Zakat berfungsi mendistribusikan kembali kekayaan dari muzaki kepada mustahik sehingga mengurangi kesenjangan ekonomi."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Wakaf produktif di Indonesia memiliki potensi besar karena...",
+    "pilihan": {
+      "A": "Tanah wakaf yang luas dan belum dikelola maksimal",
+      "B": "Jumlah penduduk miskin yang sedikit",
+      "C": "Suku bunga tinggi",
+      "D": "Kurangnya regulasi"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Indonesia memiliki tanah wakaf yang luas, namun sebagian besar belum dikelola secara produktif sehingga potensinya besar."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Salah satu contoh wakaf produktif yang berhasil di Indonesia adalah...",
+    "pilihan": {
+      "A": "Wakaf makam",
+      "B": "Wakaf masjid saja",
+      "C": "Wakaf lahan pertanian yang dikelola untuk hasil panen",
+      "D": "Wakaf kitab"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Wakaf lahan pertanian yang dikelola secara produktif dapat menghasilkan nilai ekonomi berkelanjutan."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Wakaf uang dalam sejarah Islam pertama kali dikenal pada masa...",
+    "pilihan": {
+      "A": "Abad ke-15",
+      "B": "Abad ke-17",
+      "C": "Abad ke-16",
+      "D": "Abad ke-20"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Praktik wakaf uang mulai dikenal luas pada abad ke-16 di Kesultanan Utsmaniyah."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Unsur wakaf uang yang sah terdiri dari...",
+    "pilihan": {
+      "A": "Wakif, mauquf, mauquf alaih, shighat, dan nadzir",
+      "B": "Wakif, mauquf alaih, dan saksi",
+      "C": "Wakif, mauquf, dan nadzir",
+      "D": "Wakif, harta, dan pemerintah"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Unsur wakaf uang meliputi wakif, harta yang diwakafkan, tujuan wakaf, pernyataan wakaf, dan nadzir."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Pejabat Pembuat Akta Ikrar Wakaf (PPAIW) berwenang untuk...",
+    "pilihan": {
+      "A": "Menjual harta wakaf",
+      "B": "Menentukan nadzir",
+      "C": "Membuat akta ikrar wakaf dan mendaftarkannya",
+      "D": "Mengelola dana wakaf"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "PPAIW bertugas membuat akta ikrar wakaf dan mendaftarkan harta wakaf ke lembaga terkait."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Tata cara pelaksanaan wakaf uang di Indonesia diatur oleh...",
+    "pilihan": {
+      "A": "Peraturan Presiden",
+      "B": "Undang-Undang Dasar 1945",
+      "C": "Peraturan Pemerintah dan fatwa DSN-MUI",
+      "D": "Peraturan Daerah"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Pelaksanaan wakaf uang merujuk pada Peraturan Pemerintah dan Fatwa Dewan Syariah Nasional Majelis Ulama Indonesia."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Menurut pendapat ulama fikih, istibdal wakaf diperbolehkan jika...",
+    "pilihan": {
+      "A": "Nadzir ingin menjualnya untuk kepentingan pribadi",
+      "B": "Harta wakaf sudah tidak produktif dan diganti dengan yang lebih bermanfaat",
+      "C": "Ahli waris wakif menghendaki",
+      "D": "Harta wakaf rusak ringan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Istibdal wakaf diizinkan ketika harta wakaf tidak lagi produktif dan diganti dengan harta lain yang lebih bermanfaat."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Menurut peraturan perundang-undangan di Indonesia, istibdal wakaf harus mendapat izin dari...",
+    "pilihan": {
+      "A": "Menteri Agama",
+      "B": "Kepala Desa",
+      "C": "Camat",
+      "D": "Badan Wakaf Indonesia (BWI)"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Berdasarkan peraturan perundang-undangan, izin istibdal wakaf diberikan oleh Badan Wakaf Indonesia."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Manajemen pengelolaan wakaf yang baik mencakup aspek...",
+    "pilihan": {
+      "A": "Hanya pengumpulan dana",
+      "B": "Perencanaan, pengorganisasian, pelaksanaan, dan pengawasan",
+      "C": "Pemasaran dan promosi",
+      "D": "Penjualan aset"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Manajemen wakaf meliputi perencanaan, pengorganisasian, pelaksanaan, dan pengawasan agar tujuan tercapai."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Model pembiayaan wakaf produktif yang melibatkan kerjasama dengan pihak swasta disebut...",
+    "pilihan": {
+      "A": "Wakaf tunai",
+      "B": "Wakaf korporasi",
+      "C": "Wakaf saham",
+      "D": "Wakaf musytarak"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Wakaf korporasi merupakan kerjasama wakaf dengan perusahaan swasta untuk pembiayaan proyek produktif."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Tata kelola zakat yang baik (good governance) mensyaratkan adanya...",
+    "pilihan": {
+      "A": "Transparansi, akuntabilitas, dan profesionalisme",
+      "B": "Sentralisasi kekuasaan",
+      "C": "Pengelolaan tertutup",
+      "D": "Keuntungan pribadi nadzir"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Tata kelola zakat yang baik memerlukan transparansi, akuntabilitas, dan profesionalisme pengelola."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Sistem kelembagaan zakat di Indonesia melibatkan...",
+    "pilihan": {
+      "A": "BAZNAS, LAZ, dan Unit Pengumpul Zakat (UPZ)",
+      "B": "Hanya Lembaga Amil Zakat (LAZ)",
+      "C": "Hanya Badan Amil Zakat Nasional (BAZNAS)",
+      "D": "Pemerintah daerah saja"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Kelembagaan zakat di Indonesia terdiri dari BAZNAS, LAZ, dan UPZ yang bekerja secara terpadu."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Dalam konteks fikih zakat, salah satu syarat wajib zakat adalah harta tersebut harus mencapai nisab. Apabila seseorang memiliki 100 gram emas (nisab emas adalah 85 gram) dan telah dimiliki selama satu tahun, maka harta tersebut wajib dizakati. Berdasarkan kondisi tersebut, berapa gram emas yang harus dikeluarkan sebagai zakat?",
+    "pilihan": {
+      "A": "2,5 gram",
+      "B": "5 gram",
+      "C": "1,25 gram",
+      "D": "10 gram"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Zakat emas adalah 2,5% dari total kepemilikan emas yang telah mencapai nisab dan haul. 2,5% dari 100 gram adalah 2,5 gram."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Dalam fikih infaq dan sedekah, perbedaan mendasar antara infaq wajib dan sedekah sunnah adalah?",
+    "pilihan": {
+      "A": "Infaq wajib dikeluarkan dalam bentuk uang, sedangkan sedekah sunnah hanya dalam bentuk barang",
+      "B": "Infaq wajib memiliki nisab, sedangkan sedekah sunnah tidak memiliki nisab",
+      "C": "Infaq wajib hukumnya harus dikeluarkan pada waktu tertentu, sedangkan sedekah sunnah tidak terikat waktu",
+      "D": "Infaq wajib didistribusikan hanya kepada fakir miskin, sedangkan sedekah sunnah untuk semua golongan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Infaq wajib (seperti zakat atau nadzar) memiliki ketentuan waktu pelaksanaan yang ditetapkan. Sedekah sunnah bersifat sukarela dan dapat dilakukan kapan saja tanpa batasan waktu tertentu."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Filosofi zakat dalam Islam mengandung dimensi sosial yang kuat. Salah satu tujuan utama dari dimensi sosial zakat adalah?",
+    "pilihan": {
+      "A": "Menambah kekayaan mustahik agar menjadi muzaki",
+      "B": "Memperkuat struktur sosial dengan mengurangi kesenjangan ekonomi",
+      "C": "Menggantikan sistem perpajakan negara",
+      "D": "Membangun lembaga keuangan mikro syariah"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Filosofi sosial zakat bertujuan untuk mengurangi kesenjangan ekonomi antara muzaki dan mustahik, menciptakan keseimbangan sosial dan solidaritas dalam masyarakat."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Pada masa keemasan peradaban Islam, zakat memiliki peran strategis dalam pembangunan peradaban, terutama di bidang?",
+    "pilihan": {
+      "A": "Pendidikan dan kesejahteraan sosial",
+      "B": "Militer dan pertahanan negara",
+      "C": "Perdagangan internasional dan diplomasi",
+      "D": "Seni dan arsitektur"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Zakat pada peradaban Islam klasik digunakan untuk membiayai lembaga pendidikan dan program kesejahteraan sosial, yang mendorong kemajuan ilmu pengetahuan dan kualitas hidup masyarakat."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Pengembangan wakaf produktif di Indonesia terkendala oleh beberapa faktor. Faktor utama yang sering menjadi hambatan adalah?",
+    "pilihan": {
+      "A": "Tingkat literasi keuangan syariah yang masih rendah",
+      "B": "Kurangnya minat masyarakat untuk berwakaf karena imbalan rendah",
+      "C": "Keterbatasan jumlah tanah wakaf yang tersertifikasi",
+      "D": "Konflik internal di antara nazir wakaf"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Hambatan utama pengembangan wakaf produktif adalah status tanah wakaf yang belum tersertifikasi secara resmi, yang membuat pengelolaan secara legal sulit dilakukan."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Administrasi wakaf yang baik mencakup pencatatan harta benda wakaf. Pejabat yang berwenang membuat Akta Ikrar Wakaf (AIW) adalah?",
+    "pilihan": {
+      "A": "Kepala Kantor Urusan Agama (KUA) Kecamatan",
+      "B": "Pejabat Pembuat Akta Ikrar Wakaf (PPAIW)",
+      "C": "Notaris yang beragama Islam",
+      "D": "Camat setempat"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "PPAIW adalah pejabat yang secara khusus ditunjuk oleh peraturan perundang-undangan untuk membuat Akta Ikrar Wakaf, berdasarkan data dari Kepala KUA."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Tata cara pelaksanaan wakaf uang mewajibkan bahwa wakif atau pihak yang mewakilkan harus menyerahkan uang wakaf kepada?",
+    "pilihan": {
+      "A": "Badan Amil Zakat Nasional (BAZNAS)",
+      "B": "Nazir perorangan yang ditunjuk",
+      "C": "Badan Wakaf Indonesia (BWI) langsung",
+      "D": "Lembaga Keuangan Syariah Penerima Wakaf Uang (LKS-PWU)"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Regulasi wakaf uang menetapkan bahwa penyerahan uang wakaf harus melalui LKS-PWU yang telah ditunjuk oleh BWI."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Undang-undang Wakaf memberikan kewenangan kepada lembaga mana untuk memberikan izin pelaksanaan istibdal wakaf?",
+    "pilihan": {
+      "A": "Kementerian Agama melalui Kantor Wilayah setempat",
+      "B": "Majelis Ulama Indonesia (MUI)",
+      "C": "Badan Wakaf Indonesia (BWI)",
+      "D": "Kepala Kantor Urusan Agama (KUA) setempat"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Undang-undang Wakaf memberikan kewenangan kepada BWI untuk memberikan izin pelaksanaan istibdal wakaf untuk memastikan sesuai dengan ketentuan syariah."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Manajemen pengelolaan wakaf yang efektif memerlukan prinsip transparansi. Indikator utama dari transparansi dalam pengelolaan wakaf adalah?",
+    "pilihan": {
+      "A": "Penggunaan dana wakaf hanya untuk proyek infrastruktur fisik",
+      "B": "Publikasi laporan keuangan dan program secara berkala kepada publik",
+      "C": "Nazir berasal dari keluarga wakif agar amanah",
+      "D": "Biaya operasional nazir ditanggung oleh pemerintah"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Transparansi menuntut nazir untuk membuka akses informasi kepada publik, terutama laporan keuangan dan realisasi program, untuk membangun kepercayaan."
+  }
+]

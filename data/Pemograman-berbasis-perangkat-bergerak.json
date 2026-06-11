@@ -1,0 +1,674 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Apa yang dimaksud dengan Hybrid App dalam pengembangan aplikasi perangkat bergerak...",
+    "pilihan": {
+      "A": "Aplikasi yang hanya berjalan di platform Android",
+      "B": "Aplikasi yang dikembangkan dengan bahasa pemrograman Swift",
+      "C": "Aplikasi yang menggabungkan kode native dan web menggunakan WebView",
+      "D": "Aplikasi yang hanya menggunakan komponen native tanpa web"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Hybrid App adalah aplikasi yang menggabungkan kode native dengan teknologi web melalui WebView sehingga dapat berjalan di berbagai platform."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Fungsi utama dari Ionic Framework dalam pengembangan aplikasi mobile adalah...",
+    "pilihan": {
+      "A": "Menyediakan backend server untuk aplikasi",
+      "B": "Mengelola database lokal pada perangkat",
+      "C": "Mengkompilasi kode menjadi bahasa native secara langsung",
+      "D": "Menyediakan komponen UI berbasis web yang dapat digunakan dengan framework frontend"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Ionic Framework menyediakan komponen UI berbasis web yang siap pakai dan dapat diintegrasikan dengan framework frontend seperti Vue."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Salah satu kelebihan utama dari Hybrid App dibandingkan aplikasi native adalah...",
+    "pilihan": {
+      "A": "Performa lebih cepat dalam segala kondisi",
+      "B": "Dapat dikembangkan dengan satu basis kode untuk berbagai platform",
+      "C": "Memiliki akses penuh ke semua API perangkat tanpa batasan",
+      "D": "Tidak memerlukan WebView dalam eksekusinya"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Hybrid App memungkinkan pengembangan dengan satu basis kode yang dapat digunakan di platform Android dan iOS."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Dalam konteks lingkungan pengembangan aplikasi perangkat bergerak, peran WebView adalah...",
+    "pilihan": {
+      "A": "Menyediakan antarmuka untuk menjalankan kode HTML, CSS, dan JavaScript",
+      "B": "Mengatur jaringan komunikasi antar perangkat",
+      "C": "Mengelola siklus hidup aplikasi native",
+      "D": "Mengkompilasi kode TypeScript menjadi JavaScript"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "WebView adalah komponen yang memungkinkan aplikasi native menjalankan konten web seperti HTML, CSS, dan JavaScript."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Dalam TypeScript, tipe data yang dapat digunakan untuk variabel yang nilainya bisa berupa angka atau string adalah...",
+    "pilihan": {
+      "A": "number",
+      "B": "string",
+      "C": "any",
+      "D": "boolean"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Tipe any memungkinkan variabel menyimpan nilai dari tipe apa pun termasuk number dan string."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Fungsi dari deklarasi interface dalam TypeScript adalah...",
+    "pilihan": {
+      "A": "Membuat variabel global",
+      "B": "Menginisialisasi array",
+      "C": "Mendefinisikan kontrak atau struktur objek",
+      "D": "Mengubah tipe data secara otomatis"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Interface digunakan untuk mendefinisikan struktur atau kontrak yang harus dipenuhi oleh suatu objek."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Perbedaan utama antara tipe data array dan tuple dalam TypeScript adalah...",
+    "pilihan": {
+      "A": "Tuple memiliki tipe data yang sudah ditentukan untuk setiap elemen",
+      "B": "Array memiliki panjang tetap",
+      "C": "Tuple hanya bisa berisi angka",
+      "D": "Array tidak bisa menyimpan string"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Tuple memiliki tipe data yang ditentukan untuk setiap elemen pada posisi tertentu, sementara array memiliki tipe data yang seragam."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Contoh deklarasi variabel dengan tipe data union yang benar dalam TypeScript adalah...",
+    "pilihan": {
+      "A": "let x: number;",
+      "B": "let x: number | string;",
+      "C": "let x: number[];",
+      "D": "let x: [number, string];"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Union tipe menggunakan operator | untuk menggabungkan dua tipe atau lebih, misalnya number | string."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Dalam TypeScript, fungsi yang tidak mengembalikan nilai memiliki tipe pengembalian...",
+    "pilihan": {
+      "A": "undefined",
+      "B": "void",
+      "C": "null",
+      "D": "never"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Fungsi yang tidak mengembalikan nilai menggunakan tipe void sebagai tipe pengembaliannya."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Apa kegunaan dari dekorator (decorator) dalam TypeScript...",
+    "pilihan": {
+      "A": "Mengubah tipe data variabel",
+      "B": "Mendeklarasikan variabel global",
+      "C": "Mengimpor modul dari file lain",
+      "D": "Menambahkan metadata atau fungsionalitas ekstra pada kelas dan anggota kelas"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Dekorator memungkinkan penambahan metadata dan fungsionalitas pada kelas, metode, atau properti."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Dalam TypeScript, tipe generics digunakan untuk...",
+    "pilihan": {
+      "A": "Membuat komponen yang dapat bekerja dengan berbagai tipe data",
+      "B": "Mendeklarasikan variabel dengan tipe tetap",
+      "C": "Mengubah tipe data saat runtime",
+      "D": "Membatasi penggunaan tipe data tertentu"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Generics memungkinkan pembuatan komponen yang dapat digunakan dengan berbagai tipe data tanpa mengorbankan keamanan tipe."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Fungsi dari kata kunci 'readonly' dalam TypeScript adalah...",
+    "pilihan": {
+      "A": "Mengizinkan properti diubah kapan saja",
+      "B": "Mendeklarasikan properti sebagai publik",
+      "C": "Membuat properti tidak dapat diubah setelah inisialisasi",
+      "D": "Make properti bersifat statis"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Readonly memastikan bahwa properti hanya dapat diberikan nilai saat inisialisasi dan tidak dapat diubah setelahnya."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Dalam Vue, direktif yang digunakan untuk mengikat data ke atribut HTML adalah...",
+    "pilihan": {
+      "A": "v-for",
+      "B": "v-model",
+      "C": "v-if",
+      "D": "v-bind"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "v-bind digunakan untuk mengikat data ke atribut elemen HTML secara dinamis."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Fungsi dari properti 'computed' dalam Vue adalah...",
+    "pilihan": {
+      "A": "Menyimpan data statis",
+      "B": "Mengelola event listener",
+      "C": "Mendefinisikan metode yang dapat dipanggil",
+      "D": "Menghitung nilai baru berdasarkan data reaktif yang dapat di-cache"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Properti computed menghitung nilai yang bergantung pada data reaktif dan hasilnya di-cache hingga dependensi berubah."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Siklus hidup komponen Vue yang dijalankan setelah komponen di-mount adalah...",
+    "pilihan": {
+      "A": "created",
+      "B": "mounted",
+      "C": "updated",
+      "D": "beforeDestroy"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Hook mounted dieksekusi setelah komponen berhasil dipasang ke DOM."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Direktif v-if dan v-show dalam Vue memiliki perbedaan pada...",
+    "pilihan": {
+      "A": "v-if menghapus dan membuat ulang elemen, sedangkan v-show hanya mengubah visibilitas CSS",
+      "B": "v-show menghapus elemen dari DOM",
+      "C": "v-if hanya bekerja pada elemen input",
+      "D": "v-show lebih lambat daripada v-if"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "v-if menghapus atau menambahkan elemen dari DOM, sementara v-show hanya mengubah properti display CSS."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Dalam Vue lanjutan, fungsi dari provide/inject adalah...",
+    "pilihan": {
+      "A": "Menyediakan data dari komponen induk ke komponen turunan tanpa props",
+      "B": "Mengelola state global aplikasi",
+      "C": "Mendefinisikan route aplikasi",
+      "D": "Mengelola event bus"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "provide/inject memungkinkan komponen induk menyediakan data yang dapat diinjeksi ke komponen turunan di kedalaman mana pun."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Dalam Vue, direktif yang digunakan untuk mengikat data ke atribut HTML adalah...",
+    "pilihan": {
+      "A": "v-for",
+      "B": "v-if",
+      "C": "v-bind",
+      "D": "v-model"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "v-bind digunakan untuk mengikat data ke atribut HTML seperti src atau href."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Komponen dalam Vue dapat menerima data dari komponen induk melalui properti yang disebut...",
+    "pilihan": {
+      "A": "refs",
+      "B": "props",
+      "C": "events",
+      "D": "slots"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Props adalah mekanisme untuk mengirim data dari komponen induk ke komponen anak."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Ketika menggunakan v-for, Vue memerlukan atribut kunci unik yang disebut...",
+    "pilihan": {
+      "A": "id",
+      "B": "key",
+      "C": "ref",
+      "D": "index"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Atribut key diperlukan oleh Vue untuk melacak perubahan pada elemen yang di-loop."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Siklus hidup komponen Vue yang dipanggil setelah data dan template dirender pertama kali adalah...",
+    "pilihan": {
+      "A": "mounted",
+      "B": "created",
+      "C": "updated",
+      "D": "beforeDestroy"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Mounted dipanggil setelah komponen selesai dirender dan DOM tersedia."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Dalam Vue computed properties, nilai yang dihasilkan akan di-cache berdasarkan dependensi reaktif sehingga...",
+    "pilihan": {
+      "A": "selalu dihitung ulang setiap kali ada perubahan di komponen",
+      "B": "hanya dihitung ulang jika dependensi berubah",
+      "C": "tidak pernah di-cache dan lambat",
+      "D": "dihitung ulang setiap detik"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Computed properties hanya dievaluasi ulang ketika dependensi yang digunakan berubah."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Watcher di Vue digunakan untuk...",
+    "pilihan": {
+      "A": "mendeklarasikan data reaktif",
+      "B": "mengikat event handler",
+      "C": "menjalankan fungsi saat properti tertentu berubah",
+      "D": "membuat template dinamis"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Watcher memungkinkan kita menjalankan kode sebagai respons terhadap perubahan properti data."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Alih-alih menggunakan v-if and v-for secara bersamaan pada elemen yang sama, praktik terbaik adalah...",
+    "pilihan": {
+      "A": "menggunakan v-if di luar elemen",
+      "B": "menambahkan v-else",
+      "C": "menggabungkan v-if dan v-for dalam satu direktif",
+      "D": "menggunakan v-for dengan filter di computed"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Sebaiknya gunakan computed property untuk memfilter data sebelum di-loop dengan v-for."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Dalam membuat aplikasi command line dengan TypeScript, perintah untuk menjalankan file yang sudah dikompilasi adalah...",
+    "pilihan": {
+      "A": "ts-node file.ts",
+      "B": "tsc file.ts",
+      "C": "npm start",
+      "D": "node file.js"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "File TypeScript dikompilasi menjadi file JavaScript, lalu dijalankan dengan node."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Untuk menerima input dari pengguna di aplikasi command line TypeScript, kita menggunakan modul...",
+    "pilihan": {
+      "A": "readline",
+      "B": "path",
+      "C": "fs",
+      "D": "http"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Modul readline menyediakan antarmuka untuk membaca input dari terminal."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Di TypeScript, tipe data yang memungkinkan suatu variabel memiliki nilai number atau string adalah...",
+    "pilihan": {
+      "A": "any",
+      "B": "enum",
+      "C": "tuple",
+      "D": "union"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Union type menggunakan simbol | untuk menggabungkan dua atau lebih tipe."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Fungsi async di TypeScript akan mengembalikan objek bertipe...",
+    "pilihan": {
+      "A": "Promise",
+      "B": "void",
+      "C": "Observable",
+      "D": "Callback"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Fungsi async selalu mengembalikan Promise, meskipun tidak ada return eksplisit."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Untuk membuat permintaan GET ke RESTful API di TypeScript, kita dapat menggunakan fetch, hasilnya berupa...",
+    "pilihan": {
+      "A": "Promise",
+      "B": "JSON",
+      "C": "string",
+      "D": "XML"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "fetch mengembalikan Promise yang mewakili respons HTTP."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Metode HTTP yang digunakan untuk mengupdate data sepenuhnya di RESTful API adalah...",
+    "pilihan": {
+      "A": "GET",
+      "B": "POST",
+      "C": "PUT",
+      "D": "DELETE"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "PUT digunakan untuk mengganti seluruh sumber daya dengan data yang dikirim."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Kode status HTTP 404 menunjukkan bahwa...",
+    "pilihan": {
+      "A": "sumber daya tidak ditemukan",
+      "B": "permintaan berhasil",
+      "C": "server mengalami error internal",
+      "D": "permintaan tidak valid"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "404 Not Found berarti server tidak dapat menemukan sumber daya yang diminta."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Untuk menghindari blocking pada operasi I/O, TypeScript mendukung pola asynchronous menggunakan...",
+    "pilihan": {
+      "A": "forEach",
+      "B": "async/await",
+      "C": "setInterval",
+      "D": "while loop"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "async/await memudahkan penulisan kode asynchronous tanpa callback."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Saat membuat instan aplikasi Vue dengan TypeScript, file konfigurasi utama adalah...",
+    "pilihan": {
+      "A": "package.json",
+      "B": "vue.config.js",
+      "C": "tsconfig.json",
+      "D": "index.html"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "tsconfig.json mengatur opsi kompilasi TypeScript untuk proyek Vue."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Di Vue dengan TypeScript, dekorator @Component digunakan untuk…",
+    "pilihan": {
+      "A": "mengimpor modul",
+      "B": "mendeklarasikan properti reaktif",
+      "C": "membuat mixin",
+      "D": "menandai kelas sebagai komponen Vue"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "@Component dari vue-property-decorator mengubah kelas menjadi komponen Vue."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Perintah untuk membuat proyek Vue baru dengan dukungan TypeScript secara otomatis menggunakan Vite adalah…",
+    "pilihan": {
+      "A": "npm create vue@latest –typescript",
+      "B": "vue create my-app –template typescript",
+      "C": "vite create my-app –typescript",
+      "D": "npm init vue@latest — –typescript"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Perintah 'npm init vue@latest — –typescript' digunakan untuk membuat proyek Vue dengan TypeScript secara otomatis."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Dalam pembuatan instan aplikasi Vue menggunakan TypeScript, file konfigurasi TypeScript yang utama adalah…",
+    "pilihan": {
+      "A": "tsconfig.json",
+      "B": "package.json",
+      "C": "vite.config.ts",
+      "D": "env.d.ts"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "File tsconfig.json merupakan file konfigurasi utama untuk TypeScript dalam proyek Vue."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Langkah pertama yang harus dilakukan untuk menginstal Ionic Framework pada sistem operasi adalah…",
+    "pilihan": {
+      "A": "menginstal Xcode",
+      "B": "menginstal Android Studio",
+      "C": "menginstal Node.js dan npm",
+      "D": "menginstal Visual Studio Code"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Node.js dan npm diperlukan sebagai dasar untuk menginstal Ionic Framework melalui perintah npm."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Perintah yang digunakan untuk menginstal Ionic CLI secara global melalui npm adalah…",
+    "pilihan": {
+      "A": "npm install @ionic/cli",
+      "B": "npm install ionic",
+      "C": "npm install -g ionic",
+      "D": "npm install -g @ionic/cli"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Perintah 'npm install -g @ionic/cli' menginstal Ionic CLI secara global untuk akses di seluruh sistem."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Syarat minimal versi Node.js yang diperlukan untuk menjalankan Ionic Framework adalah…",
+    "pilihan": {
+      "A": "Node.js 12 atau lebih baru",
+      "B": "Node.js 10 atau lebih baru",
+      "C": "Node.js 14 atau lebih baru",
+      "D": "Node.js 16 atau lebih baru"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Ionic Framework membutuhkan Node.js versi 14 atau lebih baru untuk kompatibilitas dan performa optimal."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Alat bantu untuk menjalankan emulator perangkat bergerak saat pengembangan Ionic adalah…",
+    "pilihan": {
+      "A": "Android Studio",
+      "B": "Cordova",
+      "C": "Ionic DevApp",
+      "D": "Capacitor"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Android Studio menyediakan emulator untuk menguji aplikasi Ionic pada platform Android."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Alat bantu untuk menjalankan emulator perangkat bergerak saat pengembangan Ionic adalah…",
+    "pilihan": {
+      "A": "Android Studio",
+      "B": "Cordova",
+      "C": "Ionic DevApp",
+      "D": "Capacitor"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Android Studio menyediakan emulator untuk menguji aplikasi Ionic pada platform Android."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Untuk membuat proyek Ionic berbasis Vue, perintah yang digunakan adalah…",
+    "pilihan": {
+      "A": "npm init ionic –vue",
+      "B": "ionic create myApp –vue",
+      "C": "ionic start myApp tabs –type=vue",
+      "D": "vue create myApp –ionic"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "Perintah 'ionic start myApp tabs –type=vue' membuat proyek Ionic dengan template tabs dan menggunakan Vue."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Template default yang disediakan Ionic untuk memulai proyek berbasis Vue adalah…",
+    "pilihan": {
+      "A": "blank, list, grid",
+      "B": "blank, tabs, sidemenu",
+      "C": "tabs, grid, form",
+      "D": "sidemenu, list, blank"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Ionic menyediakan template blank, tabs, dan sidemenu sebagai pilihan awal proyek."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Setelah menjalankan perintah 'ionic start', folder proyek yang dibuat akan berisi file utama bernama…",
+    "pilihan": {
+      "A": "App.vue",
+      "B": "index.html",
+      "C": "main.ts",
+      "D": "home.vue"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "File main.ts adalah titik masuk utama aplikasi Ionic berbasis Vue."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Untuk menjalankan aplikasi Ionic di browser saat pengembangan, perintah yang digunakan adalah…",
+    "pilihan": {
+      "A": "ionic run",
+      "B": "ionic serve",
+      "C": "npm start",
+      "D": "ionic dev"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Perintah 'ionic serve' menjalankan aplikasi Ionic di browser untuk pengujian cepat."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Dalam struktur direktori proyek Ionic berbasis Vue, folder tempat menyimpan komponen Vue adalah…",
+    "pilihan": {
+      "A": "src/views",
+      "B": "src/components",
+      "C": "src/pages",
+      "D": "src/layouts"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Folder src/components digunakan untuk menyimpan komponen Vue yang dapat digunakan kembali."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Elemen Ionic yang digunakan untuk membuat navigasi tab di bagian bawah layar adalah…",
+    "pilihan": {
+      "A": "ion-menu",
+      "B": "ion-toolbar",
+      "C": "ion-nav",
+      "D": "ion-tab-bar"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Ion-tab-bar adalah komponen untuk membuat navigasi tab pada aplikasi mobile."
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Cara mendaftarkan komponen Ionic ke dalam aplikasi Vue adalah dengan…",
+    "pilihan": {
+      "A": "menulis di package.json",
+      "B": "menambahkan di App.vue",
+      "C": "menggunakan plugin otomatis",
+      "D": "mengimpor dan mendaftarkan di main.ts"
+    },
+    "kunci_jawaban": "D",
+    "pembahasan": "Komponen Ionic diimpor dan didaftarkan di file main.ts agar dapat digunakan di seluruh aplikasi."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Komponen Ionic yang berfungsi sebagai wadah utama halaman aplikasi adalah…",
+    "pilihan": {
+      "A": "ion-app",
+      "B": "ion-page",
+      "C": "ion-content",
+      "D": "ion-router"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Ion-app adalah komponen root yang membungkus seluruh aplikasi Ionic."
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Untuk membuat tata letak grid responsif di Ionic, digunakan kombinasi komponen…",
+    "pilihan": {
+      "A": "ion-list, ion-item, ion-label",
+      "B": "ion-grid, ion-row, ion-col",
+      "C": "ion-card, ion-card-content",
+      "D": "ion-flex, ion-item, ion-col"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Ion-grid, ion-row, dan ion-col digunakan untuk membuat layout grid responsif yang menyesuaikan layar."
+  },
+  {
+    "nomor": 51,
+    "pertanyaan": "Atribut pada ion-col yang digunakan untuk menentukan lebar kolom pada ukuran layar kecil adalah…",
+    "pilihan": {
+      "A": "size-xs",
+      "B": "size-sm",
+      "C": "size-md",
+      "D": "size-lg"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Atribut size-xs mengontrol lebar kolom pada ukuran layar sangat kecil (extra small)."
+  },
+  {
+    "nomor": 52,
+    "pertanyaan": "Dalam Ionic, komponen yang digunakan untuk mengatur tata letak (layout) baris dan kolom dengan sistem grid responsif adalah…",
+    "pilihan": {
+      "A": "Ion-Content",
+      "B": "Ion-Grid",
+      "C": "Ion-Row",
+      "D": "Ion-Col"
+    },
+    "kunci_jawaban": "B",
+    "pembahasan": "Ion-Grid adalah komponen utama yang menyediakan sistem grid responsif untuk mengatur tata letak baris dan kolom di Ionic."
+  },
+  {
+    "nomor": 53,
+    "pertanyaan": "Untuk mengubah warna latar belakang suatu halaman Ionic secara global, properti CSS yang digunakan adalah…",
+    "pilihan": {
+      "A": "–ion-background-color",
+      "B": "background-color",
+      "C": "–ion-color-primary",
+      "D": "color"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "Variable CSS custom –ion-background-color digunakan untuk mengatur warna latar belakang secara global di Ionic."
+  },
+  {
+    "nomor": 54,
+    "pertanyaan": "Variable CSS di Ionic yang digunakan untuk mengubah warna teks utama pada suatu komponen adalah…",
+    "pilihan": {
+      "A": "–ion-text-color",
+      "B": "–ion-color-base",
+      "C": "color",
+      "D": "–ion-background-color"
+    },
+    "kunci_jawaban": "A",
+    "pembahasan": "–ion-text-color adalah variable CSS yang mengatur warna teks utama pada komponen Ionic."
+  },
+  {
+    "nomor": 55,
+    "pertanyaan": "Untuk menambahkan tema gelap (dark theme) pada aplikasi Ionic, properti CSS yang digunakan adalah…",
+    "pilihan": {
+      "A": "–ion-color-light",
+      "B": "–ion-background-color",
+      "C": "–ion-color-dark",
+      "D": "–ion-text-color"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "–ion-color-dark digunakan untuk mengatur warna tema gelap pada komponen atau aplikasi."
+  },
+  {
+    "nomor": 56,
+    "pertanyaan": "Untuk mengatur warna aksen (accent) yang konsisten di seluruh aplikasi Ionic, kita mendefinisikan variable CSS dengan nama…",
+    "pilihan": {
+      "A": "–ion-color-tertiary",
+      "B": "–ion-color-secondary",
+      "C": "–ion-color-primary",
+      "D": "–ion-color-success"
+    },
+    "kunci_jawaban": "C",
+    "pembahasan": "–ion-color-primary adalah variable CSS untuk warna aksen utama yang konsisten di aplikasi."
+  }
+]

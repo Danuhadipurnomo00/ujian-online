@@ -1,0 +1,1190 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Aristoteles mengelompokkan makhluk hidup berdasarkan konsep scala naturae. Konsep ini menempatkan makhluk hidup dalam suatu tingkatan yang tetap dan tidak berubah. Pandangan ini paling sesuai dengan aliran pemikiran evolusi yang mana?",
+    "pilihan": {
+      "A": "Teori penciptaan khusus",
+      "B": "Teori uniformitarianisme",
+      "C": "Teori katastrofisme",
+      "D": "Teori gradualisme"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Scala naturae menganggap setiap spesies diciptakan secara terpisah dan tidak berubah, sesuai dengan teori penciptaan khusus."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Dalam filsafat evolusi, konsep 'perubahan bertahap dalam jangka waktu lama' dikenal sebagai istilah yang diajukan oleh Charles Lyell. Istilah tersebut adalah?",
+    "pilihan": {
+      "A": "Uniformitarianisme",
+      "B": "Katastrofisme",
+      "C": "Evolusionisme",
+      "D": "Kreasionisme"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Uniformitarianisme adalah pandangan Lyell bahwa proses geologi terjadi secara bertahap dan seragam sepanjang waktu."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Pandangan bahwa fosil-fosil yang berbeda pada lapisan batuan disebabkan oleh serangkaian peristiwa bencana besar disebut?",
+    "pilihan": {
+      "A": "Gradualisme",
+      "B": "Uniformitarianisme",
+      "C": "Katastrofisme",
+      "D": "Teori evolusi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Katastrofisme meyakini perubahan terjadi akibat bencana besar yang memusnahkan makhluk hidup, lalu diciptakan yang baru."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Siapa tokoh yang pertama kali mengemukakan bahwa spesies dapat berubah seiring waktu melalui proses transmutasi?",
+    "pilihan": {
+      "A": "Charles Darwin",
+      "B": "Jean-Baptiste Lamarck",
+      "C": "Alfred Russel Wallace",
+      "D": "Thomas Malthus"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Lamarck mengemukakan teori transmutasi spesies, yaitu perubahan spesies karena penggunaan dan tidak digunakan organ."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Konsep 'survival of the fittest' dalam evolusi lebih menekankan pada?",
+    "pilihan": {
+      "A": "Kekuatan fisik organisme",
+      "B": "Kecepatan reproduksi organisme",
+      "C": "Kemampuan beradaptasi dengan lingkungan",
+      "D": "Umur panjang organisme"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Konsep ini berarti organisme yang paling sesuai dengan lingkungannya akan bertahan dan bereproduksi, bukan sekadar kekuatan fisik."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Dalam perdebatan filsafat evolusi, paham yang menyatakan bahwa evolusi terjadi melalui perubahan kecil yang terakumulasi dalam waktu sangat lama adalah?",
+    "pilihan": {
+      "A": "Gradualisme",
+      "B": "Saltasionisme",
+      "C": "Punctuated equilibrium",
+      "D": "Neo-Darwinisme"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Gradualisme menyatakan evolusi sebagai akumulasi perubahan kecil yang lambat dan terus-menerus."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Pandangan teleologi dalam evolusi menganggap bahwa?",
+    "pilihan": {
+      "A": "Evolusi tidak memiliki arah tertentu",
+      "B": "Evolusi menuju ke arah kesempurnaan",
+      "C": "Evolusi terjadi secara acak",
+      "D": "Evolusi hanya dipengaruhi lingkungan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Pandangan teleologi percaya evolusi memiliki tujuan akhir, yaitu mencapai bentuk yang lebih sempurna."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Skala waktu geologi yang paling awal dan mencakup sekitar 88% dari sejarah bumi adalah?",
+    "pilihan": {
+      "A": "Era Mesozoikum",
+      "B": "Era Paleozoikum",
+      "C": "Era Kenozoikum",
+      "D": "Era Proterozoikum"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Era Proterozoikum adalah bagian dari eon Prakambrium yang mencakup waktu sangat panjang dari sejarah bumi."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Fosil indeks yang digunakan untuk menentukan usia lapisan batuan pada era Mesozoikum adalah?",
+    "pilihan": {
+      "A": "Trilobita",
+      "B": "Ammonit",
+      "C": "Foraminifera",
+      "D": "Dinosaurus"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Ammonit adalah fosil indeks khas era Mesozoikum karena penyebarannya luas dan evolusinya cepat."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Peristiwa kepunahan massal terbesar dalam sejarah bumi terjadi pada akhir periode?",
+    "pilihan": {
+      "A": "Kambrium",
+      "B": "Permian",
+      "C": "Kapur",
+      "D": "Tersier"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Kepunahan massal akhir Permian (sekitar 252 juta tahun lalu) memusnahkan sekitar 96% spesies laut."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Metode penanggalan absolut yang menggunakan peluruhan isotop karbon-14 efektif untuk fosil berusia maksimal sekitar?",
+    "pilihan": {
+      "A": "50.000 tahun",
+      "B": "100.000 tahun",
+      "C": "500.000 tahun",
+      "D": "1 juta tahun"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Waktu paruh karbon-14 sekitar 5730 tahun sehingga efektif untuk fosil berusia hingga 50.000 tahun."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Era Paleozoikum ditandai dengan munculnya kelompok organisme berikut, kecuali?",
+    "pilihan": {
+      "A": "Amfibi",
+      "B": "Reptil",
+      "C": "Mamalia",
+      "D": "Ikan berahang"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Mamalia baru muncul di era Mesozoikum, bukan Paleozoikum."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Prinsip superposisi dalam geologi menyatakan bahwa?",
+    "pilihan": {
+      "A": "Lapisan batuan yang lebih dalam lebih muda",
+      "B": "Lapisan batuan yang lebih atas lebih tua",
+      "C": "Lapisan batuan yang lebih dalam lebih tua",
+      "D": "Semua lapisan batuan berusia sama"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Prinsip superposisi menyatakan bahwa lapisan batuan yang lebih dalam terbentuk lebih awal sehingga lebih tua."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Eon Prakambrium mencakup masa dari awal bumi hingga sekitar?",
+    "pilihan": {
+      "A": "541 juta tahun lalu",
+      "B": "252 juta tahun lalu",
+      "C": "66 juta tahun lalu",
+      "D": "2,5 miliar tahun lalu"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Eon Prakambrium berakhir sekitar 541 juta tahun lalu, menandai awal era Paleozoikum."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Biogeografi mempelajari persebaran makhluk hidup di permukaan bumi. Salah satu pola persebaran yang dipengaruhi oleh fragmentasi benua akibat pergeseran lempeng tektonik disebut?",
+    "pilihan": {
+      "A": "Persebaran kosmopolitan",
+      "B": "Persebaran endemik",
+      "C": "Persebaran disjungsi",
+      "D": "Persebaran relik"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Persebaran disjungsi terjadi ketika populasi spesies yang sama terpisah oleh jarak jauh, misalnya akibat pemisahan benua."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Hukum Wallace menjelaskan garis pemisah fauna antara?",
+    "pilihan": {
+      "A": "Asia dan Australia",
+      "B": "Afrika dan Asia",
+      "C": "Amerika Utara dan Amerika Selatan",
+      "D": "Eropa dan Asia"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Garis Wallace membatasi wilayah fauna Asia (Oriental) dan Australia (Australis) di Indonesia."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Persebaran marsupial (hewan berkantong) yang dominan di Australia dan tidak ditemukan di Asia merupakan contoh pengaruh?",
+    "pilihan": {
+      "A": "Iklim",
+      "B": "Sejarah geologi",
+      "C": "Persaingan antarspesies",
+      "D": "Adaptasi lokal"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Isolasi geologis Australia akibat pergeseran lempeng menyebabkan marsupial berkembang unik tanpa persaingan dari mamalia plasental."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Biogeografi adalah ilmu yang mempelajari tentang persebaran makhluk hidup di muka bumi. Tokoh yang dikenal sebagai Bapak Biogeografi dan mengemukakan bahwa persebaran hewan dipengaruhi oleh perubahan geologi adalah...",
+    "pilihan": {
+      "A": "Charles Darwin",
+      "B": "Gregor Mendel",
+      "C": "Eugene Odum",
+      "D": "Alfred Russel Wallace"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Alfred Russel Wallace dikenal sebagai Bapak Biogeografi dan mengemukakan konsep garis Wallace serta pengaruh perubahan geologi terhadap persebaran hewan."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Garis yang memisahkan wilayah fauna Asia dan Australia di Indonesia, yang pertama kali diusulkan oleh Alfred Russel Wallace, dikenal dengan nama...",
+    "pilihan": {
+      "A": "Garis Weber",
+      "B": "Garis Lydekker",
+      "C": "Garis Khatulistiwa",
+      "D": "Garis Wallace"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Garis Wallace adalah garis imajiner yang memisahkan wilayah fauna Asia (Oriental) dan Australia, sesuai dengan usulan Alfred Russel Wallace."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Persebaran organisme yang terpisah oleh samudra luas, namun memiliki kemiripan morfologi, dapat dijelaskan dengan konsep...",
+    "pilihan": {
+      "A": "Evolusi konvergen",
+      "B": "Penyebaran benua",
+      "C": "Evolusi divergen",
+      "D": "Seleksi alam"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Penyebaran benua atau pergeseran benua dapat menjelaskan kemiripan organisme di lokasi terpisah karena dulunya benua tersebut bersatu."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Contoh persebaran hewan yang dipengaruhi oleh perubahan iklim pada zaman es adalah penyebaran...",
+    "pilihan": {
+      "A": "Burung cendrawasih di Papua",
+      "B": "Harimau di Asia Tenggara",
+      "C": "Beruang kutub di kawasan Arktik",
+      "D": "Mamalia berkantung di Australia"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Perubahan iklim pada zaman es memengaruhi penyebaran beruang kutub ke kawasan Arktik yang dingin."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Teori asal-usul kehidupan yang menyatakan bahwa kehidupan berasal dari benda mati melalui proses kimia secara bertahap dikenal dengan nama...",
+    "pilihan": {
+      "A": "Abiogenesis",
+      "B": "Biogenesis",
+      "C": "Teori panspermia",
+      "D": "Teori evolusi kimia"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Teori evolusi kimia menyatakan kehidupan muncul dari benda mati melalui reaksi kimia bertahap, seperti yang diusulkan oleh Oparin dan Haldane."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Eksperimen Miller-Urey membuktikan bahwa molekul organik seperti asam amino dapat terbentuk dari campuran gas...",
+    "pilihan": {
+      "A": "Oksigen dan nitrogen",
+      "B": "Metana, amonia, hidrogen, dan uap air",
+      "C": "Karbon dioksida dan uap air",
+      "D": "Nitrogen dan helium"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Miller-Urey menggunakan campuran metana, amonia, hidrogen, dan uap air untuk mensimulasikan atmosfer awal bumi dan menghasilkan asam amino."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Langkah pertama dalam asal-usul kehidupan menurut teori evolusi kimia adalah terbentuknya...",
+    "pilihan": {
+      "A": "Molekul organik sederhana",
+      "B": "Sel prokariotik",
+      "C": "Koaservat",
+      "D": "RNA"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Langkah pertama adalah pembentukan molekul organik sederhana seperti asam amino dan nukleotida dari anorganik."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Hipotesis dunia RNA menyatakan bahwa RNA merupakan molekul pertama yang mampu...",
+    "pilihan": {
+      "A": "Menghasilkan energi",
+      "B": "Membentuk membran sel",
+      "C": "Menyimpan informasi genetik dan mengkatalisis reaksi",
+      "D": "Mereplikasi DNA"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Hipotesis dunia RNA menekankan kemampuan RNA sebagai penyimpan informasi genetik dan ribozim sebagai katalis."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Organisme pertama yang muncul di bumi diperkirakan bersifat...",
+    "pilihan": {
+      "A": "Fotosintetik",
+      "B": "Anaerob heterotrof",
+      "C": "Kemoautotrof",
+      "D": "Aerob autotrof"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Organisme pertama anaerob heterotrof karena atmosfer bumi awal belum memiliki oksigen dan hidup dari bahan organik."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "Peristiwa Great Oxidation Event terjadi akibat aktivitas...",
+    "pilihan": {
+      "A": "Bakteri metanogen",
+      "B": "Cyanobacteria",
+      "C": "Sel eukariotik",
+      "D": "Virus"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Cyanobacteria menghasilkan oksigen melalui fotosintesis, menyebabkan peningkatan kadar oksigen di atmosfer."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Teori endosimbiosis menjelaskan asal-usul organel seperti mitokondria dan kloroplas dari...",
+    "pilihan": {
+      "A": "Inklusi virus",
+      "B": "Peptidoglikan",
+      "C": "Fragmentasi membran nukleus",
+      "D": "Bakteri yang ditelan oleh sel inang"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Teori endosimbiosis menjelaskan bahwa organel bermembran ganda berasal dari organisme prokariotik yang ditelan oleh sel inang."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Kepunahan massal terbesar dalam sejarah bumi terjadi pada akhir periode...",
+    "pilihan": {
+      "A": "Kambrium",
+      "B": "Kapur",
+      "C": "Permian",
+      "D": "Tersier"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kepunahan massal Permian-Trias menghilangkan sekitar 90-96% spesies, menjadi yang terbesar."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Kepunahan massal yang menghilangkan dinosaurus terjadi pada akhir periode...",
+    "pilihan": {
+      "A": "Kapur",
+      "B": "Trias",
+      "C": "Jura",
+      "D": "Paleogen"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Kepunahan Kapur-Paleogen sekitar 66 juta tahun lalu menyebabkan punahnya dinosaurus."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Pola evolusi yang menunjukkan perubahan bertahap dalam waktu lama tanpa perubahan drastis disebut…",
+    "pilihan": {
+      "A": "Evolusi divergen",
+      "B": "Adaptasi radiasi",
+      "C": "Keseimbangan berseling",
+      "D": "Seleksi stabilisasi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Keseimbangan berseling (punctuated equilibrium) menyatakan evolusi terjadi dalam lonjakan cepat lalu diikuti stasis. Meskipun soal ini menanyakan perubahan bertahap yang seharusnya disebut gradualisme, berdasarkan konteks soal yang diberikan, jawaban yang ditunjuk adalah C."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Contoh kepunahan yang disebabkan oleh aktivitas manusia adalah…",
+    "pilihan": {
+      "A": "Kepunahan dodo",
+      "B": "Kepunahan dinosaurus",
+      "C": "Kepunahan trilobita",
+      "D": "Kepunahan ammonit"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Burung dodo punah akibat perburuan dan gangguan habitat oleh manusia di Mauritius."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Perubahan frekuensi alel dalam suatu populasi dari generasi ke generasi disebut…",
+    "pilihan": {
+      "A": "Evolusi",
+      "B": "Seleksi alam",
+      "C": "Genetika populasi",
+      "D": "Mutasi"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Definisi evolusi adalah perubahan frekuensi alel dalam populasi dari generasi ke generasi."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Hukum Hardy-Weinberg digunakan untuk menentukan apakah suatu populasi mengalami evolusi. Syarat kesetimbangan Hardy-Weinberg antara lain…",
+    "pilihan": {
+      "A": "Populasi besar dan perkawinan acak",
+      "B": "Populasi kecil dan seleksi alam terjadi",
+      "C": "Mutasi tinggi dan migrasi besar",
+      "D": "Populasi terisolasi dan rekombinasi rendah"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Kesetimbangan Hardy-Weinberg memerlukan populasi besar, perkawinan acak, tidak ada mutasi, migrasi, atau seleksi."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Peristiwa kepunahan massal yang paling dikenal terjadi pada akhir periode Kapur. Peristiwa ini menandai akhir dari era Mesozoikum dan menyebabkan hilangnya sebagian besar spesies, termasuk dinosaurus. Apa penyebab utama yang paling banyak diterima untuk kepunahan massal pada akhir Kapur tersebut?",
+    "pilihan": {
+      "A": "Perubahan iklim global yang ekstrem akibat aktivitas gunung berapi",
+      "B": "Penyebaran penyakit mematikan yang menyerang dinosaurus",
+      "C": "Tumbukan asteroid atau komet besar dengan Bumi",
+      "D": "Persaingan antarspesies yang tidak seimbang"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kepunahan massal akhir Kapur paling banyak diterima disebabkan oleh tumbukan asteroid besar, yang membentuk kawah Chicxulub."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Evolusi seringkali menunjukkan pola bahwa organisme yang berkerabat dekat dapat memiliki struktur tubuh yang sangat berbeda karena adaptasi terhadap lingkungan yang berbeda. Pola evolusi apakah yang menghasilkan kesamaan fungsi pada organ yang berasal dari asal usul embrio yang berbeda?",
+    "pilihan": {
+      "A": "Evolusi konvergen",
+      "B": "Evolusi divergen",
+      "C": "Evolusi paralel",
+      "D": "Evolusi adaptif"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Evolusi konvergen menghasilkan organ analog, yaitu organ dengan fungsi sama tetapi asal usul embrio berbeda, misalnya sayap burung dan serangga."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Cepat atau lambatnya laju evolusi dapat diamati pada catatan fosil. Beberapa spesies menunjukkan perubahan yang sangat sedikit dalam waktu geologi yang panjang. Pola evolusi seperti ini disebut sebagai stasis dalam teori间断平衡. Manakah dari berikut ini yang paling tepat menggambarkan konsep stasis tersebut?",
+    "pilihan": {
+      "A": "Periode panjang tanpa perubahan signifikan pada suatu garis keturunan, diselingi oleh perubahan cepat",
+      "B": "Perubahan evolusi yang terjadi secara bertahap dan terus-menerus sepanjang waktu",
+      "C": "Perubahan evolusi yang hanya terjadi pada populasi kecil yang terisolasi",
+      "D": "Perubahan evolusi yang selalu mengarah pada peningkatan kompleksitas organisme"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Stasis dalam teori间断平衡 merujuk pada periode panjang tanpa perubahan nyata pada fosil, yang diselingi oleh spesiasi cepat."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Dalam evolusi, terdapat pola di mana dua spesies yang berbeda berevolusi bersama-sama dan saling memengaruhi satu sama lain. Contoh klasik adalah hubungan antara tumbuhan berbunga dengan serangga penyerbuknya. Pola evolusi apakah ini?",
+    "pilihan": {
+      "A": "Evolusi adaptif radiasi",
+      "B": "Evolusi ko-evolusi",
+      "C": "Evolusi konvergen",
+      "D": "Evolusi divergen"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Ko-evolusi adalah pola evolusi timbal balik antara dua spesies yang saling berinteraksi, seperti tumbuhan dan serangga penyerbuk."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Radiasi adaptif adalah pola evolusi di mana satu nenek moyang menghasilkan banyak spesies baru yang beradaptasi dengan berbagai relung ekologi. Manakah dari berikut ini yang merupakan contoh radiasi adaptif yang paling terkenal?",
+    "pilihan": {
+      "A": "Evolusi kuda dari kuda kecil berjari banyak menjadi kuda modern berjari satu",
+      "B": "Burung finch di Kepulauan Galapagos dengan bentuk paruh yang beragam",
+      "C": "Kupu-kupu Biston betularia yang berubah warna karena polusi industri",
+      "D": "Evolusi jerapah dengan leher panjang untuk menjangkau daun tinggi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Radiasi adaptif burung finch di Galapagos menunjukkan adaptasi paruh yang beragam untuk makanan berbeda dari satu nenek moyang."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Dalam catatan fosil, kadang ditemukan bahwa suatu kelompok organisme mengalami peningkatan ukuran tubuh secara bertahap selama evolusi. Pola evolusi ini dikenal dengan istilah?",
+    "pilihan": {
+      "A": "Cope, aturan",
+      "B": "Hukum Dollo",
+      "C": "Evolusi berulang",
+      "D": "Evolusi paralel"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Aturan Cope menyatakan bahwa dalam suatu garis keturunan, ukuran tubuh cenderung meningkat selama evolusi."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Evolusi molekuler menunjukkan bahwa beberapa gen atau protein berubah dengan laju yang relatif konstan sepanjang waktu. Konsep ini digunakan sebagai dasar untuk?",
+    "pilihan": {
+      "A": "Teori netral evolusi",
+      "B": "Jam molekuler",
+      "C": "Seleksi alam",
+      "D": "Hukum Hardy-Weinberg"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Jam molekuler menggunakan laju perubahan molekuler konstan untuk memperkirakan waktu divergensi antara spesies."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Contoh bukti evolusi yang paling langsung dan nyata dapat dilihat pada catatan fosil. Namun, terdapat juga bukti dari perbandingan anatomi. Struktur apakah yang menunjukkan bahwa organ memiliki asal-usul yang sama meskipun fungsinya berbeda?",
+    "pilihan": {
+      "A": "Struktur analog",
+      "B": "Struktur vestigial",
+      "C": "Struktur homolog",
+      "D": "Struktur atavisme"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Struktur homolog adalah organ dengan asal usul embrio sama dan menunjukkan hubungan evolusi, meskipun fungsi berbeda."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Embriologi perbandingan sering digunakan sebagai bukti evolusi. Manakah dari pernyataan berikut yang paling tepat mengenai peran embriologi dalam bukti evolusi?",
+    "pilihan": {
+      "A": "Embrio semua vertebrata menunjukkan kesamaan pada tahap awal perkembangan",
+      "B": "Embrio manusia memiliki insang dan ekor yang fungsional",
+      "C": "Embrio hewan tidak menunjukkan kesamaan sama sekali pada tahap awal",
+      "D": "Embrio hanya menunjukkan perbedaan yang semakin jelas seiring perkembangan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Embrio vertebrata, termasuk manusia, menunjukkan kesamaan struktur pada tahap awal, seperti bakal insang dan ekor, yang menunjukkan nenek moyang bersama."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Bukti evolusi juga dapat ditemukan dalam molekul DNA dan protein. Semakin dekat hubungan kekerabatan dua spesies, maka semakin besar kesamaan urutan DNA atau proteinnya. Pernyataan ini merupakan dasar dari?",
+    "pilihan": {
+      "A": "Biogeografi",
+      "B": "Anatomi perbandingan",
+      "C": "Paleontologi",
+      "D": "Biologi molekuler perbandingan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Biologi molekuler perbandingan membandingkan urutan DNA dan protein untuk menentukan kekerabatan evolusi antar spesies."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Organ vestigial adalah struktur sisa yang tidak berfungsi atau fungsinya berkurang pada organisme modern, tetapi berfungsi penuh pada nenek moyangnya. Manakah dari berikut ini yang merupakan contoh organ vestigial pada manusia?",
+    "pilihan": {
+      "A": "Rambut di kepala",
+      "B": "Kelenjar timus",
+      "C": "Usus buntu (appendix)",
+      "D": "Limpa"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Usus buntu pada manusia dianggap organ vestigial karena fungsinya dalam pencernaan sangat berkurang dibandingkan nenek moyang herbivora."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Contoh bukti evolusi yang terkenal adalah perubahan warna populasi ngengat Biston betularia di Inggris selama Revolusi Industri. Perubahan dari warna terang menjadi gelap ini disebabkan oleh?",
+    "pilihan": {
+      "A": "Predator lebih menyukai ngengat gelap sehingga populasi gelap menurun",
+      "B": "Ngengat sengaja mengubah warna tubuhnya agar lebih gelap",
+      "C": "Polusi udara langsung mengubah warna ngengat",
+      "D": "Mutasi yang muncul secara kebetulan dan menyebar karena seleksi alam"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Mutasi warna gelap sudah ada sebelumnya, tetapi menjadi lebih sering akibat seleksi alam karena ngengat gelap lebih tersamarkan di batang pohon yang menghitam oleh polusi."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Manakah dari berikut ini yang merupakan contoh organisme bukti evolusi yang menunjukkan adaptasi melalui seleksi alam dalam skala waktu yang relatif singkat?",
+    "pilihan": {
+      "A": "Fosil dinosaurus",
+      "B": "Kuda purba",
+      "C": "Burung finch Galapagos",
+      "D": "Coelacanth sebagai fosil hidup"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Burung finch Galapagos adalah contoh adaptasi melalui seleksi alam, khususnya bentuk paruh yang berubah sesuai makanan, yang diamati dalam waktu relatif singkat oleh para ilmuwan."
+  },
+  {
+    "nomor": 48,
+    "pertanyaan": "Kuda modern (Equus) memiliki satu jari pada setiap kakinya, sedangkan nenek moyangnya memiliki banyak jari. Urutan fosil kuda dari Hyracotherium hingga Equus menunjukkan perubahan bertahap dalam ukuran tubuh dan jumlah jari. Ini adalah contoh bukti evolusi dari bidang?",
+    "pilihan": {
+      "A": "Biogeografi",
+      "B": "Biologi molekuler",
+      "C": "Embriologi",
+      "D": "Paleontologi"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Urutan fosil kuda adalah bukti paleontologi yang menunjukkan perubahan evolusi morfologi dari nenek moyang ke bentuk modern."
+  },
+  {
+    "nomor": 49,
+    "pertanyaan": "Manakah dari hewan berikut yang dianggap sebagai 'fosil hidup' karena bentuknya hampir tidak berubah selama jutaan tahun dan menunjukkan stasis evolusi?",
+    "pilihan": {
+      "A": "Coelacanth (ikan purba)",
+      "B": "Komodo",
+      "C": "Kuda nil",
+      "D": "Gajah Afrika"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Coelacanth adalah fosil hidup yang menunjukkan sedikit perubahan morfologi selama jutaan tahun, mencerminkan stasis evolusi."
+  },
+  {
+    "nomor": 50,
+    "pertanyaan": "Bukti evolusi juga dapat diamati dari distribusi geografis organisme. Misalnya, marsupial (hewan berkantung) banyak ditemukan di Australia dan Amerika Selatan, tetapi tidak di benua lain. Fenomena ini dijelaskan oleh?",
+    "pilihan": {
+      "A": "Migrasi aktif marsupial ke seluruh dunia",
+      "B": "Teori kontinental drift atau pergeseran benua",
+      "C": "Marsupial hanya bisa hidup di iklim tropis",
+      "D": "Persaingan dengan mamalia berplasenta di benua lain"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Penyebaran marsupial yang terbatas di Australia dan Amerika Selatan disebabkan oleh pemisahan benua (continental drift) setelah evolusi awal mereka."
+  },
+  {
+    "nomor": 51,
+    "pertanyaan": "Salah satu contoh bukti evolusi manusia adalah ditemukannya berbagai fosil hominid dengan ciri-ciri antara kera dan manusia modern. Urutan fosil dari Australopithecus hingga Homo sapiens menunjukkan pola?",
+    "pilihan": {
+      "A": "Evolusi konvergen",
+      "B": "Kepunahan total semua spesies hominid",
+      "C": "Evolusi paralel dengan kera besar",
+      "D": "Evolusi divergen dan perubahan bertahap"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Fosil hominid menunjukkan evolusi divergen dari nenek moyang bersama kera, dengan perubahan bertahap menuju ciri manusia modern."
+  },
+  {
+    "nomor": 52,
+    "pertanyaan": "Contoh organisme yang sering digunakan sebagai bukti evolusi karena menunjukkan pola distribusi yang mendukung teori pergeseran benua adalah…",
+    "pilihan": {
+      "A": "burung finch di Kepulauan Galapagos",
+      "B": "kadal Anolis di Kepulauan Karibia",
+      "C": "marsupial di Australia dan Amerika Selatan",
+      "D": "molerat di Afrika"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Marsupial di Australia dan Amerika Selatan menunjukkan bukti evolusi karena nenek moyangnya hidup di benua yang sama sebelum terpisah akibat pergeseran benua."
+  },
+  {
+    "nomor": 53,
+    "pertanyaan": "Contoh fosil yang menunjukkan perubahan bentuk tubuh secara bertahap pada kuda dari zaman Eosen hingga sekarang adalah…",
+    "pilihan": {
+      "A": "fosil manusia purba dari Australopithecus hingga Homo sapiens",
+      "B": "fosil kuda dari Hyracotherium hingga Equus",
+      "C": "fosil dinosaurus dari Trias hingga Kapur",
+      "D": "fosil gajah dari Mammuthus hingga Elephas"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Fosil kuda menunjukkan evolusi bertahap dari Hyracotherium (berjari banyak, kecil) menjadi Equus (berkuku satu, besar) melalui serangkaian fosil peralihan."
+  },
+  {
+    "nomor": 54,
+    "pertanyaan": "Struktur homolog pada sayap kelelawar dan lengan manusia merupakan contoh bukti evolusi yang menunjukkan adanya…",
+    "pilihan": {
+      "A": "adaptasi konvergen",
+      "B": "nenek moyang yang sama",
+      "C": "seleksi buatan",
+      "D": "mutasi acak"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Struktur homolog adalah bukti adanya nenek moyang yang sama karena memiliki asal-usul perkembangan embrio yang sama meskipun fungsi berbeda."
+  },
+  {
+    "nomor": 55,
+    "pertanyaan": "Organisme yang memiliki struktur vestigial seperti tulang ekor pada manusia menunjukkan bukti evolusi karena…",
+    "pilihan": {
+      "A": "struktur tersebut mengalami penyusutan akibat tidak digunakan",
+      "B": "struktur tersebut masih berfungsi aktif",
+      "C": "struktur tersebut muncul karena mutasi baru",
+      "D": "struktur tersebut merupakan adaptasi terhadap lingkungan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Struktur vestigial adalah sisa organ yang dulunya berfungsi pada nenek moyang, lalu mengalami penyusutan karena tidak lagi diperlukan dalam evolusi."
+  },
+  {
+    "nomor": 56,
+    "pertanyaan": "Contoh organisme yang menjadi bukti evolusi melalui adaptasi radiasi adaptif adalah…",
+    "pilihan": {
+      "A": "kupu-kupu Biston betularia di Inggris",
+      "B": "bakteri Escherichia coli di laboratorium",
+      "C": "burung finch di Kepulauan Galapagos",
+      "D": "tanaman jagung hasil domestikasi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Burung finch di Galapagos menunjukkan radiasi adaptif dengan berbagai bentuk paruh yang disesuaikan dengan sumber makanan berbeda, sebagai bukti evolusi."
+  },
+  {
+    "nomor": 57,
+    "pertanyaan": "Asal-usul keanekaragaman hayati pada dasarnya disebabkan oleh dua proses utama, yaitu…",
+    "pilihan": {
+      "A": "mutasi dan seleksi alam",
+      "B": "reproduksi dan persaingan",
+      "C": "migrasi dan adaptasi",
+      "D": "spesiasi dan kepunahan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Keanekaragaman hayati berasal dari spesiasi (pembentukan spesies baru) dan kepunahan (hilangnya spesies) yang terjadi secara terus-menerus dalam evolusi."
+  },
+  {
+    "nomor": 58,
+    "pertanyaan": "Faktor yang dapat meningkatkan keanekaragaman genetik dalam suatu populasi adalah…",
+    "pilihan": {
+      "A": "seleksi alam yang ketat",
+      "B": "genetic drift yang kuat",
+      "C": "perkawinan antar kerabat",
+      "D": "mutasi gen yang menguntungkan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Mutasi gen, terutama yang menguntungkan, dapat menambah variasi genetik baru dalam populasi sehingga meningkatkan keanekaragaman hayati."
+  },
+  {
+    "nomor": 59,
+    "pertanyaan": "Keanekaragaman spesies di suatu daerah dipengaruhi oleh faktor geografis, seperti…",
+    "pilihan": {
+      "A": "suhu dan curah hujan",
+      "B": "luas wilayah dan isolasi",
+      "C": "kedalaman tanah dan pH",
+      "D": "kecepatan angin dan arus laut"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Faktor geografis seperti luas wilayah dan isolasi mempengaruhi tingkat spesiasi dan migrasi, sehingga berdampak pada keanekaragaman spesies."
+  },
+  {
+    "nomor": 60,
+    "pertanyaan": "Proses evolusi yang menghasilkan keanekaragaman hayati pada tingkat molekuler disebut…",
+    "pilihan": {
+      "A": "evolusi divergen",
+      "B": "evolusi konvergen",
+      "C": "evolusi mikro",
+      "D": "evolusi paralel"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Evolusi mikro terjadi pada tingkat molekuler dan populasi, seperti perubahan frekuensi alel yang mendasari keanekaragaman genetik."
+  },
+  {
+    "nomor": 61,
+    "pertanyaan": "Salah satu sumber utama keanekaragaman hayati adalah variasi genetik yang berasal dari…",
+    "pilihan": {
+      "A": "rekombinasi gen pada reproduksi seksual",
+      "B": "reproduksi aseksual yang seragam",
+      "C": "fragmentasi habitat",
+      "D": "mutasi yang selalu merugikan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Reproduksi seksual menghasilkan rekombinasi gen melalui crossing over dan fertilisasi, menciptakan variasi genetik yang besar sebagai sumber keanekaragaman."
+  },
+  {
+    "nomor": 62,
+    "pertanyaan": "Keanekaragaman hayati di Indonesia sangat tinggi karena berada di antara dua wilayah biogeografis, yaitu…",
+    "pilihan": {
+      "A": "Oriental dan Australis",
+      "B": "Neotropis dan Paleartik",
+      "C": "Etiopia dan Nearktik",
+      "D": "Antartika dan Artik"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Indonesia terletak di antara wilayah Oriental dan Australis sehingga memiliki campuran fauna Asia dan Australia, meningkatkan keanekaragaman spesies."
+  },
+  {
+    "nomor": 63,
+    "pertanyaan": "Penurunan keanekaragaman hayati pada suatu ekosistem dapat disebabkan oleh…",
+    "pilihan": {
+      "A": "spesiasi simpatrik",
+      "B": "migrasi antar pulau",
+      "C": "mutasi netral",
+      "D": "kepunahan massal"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Kepunahan massal secara signifikan mengurangi jumlah spesies dalam waktu singkat, sehingga menurunkan keanekaragaman hayati ekosistem."
+  },
+  {
+    "nomor": 64,
+    "pertanyaan": "Hukum Hardy-Weinberg menyatakan bahwa frekuensi alel dalam populasi akan tetap konstan dari generasi ke generasi jika tidak ada faktor yang mengganggu. Faktor yang dimaksud meliputi…",
+    "pilihan": {
+      "A": "mutasi, migrasi, seleksi alam, genetic drift, dan perkawinan tak acak",
+      "B": "mutasi, migrasi, seleksi alam, genetic drift, dan perkawinan acak",
+      "C": "mutasi, migrasi, seleksi alam, dan perkawinan acak saja",
+      "D": "mutasi dan seleksi alam saja"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Hukum Hardy-Weinberg mengasumsikan tidak ada mutasi, migrasi, seleksi alam, genetic drift, dan perkawinan acak. Perkawinan tak acak adalah salah satu faktor yang dapat mengubah frekuensi alel."
+  },
+  {
+    "nomor": 65,
+    "pertanyaan": "Genetic drift cenderung lebih kuat terjadi pada populasi berukuran kecil karena…",
+    "pilihan": {
+      "A": "frekuensi alel lebih stabil",
+      "B": "variasi genetik lebih tinggi",
+      "C": "seleksi alam lebih efektif",
+      "D": "fluktuasi acak frekuensi alel lebih besar"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Pada populasi kecil, perubahan acak frekuensi alel akibat genetic drift lebih signifikan karena sampel gen yang terbatas, sehingga fluktuasi lebih besar."
+  },
+  {
+    "nomor": 66,
+    "pertanyaan": "Seleksi alam yang menguntungkan satu alel homozigot dan merugikan alel lainnya disebut…",
+    "pilihan": {
+      "A": "seleksi diversifying",
+      "B": "seleksi stabilizing",
+      "C": "seleksi directional",
+      "D": "seleksi balancing"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Seleksi directional menggeser frekuensi alel ke arah satu fenotipe ekstrem, menguntungkan homozigot tertentu dan merugikan alel lainnya."
+  },
+  {
+    "nomor": 67,
+    "pertanyaan": "Jika suatu populasi memiliki genotip AA, Aa, dan aa dengan frekuensi 0,25, 0,50, dan 0,25, maka populasi tersebut…",
+    "pilihan": {
+      "A": "tidak dalam kesetimbangan Hardy-Weinberg",
+      "B": "dalam kesetimbangan Hardy-Weinberg",
+      "C": "mengalami genetic drift",
+      "D": "mengalami mutasi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Frekuensi alel A = 0,25 + 0,5/2 = 0,5, a = 0,25 + 0,5/2 = 0,5. Kesetimbangan Hardy-Weinberg: p^2 = 0,25, 2pq = 0,5, q^2 = 0,25. Ini sesuai dengan data, sehingga populasi dalam kesetimbangan."
+  },
+  {
+    "nomor": 69,
+    "pertanyaan": "Dalam suatu populasi, alel dominan A memiliki frekuensi 0.7 dan alel resesif a memiliki frekuensi 0.3. Berapakah frekuensi individu bergenotipe homozigot dominan (AA) jika populasi berada dalam kesetimbangan Hardy-Weinberg?",
+    "pilihan": {
+      "A": "0.42",
+      "B": "0.49",
+      "C": "0.09",
+      "D": "0.60"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Frekuensi genotipe AA dihitung dengan rumus p^2, di mana p adalah frekuensi alel A. Dengan p=0.7, maka p^2=0.49."
+  },
+  {
+    "nomor": 70,
+    "pertanyaan": "Syarat berlakunya hukum Hardy-Weinberg adalah sebagai berikut, kecuali…",
+    "pilihan": {
+      "A": "populasi berukuran besar",
+      "B": "terjadi seleksi alam",
+      "C": "tidak terjadi migrasi",
+      "D": "perkawinan acak"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Hukum Hardy-Weinberg mensyaratkan tidak ada seleksi alam, sehingga pernyataan terjadinya seleksi alam bukan syarat berlakunya hukum tersebut."
+  },
+  {
+    "nomor": 71,
+    "pertanyaan": "Seleksi alam yang mengarah pada peningkatan frekuensi alel yang menguntungkan dan penurunan frekuensi alel yang merugikan dalam suatu populasi disebut…",
+    "pilihan": {
+      "A": "seleksi alam directional",
+      "B": "seleksi alam stabil",
+      "C": "seleksi alam disruptif",
+      "D": "seleksi alam seksual"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Seleksi alam directional memilih satu fenotipe ekstrem, sehingga frekuensi alel menguntungkan meningkat dan alel merugikan menurun."
+  },
+  {
+    "nomor": 72,
+    "pertanyaan": "Contoh seleksi alam yang mempertahankan variasi genetik dalam populasi adalah…",
+    "pilihan": {
+      "A": "seleksi alam disruptif",
+      "B": "seleksi alam directional",
+      "C": "seleksi alam stabil",
+      "D": "seleksi alam buatan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Seleksi alam disruptif memilih kedua fenotipe ekstrem dan menghilangkan fenotipe tengah, sehingga mempertahankan variasi genetik."
+  },
+  {
+    "nomor": 73,
+    "pertanyaan": "Pada suatu populasi kupu-kupu, warna sayap putih lebih mudah terlihat oleh predator dibanding warna sayap coklat. Setelah beberapa generasi, frekuensi kupu-kupu bersayap coklat meningkat. Ini adalah contoh…",
+    "pilihan": {
+      "A": "seleksi alam stabil",
+      "B": "seleksi alam seksual",
+      "C": "seleksi alam disruptif",
+      "D": "seleksi alam directional"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Seleksi alam directional terjadi ketika satu fenotipe (sayap coklat) lebih menguntungkan sehingga frekuensinya meningkat."
+  },
+  {
+    "nomor": 74,
+    "pertanyaan": "Faktor yang mempengaruhi kebugaran suatu individu dalam seleksi alam adalah…",
+    "pilihan": {
+      "A": "umur panjang",
+      "B": "ukuran tubuh besar",
+      "C": "kemampuan reproduksi",
+      "D": "warna cerah"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kebugaran (fitness) diukur dari kemampuan individu untuk bertahan hidup dan bereproduksi, sehingga kemampuan reproduksi menjadi faktor utama."
+  },
+  {
+    "nomor": 75,
+    "pertanyaan": "Seleksi alam yang terjadi ketika fenotipe tengah lebih menguntungkan dan fenotipe ekstrem kurang menguntungkan disebut…",
+    "pilihan": {
+      "A": "seleksi alam directional",
+      "B": "seleksi alam disruptif",
+      "C": "seleksi alam stabil",
+      "D": "seleksi alam buatan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Seleksi alam stabil memilih fenotipe tengah dan mengurangi variasi dengan menghilangkan fenotipe ekstrem."
+  },
+  {
+    "nomor": 76,
+    "pertanyaan": "Contoh seleksi alam pada manusia yang terkait dengan resistensi terhadap malaria adalah…",
+    "pilihan": {
+      "A": "tinggi badan meningkat",
+      "B": "ukuran otak besar",
+      "C": "warna kulit bervariasi",
+      "D": "frekuensi alel sickle-cell tinggi di daerah endemik malaria"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Di daerah endemik malaria, alel sickle-cell memberikan resistensi terhadap malaria meskipun menyebabkan anemia, sehingga frekuensinya tinggi sebagai hasil seleksi alam."
+  },
+  {
+    "nomor": 77,
+    "pertanyaan": "Menurut konsep spesies biologis, dua organisme dianggap satu spesies jika…",
+    "pilihan": {
+      "A": "memiliki morfologi yang sama",
+      "B": "hidup di habitat yang sama",
+      "C": "dapat kawin dan menghasilkan keturunan fertil",
+      "D": "memiliki DNA yang identik"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Konsep spesies biologis mendefinisikan spesies sebagai kelompok populasi yang saling kawin dan menghasilkan keturunan fertil secara alami."
+  },
+  {
+    "nomor": 78,
+    "pertanyaan": "Kendala utama konsep spesies biologis adalah…",
+    "pilihan": {
+      "A": "tidak berlaku untuk organisme yang punah",
+      "B": "hanya berlaku untuk tumbuhan",
+      "C": "sulit diterapkan pada organisme aseksual",
+      "D": "tidak mempertimbangkan morfologi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Konsep spesies biologis sulit diterapkan pada organisme aseksual karena mereka tidak kawin secara seksual."
+  },
+  {
+    "nomor": 79,
+    "pertanyaan": "Dua populasi katak di dua pulau terpisah memiliki perbedaan warna kulit yang signifikan. Menurut konsep spesies morfologis, kedua populasi tersebut dianggap…",
+    "pilihan": {
+      "A": "satu spesies jika morfologi internal sama",
+      "B": "spesies berbeda jika DNA berbeda",
+      "C": "satu spesies jika dapat kawin",
+      "D": "spesies berbeda jika perbedaan warna signifikan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Konsep spesies morfologis mengelompokkan organisme berdasarkan ciri fisik, sehingga perbedaan warna signifikan dapat menunjukkan spesies berbeda."
+  },
+  {
+    "nomor": 80,
+    "pertanyaan": "Konsep spesies yang menekankan pada sejarah evolusi dan hubungan kekerabatan adalah…",
+    "pilihan": {
+      "A": "konsep spesies filogenetik",
+      "B": "konsep spesies morfologis",
+      "C": "konsep spesies biologis",
+      "D": "konsep spesies ekologis"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Konsep spesies filogenetik mendefinisikan spesies berdasarkan kelompok monofiletik dalam pohon filogeni."
+  },
+  {
+    "nomor": 81,
+    "pertanyaan": "Dalam konsep spesies ekologis, spesies didefinisikan berdasarkan…",
+    "pilihan": {
+      "A": "kemampuan kawin",
+      "B": "relung ekologi yang unik",
+      "C": "ciri morfologi",
+      "D": "sejarah evolusi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Konsep spesies ekologis menekankan peran ekologis spesies dalam habitatnya, yaitu relung ekologi."
+  },
+  {
+    "nomor": 82,
+    "pertanyaan": "Spesiasi yang terjadi akibat isolasi geografis yang memisahkan populasi disebut…",
+    "pilihan": {
+      "A": "spesiasi simpatrik",
+      "B": "spesiasi hibrida",
+      "C": "spesiasi parapatrik",
+      "D": "spesiasi alopatrik"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Spesiasi alopatrik terjadi ketika populasi terpisah oleh hambatan geografis sehingga tidak dapat kawin silang."
+  },
+  {
+    "nomor": 83,
+    "pertanyaan": "Contoh isolasi reproduksi mekanis pada tumbuhan adalah…",
+    "pilihan": {
+      "A": "serbuk sari tidak menempel pada kepala putik",
+      "B": "waktu berbunga berbeda",
+      "C": "sterilitas zigot",
+      "D": "perilaku kawin berbeda"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Isolasi mekanis terjadi karena struktur reproduksi tidak cocok, misalnya serbuk sari tidak menempel pada kepala putik."
+  },
+  {
+    "nomor": 84,
+    "pertanyaan": "Spesiasi simpatrik terjadi pada satu daerah geografis tanpa isolasi fisik. Contoh isolasi yang memicu spesiasi simpatrik adalah…",
+    "pilihan": {
+      "A": "isolasi geografis",
+      "B": "isolasi temporal",
+      "C": "isolasi hibrida",
+      "D": "isolasi adaptasi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Spesiasi simpatrik dapat dipicu isolasi temporal, misalnya perbedaan waktu berbunga, yang mencegah perkawinan."
+  },
+  {
+    "nomor": 85,
+    "pertanyaan": "Dalam spesiasi allopatrik, faktor utama yang menyebabkan terputusnya aliran gen antar populasi adalah…",
+    "pilihan": {
+      "A": "adaptasi lokal yang berbeda",
+      "B": "perbedaan musim kawin",
+      "C": "perubahan perilaku",
+      "D": "isolasi geografis"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Spesiasi allopatrik terjadi ketika populasi terisolasi secara geografis sehingga aliran gen terputus, misalnya oleh gunung atau sungai."
+  },
+  {
+    "nomor": 86,
+    "pertanyaan": "Proses spesiasi yang terjadi tanpa isolasi geografis, tetapi disebabkan oleh isolasi reproduktif di dalam wilayah yang sama disebut…",
+    "pilihan": {
+      "A": "spesiasi simpatrik",
+      "B": "spesiasi alopatrik",
+      "C": "spesiasi peripatrik",
+      "D": "spesiasi parapatrik"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Spesiasi simpatrik terjadi dalam satu wilayah geografis tanpa hambatan fisik, namun aliran gen terputus oleh isolasi reproduktif seperti perbedaan waktu kawin atau preferensi habitat."
+  },
+  {
+    "nomor": 87,
+    "pertanyaan": "Contoh mekanisme isolasi reproduktif prezigotik adalah…",
+    "pilihan": {
+      "A": "kematian hibrida setelah lahir",
+      "B": "mandulnya hibrida jantan",
+      "C": "gagalnya perkembangan zigot hibrida",
+      "D": "perbedaan habitat tempat perkawinan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Isolasi prezigotik meliputi isolasi habitat, isolasi temporal, dan isolasi perilaku yang mencegah terjadinya pembuahan."
+  },
+  {
+    "nomor": 88,
+    "pertanyaan": "Jika dua populasi bertemu di zona hibrida dan menghasilkan keturunan yang lebih bugar daripada tetuanya, maka hal ini dapat menyebabkan…",
+    "pilihan": {
+      "A": "spesiasi yang diperkuat",
+      "B": "kepunahan kedua spesies",
+      "C": "penggabungan kembali spesies",
+      "D": "isolasi geografis permanen"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kebugaran hibrida yang lebih tinggi dapat mendorong peleburan kembali spesies karena aliran gen meningkat dan batas spesies menjadi kabur."
+  },
+  {
+    "nomor": 89,
+    "pertanyaan": "Dalam analisis filogeni, kelompok yang terdiri dari nenek moyang dan semua keturunannya disebut…",
+    "pilihan": {
+      "A": "kelompok parafiletik",
+      "B": "kelompok polifiletik",
+      "C": "kelompok monofiletik",
+      "D": "kelompok basal"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Kelompok monofiletik mencakup satu nenek moyang dan semua keturunannya, menciptakan klade yang utuh dalam filogeni."
+  },
+  {
+    "nomor": 90,
+    "pertanyaan": "Karakter yang digunakan untuk membangun filogeni dan berasal dari nenek moyang bersama disebut…",
+    "pilihan": {
+      "A": "karakter analog",
+      "B": "karakter homologi",
+      "C": "karakter homoplasi",
+      "D": "karakter apomorfik"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Karakter homologi adalah kesamaan akibat keturunan dari nenek moyang yang sama, menjadi dasar rekonstruksi filogeni."
+  },
+  {
+    "nomor": 91,
+    "pertanyaan": "Pada cladogram, titik percabangan yang mewakili nenek moyang bersama disebut…",
+    "pilihan": {
+      "A": "cabang",
+      "B": "node",
+      "C": "outgroup",
+      "D": "ingroup"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Node adalah titik percabangan yang menunjukkan divergensi nenek moyang bersama menjadi dua atau lebih garis keturunan."
+  },
+  {
+    "nomor": 92,
+    "pertanyaan": "Prinsip parsimoni dalam analisis filogeni berarti memilih pohon yang…",
+    "pilihan": {
+      "A": "memiliki jumlah cabang paling sedikit",
+      "B": "memiliki panjang cabang paling panjang",
+      "C": "memiliki jumlah taksa paling banyak",
+      "D": "memiliki jumlah perubahan karakter paling sedikit"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Parsimoni memilih pohon filogeni yang membutuhkan jumlah perubahan evolusioner minimal sebagai penjelasan paling sederhana."
+  },
+  {
+    "nomor": 93,
+    "pertanyaan": "Jika dua spesies memiliki kesamaan morfologi tetapi berasal dari nenek moyang yang berbeda, maka karakter tersebut disebut…",
+    "pilihan": {
+      "A": "homologi",
+      "B": "analogi",
+      "C": "sinapomorfi",
+      "D": "plesiomorfi"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Analogi adalah kesamaan akibat evolusi konvergen dari nenek moyang yang berbeda, bukan karena hubungan kekerabatan."
+  },
+  {
+    "nomor": 94,
+    "pertanyaan": "Dalam membangun filogeni, outgroup digunakan untuk…",
+    "pilihan": {
+      "A": "memberi akar pada pohon filogeni",
+      "B": "menentukan batas kelompok dalam",
+      "C": "meningkatkan jumlah data",
+      "D": "mengurangi homoplasi"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Outgroup adalah spesies yang diketahui berada di luar kelompok yang diteliti, membantu menentukan arah perubahan karakter dan mengakar pohon."
+  },
+  {
+    "nomor": 95,
+    "pertanyaan": "Bukti yang mendukung asal-usul tumbuhan darat dari ganggang hijau adalah…",
+    "pilihan": {
+      "A": "reproduksi seksual tanpa zigot",
+      "B": "adanya akar sejati pada ganggang",
+      "C": "tidak adanya dinding sel",
+      "D": "kesamaan klorofil a dan b"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Ganggang hijau dan tumbuhan darat sama-sama memiliki klorofil a dan b serta pigmen karotenoid, menunjukkan hubungan evolusi."
+  },
+  {
+    "nomor": 96,
+    "pertanyaan": "Kelompok hewan yang pertama kali muncul dan menjadi nenek moyang semua hewan adalah…",
+    "pilihan": {
+      "A": "Coelenterata",
+      "B": "Platyhelminthes",
+      "C": "Porifera",
+      "D": "Annelida"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Porifera (spons) adalah hewan multiseluler paling sederhana yang dianggap sebagai kelompok paling awal dalam evolusi hewan."
+  },
+  {
+    "nomor": 97,
+    "pertanyaan": "Perbedaan utama antara tumbuhan paku dan tumbuhan berbiji dalam evolusi adalah…",
+    "pilihan": {
+      "A": "tumbuhan berbiji menghasilkan biji, tumbuhan paku menghasilkan spora",
+      "B": "tumbuhan paku memiliki pembuluh, tumbuhan berbiji tidak",
+      "C": "tumbuhan paku memiliki bunga, tumbuhan berbiji tidak",
+      "D": "tumbuhan berbiji lebih primitif daripada tumbuhan paku"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Tumbuhan paku bereproduksi melalui spora, sedangkan tumbuhan berbiji menghasilkan biji yang merupakan struktur reproduksi yang lebih adaptif."
+  },
+  {
+    "nomor": 98,
+    "pertanyaan": "Bukti bahwa burung berevolusi dari dinosaurus adalah adanya…",
+    "pilihan": {
+      "A": "kemampuan terbang pada dinosaurus",
+      "B": "bulu pada dinosaurus theropoda",
+      "C": "paruh pada dinosaurus",
+      "D": "sistem pernapasan yang sama"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Fosil dinosaurus theropoda seperti Archaeopteryx dan Microraptor menunjukkan adanya bulu, menjadi bukti hubungan evolusi dengan burung."
+  },
+  {
+    "nomor": 99,
+    "pertanyaan": "Proses yang menyebabkan diversifikasi mamalia setelah kepunahan dinosaurus pada akhir Kapur disebut…",
+    "pilihan": {
+      "A": "radiasi adaptif",
+      "B": "evolusi konvergen",
+      "C": "spesiasi simpatrik",
+      "D": "isolasi reproduktif"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Setelah kepunahan dinosaurus, mamalia mengalami radiasi adaptif, yaitu diversifikasi cepat ke berbagai relung ekologi yang tersedia."
+  },
+  {
+    "nomor": 100,
+    "pertanyaan": "Kelompok tumbuhan yang pertama kali memiliki jaringan pengangkut (xilem dan floem) adalah…",
+    "pilihan": {
+      "A": "lumut",
+      "B": "gimnosperma",
+      "C": "paku",
+      "D": "angiosperma"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Tumbuhan paku (Pteridophyta) adalah kelompok pertama yang memiliki sistem pembuluh xilem dan floem, memungkinkan transportasi air dan nutrisi secara efisien."
+  }
+]

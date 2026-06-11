@@ -1,0 +1,566 @@
+[
+  {
+    "nomor": 1,
+    "pertanyaan": "Dalam Islam, konsep kepemilikan tertinggi atas segala sesuatu berada di tangan siapa?",
+    "pilihan": {
+      "A": "Allah SWT",
+      "B": "Pemerintah sebagai penguasa",
+      "C": "Manusia sebagai khalifah",
+      "D": "Lembaga keuangan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Prinsip dasar dalam Islam menyatakan bahwa Allah SWT adalah pemilik mutlak seluruh alam semesta, termasuk harta kekayaan, sementara manusia hanya sebagai pemegang amanah[cite: 20]."
+  },
+  {
+    "nomor": 2,
+    "pertanyaan": "Manajemen keuangan Islam bertujuan untuk mencapai falah, yang berarti apa?",
+    "pilihan": {
+      "A": "Keuntungan materi yang sebesar-besarnya",
+      "B": "Kebahagiaan dunia dan akhirat",
+      "C": "Pertumbuhan ekonomi nasional",
+      "D": "Stabilitas moneter negara"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Falah adalah konsep kebahagiaan yang komprehensif, mencakup kesejahteraan di dunia dan keselamatan di akhirat, menjadi tujuan utama dalam setiap aktivitas ekonomi syariah[cite: 28]."
+  },
+  {
+    "nomor": 3,
+    "pertanyaan": "Apa yang menjadi dasar utama dalam perbedaan sistem keuangan Islam dengan sistem konvensional?",
+    "pilihan": {
+      "A": "Penggunaan teknologi digital",
+      "B": "Penghapusan sistem bunga",
+      "C": "Fokus pada investasi jangka panjang",
+      "D": "Adanya dana cadangan wajib"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Prinsip fundamental keuangan Islam adalah larangan riba, sehingga sistem keuangan Islam menghapus sistem bunga dan menggantinya dengan skema bagi hasil atau jual beli[cite: 36]."
+  },
+  {
+    "nomor": 4,
+    "pertanyaan": "Jenis laporan keuangan Islam yang menunjukkan perubahan nilai aset neto yang dimiliki oleh pemilik dana adalah...",
+    "pilihan": {
+      "A": "Laporan laba rugi",
+      "B": "Laporan arus kas",
+      "C": "Laporan sumber dan penggunaan dana zakat",
+      "D": "Laporan perubahan aset neto"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Laporan perubahan aset neto menyajikan perubahan nilai bersih investasi pemilik dana, termasuk pendapatan, beban, dan distribusi bagi hasil[cite: 44]."
+  },
+  {
+    "nomor": 5,
+    "pertanyaan": "Mengapa konsep time value of money tidak sepenuhnya diadopsi dalam keuangan Islam?",
+    "pilihan": {
+      "A": "Karena tidak sesuai dengan inflasi",
+      "B": "Karena sulit dihitung",
+      "C": "Karena dianggap mengarah pada riba",
+      "D": "Karena hanya berlaku untuk utang"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Konsep time value of money dapat mengimplikasikan tambahan nilai atas dasar waktu saja yang menyerupai riba, sehingga dalam keuangan Islam, keuntungan harus didasarkan pada aktivitas riil dan risiko[cite: 52]."
+  },
+  {
+    "nomor": 6,
+    "pertanyaan": "Dalam pembiayaan murabahah, keuntungan bank diperoleh dari...",
+    "pilihan": {
+      "A": "Bagi hasil usaha nasabah",
+      "B": "Sewa atas barang yang digunakan",
+      "C": "Fee atas jasa pengelolaan dana",
+      "D": "Selisih harga jual dan harga beli"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Murabahah adalah akad jual beli di mana bank membeli barang lalu menjualnya kepada nasabah dengan harga pokok ditambah margin keuntungan yang disepakati[cite: 60]."
+  },
+  {
+    "nomor": 7,
+    "pertanyaan": "Penetapan nisbah bagi hasil dalam pembiayaan mudharabah harus disepakati di awal akad, hal ini bertujuan untuk...",
+    "pilihan": {
+      "A": "Menentukan harga jual barang",
+      "B": "Mengurangi risiko kerugian",
+      "C": "Meningkatkan keuntungan bank",
+      "D": "Menghindari ketidakadilan dan gharar"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Nisbah yang jelas dan disepakati di awal akad mudharabah adalah syarat syariah untuk menghindari ketidakpastian dan perselisihan di kemudian hari, sehingga akad menjadi adil bagi kedua pihak[cite: 68]."
+  },
+  {
+    "nomor": 8,
+    "pertanyaan": "Dalam manajemen aset dan liabilitas bank syariah, risiko yang timbul akibat ketidaksesuaian jangka waktu aset dan liabilitas disebut risiko...",
+    "pilihan": {
+      "A": "Likuiditas",
+      "B": "Kredit",
+      "C": "Operasional",
+      "D": "Pasar"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Risiko likuiditas pada bank syariah muncul ketika terdapat ketidaksesuaian antara jangka waktu pencairan dana (liabilitas) dengan jangka waktu pengembalian dana (aset), sehingga bank kesulitan memenuhi kewajiban jangka pendek[cite: 76]."
+  },
+  {
+    "nomor": 9,
+    "pertanyaan": "Salah satu instrumen manajemen likuiditas pada bank syariah adalah...",
+    "pilihan": {
+      "A": "Swap valuta asing",
+      "B": "Pasar uang antarbank syariah",
+      "C": "Sertifikasi deposito",
+      "D": "Hedging dengan derivatif"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Pasar uang antarbank syariah (PUAS) adalah instrumen syariah yang digunakan bank syariah untuk mengelola likuiditas jangka pendek melalui transaksi sesuai prinsip syariah[cite: 84]."
+  },
+  {
+    "nomor": 10,
+    "pertanyaan": "Modal inti (tier 1) bank syariah terdiri dari...",
+    "pilihan": {
+      "A": "Surat berharga yang dimiliki",
+      "B": "Pinjaman subordinasi dan obligasi",
+      "C": "Cadangan umum dan pinjaman jangka panjang",
+      "D": "Modal disetor, agio saham, dan laba ditahan"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Modal inti (Core Capital) merupakan komponen utama permodalan bank yang bersifat permanen, terdiri dari modal disetor, agio saham, laba ditahan, dan cadangan yang jelas[cite: 92]."
+  },
+  {
+    "nomor": 11,
+    "pertanyaan": "Dalam menghitung ATMR (Aset Tertimbang Menurut Risiko) untuk kredit bermasalah, bobot risiko yang diberikan adalah...",
+    "pilihan": {
+      "A": "100%",
+      "B": "20%",
+      "C": "50%",
+      "D": "0%"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Aset yang tergolong kredit bermasalah atau non-performing memiliki risiko tinggi sehingga bobot risikonya paling tinggi yaitu 100% dalam perhitungan ATMR[cite: 100]."
+  },
+  {
+    "nomor": 12,
+    "pertanyaan": "Dalam paradigma Islam, spekulasi (maysir) dilarang karena mengandung unsur...",
+    "pilihan": {
+      "A": "Investasi jangka panjang",
+      "B": "Kerja keras",
+      "C": "Ketidakpastian dan untung-untungan",
+      "D": "Perencanaan matang"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Maysir adalah perjudian yang dilarang karena mengandalkan untung-untungan dan ketidakpastian tanpa didasari oleh aktivitas produktif dan risiko yang jelas[cite: 108]."
+  },
+  {
+    "nomor": 13,
+    "pertanyaan": "Risiko sistematis dalam investasi syariah adalah risiko yang...",
+    "pilihan": {
+      "A": "Berkaitan dengan kondisi pasar secara keseluruhan",
+      "B": "Dapat dihilangkan dengan diversifikasi",
+      "C": "Hanya terjadi pada satu saham",
+      "D": "Bersifat unik pada perusahaan tertentu"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Risiko sistematis adalah risiko yang memengaruhi seluruh pasar, seperti perubahan suku bunga acuan atau risiko geopolitik yang tidak dapat dihilangkan dengan diversifikasi[cite: 116, 117]."
+  },
+  {
+    "nomor": 14,
+    "pertanyaan": "Pasar modal di Indonesia diawasi oleh...",
+    "pilihan": {
+      "A": "Bank Indonesia",
+      "B": "Otoritas Jasa Keuangan",
+      "C": "Kementerian Keuangan",
+      "D": "Lembaga Penjamin Simpanan"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Otoritas Jasa Keuangan (OJK) adalah lembaga yang memiliki wewenang untuk mengatur dan mengawasi seluruh kegiatan di sektor jasa keuangan termasuk pasar modal[cite: 126]."
+  },
+  {
+    "nomor": 15,
+    "pertanyaan": "Efek syariah yang diterbitkan oleh perusahaan dengan rasio utang berbasis bunga terhadap total aset maksimal adalah...",
+    "pilihan": {
+      "A": "45%",
+      "B": "35%",
+      "C": "25%",
+      "D": "55%"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "OJK menetapkan bahwa penerbit efek syariah harus memiliki rasio total utang berbasis bunga terhadap total aset tidak lebih dari 45% agar terhindar dari kontaminasi riba[cite: 134]."
+  },
+  {
+    "nomor": 16,
+    "pertanyaan": "Pasar uang syariah hanya memperbolehkan transaksi dengan underlying asset yang...",
+    "pilihan": {
+      "A": "Berbentuk tunai murni",
+      "B": "Berupa valuta asing",
+      "C": "Halal dan jelas keberadaannya",
+      "D": "Tidak berwujud"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Transaksi di pasar uang syariah harus didasari oleh aset riil yang halal, jelas keberadaan, kepemilikan, dan nilainya untuk menghindari gharar dan riba[cite: 142]."
+  },
+  {
+    "nomor": 17,
+    "pertanyaan": "Mekanisme imbal hasil sukuk ijarah didasarkan pada...",
+    "pilihan": {
+      "A": "Bagi hasil usaha",
+      "B": "Selisih kurs",
+      "C": "Ujrah (fee) sewa barang",
+      "D": "Fee atas jasa perantara"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Sukuk ijarah adalah efek syariah yang memberikan imbal hasil kepada investor berupa ujrah atau fee yang diperoleh dari penyewaan aset yang menjadi underlying sukuk[cite: 150]."
+  },
+  {
+    "nomor": 18,
+    "pertanyaan": "Prinsip dasar dalam Islam yang menekankan keadilan dan keseimbangan dalam aktivitas ekonomi dikenal dengan istilah...",
+    "pilihan": {
+      "A": "Takaful",
+      "B": "Tasamuh",
+      "C": "Tawazun",
+      "D": "Tadbir"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Tawazun adalah prinsip keadilan dan keseimbangan dalam ekonomi Islam, yang mengharuskan distribusi sumber daya yang adil serta menghindari ketimpangan[cite: 158]."
+  },
+  {
+    "nomor": 19,
+    "pertanyaan": "Dalam manajemen keuangan Islam, sumber dana yang tidak diperbolehkan karena bertentangan dengan syariah adalah...",
+    "pilihan": {
+      "A": "Wadiah",
+      "B": "Riba",
+      "C": "Mudharabah",
+      "D": "Murabahah"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Riba adalah tambahan yang tidak sah dalam transaksi utang piutang, dilarang keras dalam Islam karena mengandung unsur eksploitasi dan ketidakadilan[cite: 166]."
+  },
+  {
+    "nomor": 20,
+    "pertanyaan": "Lembaga keuangan Islam yang berfungsi menghimpun dana dari masyarakat dan menyalurkannya dalam bentuk pembiayaan berdasarkan prinsip syariah disebut...",
+    "pilihan": {
+      "A": "Bank Konvensional",
+      "B": "Bank Syariah",
+      "C": "Pasar Modal",
+      "D": "Asuransi Umum"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Bank Syariah adalah lembaga intermediasi yang beroperasi sesuai prinsip syariah, menghimpun dana dengan akad yang halal dan menyalurkan pembiayaan tanpa bunga[cite: 174]."
+  },
+  {
+    "nomor": 21,
+    "pertanyaan": "Laporan keuangan Islam yang menunjukkan perubahan bersih pada dana investasi terikat dan tidak terikat adalah...",
+    "pilihan": {
+      "A": "Neraca",
+      "B": "Laporan Laba Rugi",
+      "C": "Laporan Arus Kas",
+      "D": "Laporan Sumber dan Penggunaan Dana Zakat"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Laporan Sumber dan Penggunaan Dana Zakat merupakan laporan khusus dalam keuangan Islam yang mencatat penerimaan dan penyaluran dana zakat secara transparan[cite: 183]."
+  },
+  {
+    "nomor": 22,
+    "pertanyaan": "Konsep time value of money dalam keuangan Islam mendapat legitimasi syariah melalui...",
+    "pilihan": {
+      "A": "Prinsip bunga majemuk",
+      "B": "Prinsip bagi hasil",
+      "C": "Konsep diskonto tunai",
+      "D": "Konsep uang sebagai komoditas"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Dalam Islam time value of money diakui melalui mekanisme bagi hasil (profit sharing) yang halal, bukan melalui bunga yang dilarang karena mengandung riba[cite: 191]."
+  },
+  {
+    "nomor": 23,
+    "pertanyaan": "Jenis pembiayaan dalam Islam di mana bank menyediakan barang modal dengan akad sewa diikuti opsi kepemilikan disebut...",
+    "pilihan": {
+      "A": "Mudharabah",
+      "B": "Musyarakah",
+      "C": "Murabahah",
+      "D": "Ijarah Muntahiya Bit Tamlik"
+    },
+    "kunci_jawaban": "D",
+    "penjelasan": "Ijarah Muntahiya Bit Tamlik adalah sewa yang diakhiri dengan pengalihan hak milik, sesuai syariah karena tidak mengandung unsur gharar atau riba[cite: 199]."
+  },
+  {
+    "nomor": 24,
+    "pertanyaan": "Penetapan nisbah bagi hasil dalam pembiayaan mudharabah biasanya didasarkan pada...",
+    "pilihan": {
+      "A": "Kesepakatan awal antara bank dan nasabah",
+      "B": "Suku bunga pasar",
+      "C": "Peraturan pemerintah sepihak",
+      "D": "Tingkat inflasi tahunan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Nisbah bagi hasil ditentukan melalui negosiasi dan kesepakatan kedua belah pihak di awal akad, sesuai prinsip keadilan dan transparansi dalam Islam[cite: 206]."
+  },
+  {
+    "nomor": 25,
+    "pertanyaan": "Dalam manajemen aset dan liabilitas bank syariah, risiko yang timbul akibat perubahan margin atau nisbah disebut...",
+    "pilihan": {
+      "A": "Risiko Kredit",
+      "B": "Risiko Likuiditas",
+      "C": "Risiko Pasar",
+      "D": "Risiko Operasional"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Risiko pasar dalam konteks bank syariah mencakup fluktuasi margin dan nisbah bagi hasil yang mempengaruhi nilai aset dan liabilitas[cite: 215]."
+  },
+  {
+    "nomor": 26,
+    "pertanyaan": "Manajemen likuiditas pada lembaga keuangan Islam dilakukan dengan cara...",
+    "pilihan": {
+      "A": "Meminjam dana dari bank sentral tanpa batas",
+      "B": "Menerbitkan sertifikat investasi mudharabah",
+      "C": "Menjual aset tetap secara besar-besaran",
+      "D": "Menahan seluruh dana dalam bentuk kas"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Penerbitan sertifikat investasi mudharabah merupakan instrumen likuiditas syariah yang memungkinkan lembaga mendapatkan dana tanpa melanggar prinsip riba[cite: 223]."
+  },
+  {
+    "nomor": 27,
+    "pertanyaan": "ATMR (Aset Tertimbang Menurut Risiko) dalam permodalan bank syariah digunakan untuk...",
+    "pilihan": {
+      "A": "Menghitung total aset bank",
+      "B": "Menilai profitabilitas bank",
+      "C": "Menentukan kebutuhan modal minimum berdasarkan risiko",
+      "D": "Mengukur efisiensi operasional"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "ATMR adalah bobot risiko masing-masing aset yang digunakan untuk menghitung kebutuhan modal inti bank sesuai ketentuan regulator[cite: 231]."
+  },
+  {
+    "nomor": 28,
+    "pertanyaan": "Penyaluran dana oleh bank syariah dalam bentuk pembiayaan dengan akad jual beli di mana bank membeli barang lalu menjualnya dengan margin keuntungan disebut...",
+    "pilihan": {
+      "A": "Murabahah",
+      "B": "Mudharabah",
+      "C": "Musyarakah",
+      "D": "Qardh"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Murabahah adalah akad jual beli dengan menyebutkan harga pokok dan keuntungan yang disepakati, sesuai prinsip syariah karena transparan dan tanpa riba[cite: 239]."
+  },
+  {
+    "nomor": 29,
+    "pertanyaan": "Dalam paradigma Islam, spekulasi dalam bisnis dan investasi dilarang karena mengandung unsur...",
+    "pilihan": {
+      "A": "Gharar",
+      "B": "Keadilan",
+      "C": "Kejelasan",
+      "D": "Keuntungan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Gharar berarti ketidakpastian berlebihan atau spekulasi yang dilarang dalam Islam karena dapat merugikan salah satu pihak dalam transaksi[cite: 247]."
+  },
+  {
+    "nomor": 30,
+    "pertanyaan": "Return dalam investasi syariah yang diperoleh dari hasil usaha bersama disebut...",
+    "pilihan": {
+      "A": "Bunga",
+      "B": "Dividen",
+      "C": "Bagi Hasil",
+      "D": "Diskon"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Bagi hasil adalah imbalan investasi syariah yang berasal dari laba usaha rill, dibagikan sesuai nisbah yang disepakati, halal karena didasarkan kinerja bisnis[cite: 255]."
+  },
+  {
+    "nomor": 31,
+    "pertanyaan": "Pasar modal syariah di Indonesia diatur oleh...",
+    "pilihan": {
+      "A": "Otoritas Jasa Keuangan (OJK) dan Dewan Syariah Nasional MUI",
+      "B": "Bank Indonesia sendiri",
+      "C": "Kementerian Keuangan",
+      "D": "Bursa Efek Indonesia saja"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Pasar modal syariah diawasi OJK untuk aspek kepatuhan dan DSN MUI untuk kesesuaian syariah, memastikan emiten memenuhi prinsip halal[cite: 263]."
+  },
+  {
+    "nomor": 32,
+    "pertanyaan": "Instrumen pasar uang syariah yang menggunakan akad jual beli surat berharga berdasarkan prinsip syariah disebut...",
+    "pilihan": {
+      "A": "Sertifikat Bank Indonesia Syariah (SBIS)",
+      "B": "Obligasi Korporasi",
+      "C": "Saham Biasa",
+      "D": "Waran"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "SBIS adalah instrumen pasar uang syariah yang diterbitkan Bank Indonesia dengan akad jual beli, digunakan untuk mengelola likuiditas tanpa riba[cite: 271]."
+  },
+  {
+    "nomor": 33,
+    "pertanyaan": "Reksa dana syariah wajib menempatkan dananya pada instrumen yang...",
+    "pilihan": {
+      "A": "Mengandung bunga tetap",
+      "B": "Tidak memiliki risiko",
+      "C": "Telah lolos screening syariah",
+      "D": "Berjangka waktu pendek"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Reksa dana syariah hanya berinvestasi pada instrumen yang telah disaring (screening) oleh DSN MUI untuk memastikan aktivitas usaha halal dan terbebas dari riba[cite: 279, 280]."
+  },
+  {
+    "nomor": 34,
+    "pertanyaan": "Sukuk yang diterbitkan dengan akad sewa atas aset tertentu disebut...",
+    "pilihan": {
+      "A": "Sukuk Mudharabah",
+      "B": "Sukuk Musyarakah",
+      "C": "Sukuk Ijarah",
+      "D": "Sukuk Wakalah"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Sukuk Ijarah adalah sertifikat investasi berdasarkan akad sewa, di mana pemilik sukuk berhak atas fee sewa dari aset yang disewakan[cite: 288]."
+  },
+  {
+    "nomor": 35,
+    "pertanyaan": "Prinsip utama yang membedakan sistem keuangan Islam dari sistem konvensional adalah larangan terhadap...",
+    "pilihan": {
+      "A": "transaksi tunai",
+      "B": "riba",
+      "C": "kerugian",
+      "D": "investasi jangka panjang"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Riba merupakan salah satu prinsip dasar yang dilarang dalam keuangan Islam, menggantikan sistem bunga dengan konsep bagi hasil[cite: 292]."
+  },
+  {
+    "nomor": 36,
+    "pertanyaan": "Sumber utama hukum Islam yang menjadi landasan dalam manajemen keuangan Islam adalah...",
+    "pilihan": {
+      "A": "Al-Qur'an dan Hadis",
+      "B": "Undang-Undang",
+      "C": "Kebiasaan Masyarakat",
+      "D": "Pendapat Ahli Ekonomi"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Al-Qur'an dan Hadis merupakan sumber hukum utama dalam Islam, termasuk untuk mengatur prinsip manajemen keuangan syariah[cite: 293]."
+  },
+  {
+    "nomor": 37,
+    "pertanyaan": "Lembaga keuangan Islam yang berfungsi sebagai perantara antara pemilik dana dan pengguna dana dengan prinsip syariah disebut...",
+    "pilihan": {
+      "A": "Bank Konvensional",
+      "B": "Koperasi Simpan Pinjam",
+      "C": "Bank Syariah",
+      "D": "Pasar Modal"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Bank Syariah adalah lembaga keuangan yang menjalankan operasionalnya berdasarkan prinsip Islam, seperti larangan riba dan penerapan bagi hasil[cite: 294]."
+  },
+  {
+    "nomor": 38,
+    "pertanyaan": "Konsep time value of money dalam keuangan Islam tidak diakui secara mutlak, melainkan digantikan dengan konsep…",
+    "pilihan": {
+      "A": "bunga majemuk",
+      "B": "diskonto",
+      "C": "nilai waktu berdasarkan akad",
+      "D": "inflasi"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Dalam Islam, nilai waktu uang hanya diakui jika dikaitkan dengan akad riil seperti jual beli atau sewa, bukan sebagai dasar untuk membenarkan riba[cite: 296]."
+  },
+  {
+    "nomor": 39,
+    "pertanyaan": "Jenis pembiayaan dalam Islam yang menggunakan akad jual beli dengan pembayaran tangguh disebut…",
+    "pilihan": {
+      "A": "Mudharabah",
+      "B": "Musyarakah",
+      "C": "Murabahah",
+      "D": "Ijarah"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Murabahah adalah akad jual beli barang dengan keuntungan yang disepakati dan pembayaran dilakukan secara tangguh oleh pembeli[cite: 297]."
+  },
+  {
+    "nomor": 40,
+    "pertanyaan": "Penetapan nisbah bagi hasil dalam pembiayaan bagi hasil seperti mudharabah ditentukan berdasarkan…",
+    "pilihan": {
+      "A": "suku bunga pasar",
+      "B": "kesepakatan kedua belah pihak",
+      "C": "kebijakan bank sentral",
+      "D": "peraturan pemerintah"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Nisbah bagi hasil adalah proporsi keuntungan yang disepakati bersama antara pemilik dana dan pengelola dana dari awal akad[cite: 298]."
+  },
+  {
+    "nomor": 41,
+    "pertanyaan": "Manajemen aset dan liabilitas bertujuan untuk…",
+    "pilihan": {
+      "A": "menghitung laba rugi bulanan",
+      "B": "mengelola risiko dan menjaga likuiditas",
+      "C": "meningkatkan jumlah nasabah",
+      "D": "menetapkan suku bunga deposito"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Manajemen aset dan liabilitas bertujuan untuk mengelola risiko dan menjaga likuiditas dengan menyeimbangkan sumber dana dan penggunaannya[cite: 299]."
+  },
+  {
+    "nomor": 42,
+    "pertanyaan": "Manajemen likuiditas pada bank syariah sangat penting untuk…",
+    "pilihan": {
+      "A": "menambah jumlah deposito",
+      "B": "memenuhi kewajiban jangka pendek",
+      "C": "menurunkan biaya operasional",
+      "D": "meningkatkan suku bunga"
+    },
+    "kunci_jawaban": "B",
+    "penjelasan": "Likuiditas yang baik memastikan bank syariah mampu memenuhi kewajiban pembayaran kepada nasabah atau pihak lain saat jatuh tempo[cite: 300]."
+  },
+  {
+    "nomor": 43,
+    "pertanyaan": "Dalam perhitungan Aset Tertimbang Menurut Risiko (ATMR), bobot risiko untuk pembiayaan dengan agunan emas umumnya lebih rendah karena…",
+    "pilihan": {
+      "A": "emas mudah dijual",
+      "B": "emas tidak terkena inflasi",
+      "C": "nilai emas cenderung stabil",
+      "D": "emas adalah logam mulia"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Emas dianggap sebagai agunan yang bernilai stabil, sehingga risikonya lebih rendah dibandingkan agunan lain dalam perhitungan ATMR[cite: 301]."
+  },
+  {
+    "nomor": 44,
+    "pertanyaan": "Spekulasi dalam investasi syariah sangat dilarang karena mengandung unsur…",
+    "pilihan": {
+      "A": "keuntungan",
+      "B": "judi dan ketidakpastian",
+      "C": "spekulasi pasar",
+      "D": "denda keterlambatan"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Return dalam investasi syariah harus berasal dari aktivitas ekonomi yang halal dan nyata, bukan dari unsur riba atau spekulasi[cite: 303]."
+  },
+  {
+    "nomor": 45,
+    "pertanyaan": "Pasar modal syariah di Indonesia diawasi oleh otoritas yang memastikan emiten mematuhi prinsip syariah, yaitu…",
+    "pilihan": {
+      "A": "Bank Indonesia",
+      "B": "Otoritas Jasa Keuangan",
+      "C": "Dewan Syariah Nasional",
+      "D": "Kementerian Keuangan"
+    },
+    "kunci_jawaban": "C",
+    "penjelasan": "Dewan Syariah Nasional-MUI bertugas mengawasi dan mengeluarkan fatwa terkait kepatuhan syariah produk di pasar modal Indonesia[cite: 304]."
+  },
+  {
+    "nomor": 46,
+    "pertanyaan": "Salah satu instrumen pasar uang syariah yang digunakan untuk memenuhi kebutuhan likuiditas jangka pendek adalah…",
+    "pilihan": {
+      "A": "Sertifikat Bank Indonesia Syariah",
+      "B": "Obligasi Negara",
+      "C": "Saham",
+      "D": "Reksa Dana"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "SBIS adalah instrumen moneter syariah yang diterbitkan Bank Indonesia untuk mengelola likuiditas perbankan syariah dalam jangka pendek[cite: 305]."
+  },
+  {
+    "nomor": 47,
+    "pertanyaan": "Sukuk sebagai instrumen keuangan Islam memiliki karakteristik utama berupa…",
+    "pilihan": {
+      "A": "kepemilikan aset secara langsung",
+      "B": "pembayaran bunga tetap",
+      "C": "jaminan pemerintah",
+      "D": "nilai tukar mengambang"
+    },
+    "kunci_jawaban": "A",
+    "penjelasan": "Sukuk adalah surat berharga syariah yang mewakili kepemilikan atas aset riil, bukan utang piutang seperti obligasi konvensional[cite: 307]."
+  }
+]
